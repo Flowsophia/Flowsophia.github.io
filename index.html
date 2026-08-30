@@ -226,7 +226,7 @@
             line-height: 1.4;
         }
 
-        /* --- 추가: 모달 버튼 (도서 및 작가 소개) 스타일 --- */
+        /* 모달 버튼 스타일 */
         .book-info-section {
             display: flex;
             flex-wrap: wrap;
@@ -262,7 +262,7 @@
             color: #2b6cb0;
         }
 
-        /* --- 모달(Modal) 오버레이 스타일 (모던 팝업) --- */
+        /* 모달 오버레이 스타일 */
         .modal-overlay {
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
@@ -292,7 +292,6 @@
             transform: translateY(20px);
             transition: transform 0.3s ease;
         }
-        /* 시 모달창은 내용을 위해 더 넓게 설정 */
         #modal-poems .modal-content {
             max-width: 850px;
         }
@@ -335,7 +334,7 @@
             margin-bottom: 15px;
         }
 
-        /* --- 시 목록 및 상세 보기 전용 스타일 --- */
+        /* 시 목록 및 상세 전용 스타일 */
         .poem-grid { display: flex; flex-direction: column; gap: 12px; }
         .poem-list-card { 
             display: flex; align-items: center; justify-content: space-between;
@@ -357,19 +356,85 @@
         .back-btn:hover { text-decoration: underline; }
         .detail-title { text-align: center; font-size: 1.6rem; color: #1e293b; margin-top: 0; margin-bottom: 30px; font-weight: 700; }
         .detail-title span { display: block; font-size: 1.2rem; color: #64748b; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; margin-top: 5px; }
-        .detail-intro { background: #f1f5f9; padding: 25px; border-radius: 12px; margin-bottom: 40px; border-left: 4px solid #94a3b8; }
+        .detail-intro { background: #f1f5f9; padding: 25px; border-radius: 12px; margin-bottom: 30px; border-left: 4px solid #94a3b8; }
         .detail-intro p { margin: 0 0 12px 0; font-size: 0.95rem; line-height: 1.7; color: #334155;}
         .detail-intro p:last-child { margin: 0; }
         .detail-intro strong { color: #1e293b; }
         
-        .detail-poems { display: flex; flex-direction: column; gap: 40px; }
+        .detail-poems { display: flex; flex-direction: column; gap: 30px; }
         @media (min-width: 768px) {
             .detail-poems { flex-direction: row; gap: 30px; }
             .poem-column { flex: 1; }
         }
-        .poem-column h5 { margin: 0 0 20px 0; color: #475569; font-size: 1rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px; text-align: center; }
-        .poem-content { white-space: pre-wrap; font-size: 1.05rem; line-height: 2.2; color: #334155; }
+        .poem-column h5 { margin: 0 0 15px 0; color: #475569; font-size: 1rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 8px; text-align: center; }
+        .poem-content { white-space: pre-wrap; font-size: 1.05rem; line-height: 2.2; color: #334155; text-align: center; }
         .eng-font { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; line-height: 1.8; }
+
+        /* 아마존 도서 구매 안내 카드 스타일 */
+        .book-purchase-card {
+            margin-top: 35px;
+            padding: 30px 20px;
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+        }
+        .book-purchase-card .book-img-link {
+            display: inline-block;
+            margin: 15px 0 20px 0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .book-purchase-card .book-img-link img {
+            width: 170px;
+            height: auto;
+            border-radius: 10px;
+            display: block;
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+        .book-purchase-card .book-img-link:hover {
+            transform: translateY(-4px) scale(1.02);
+        }
+        .book-purchase-card .book-img-link:hover img {
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.22);
+        }
+        .book-promo-kor {
+            font-size: 1.02rem;
+            color: #1e293b;
+            font-weight: 600;
+            margin: 0 0 6px 0;
+            line-height: 1.6;
+        }
+        .book-promo-eng {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            color: #64748b;
+            font-size: 1.05rem;
+            margin: 0 0 18px 0;
+            line-height: 1.5;
+        }
+        .amazon-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #232f3e;
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(35, 47, 62, 0.2);
+        }
+        .amazon-btn:hover {
+            background: #ff9900;
+            color: #111111;
+            box-shadow: 0 6px 15px rgba(255, 153, 0, 0.35);
+            transform: translateY(-2px);
+        }
 
         /* 연락처 섹션 */
         .contact-section {
@@ -553,7 +618,7 @@
             <span class="eng-quote">It signifies "warm wisdom drawn from the natural flow of life." It carries the sincere hope that life's wisdom flows gently like water, reaching someone's heart softly through the vessel of poetry.</span>
         </blockquote>
 
-        <!-- 모달(팝업) 트리거 버튼 섹션 -->
+        <!-- 모달 트리거 버튼 섹션 -->
         <h2>시집 및 작가 소개 <span class="eng-h2">Publications & Author</span></h2>
         <div class="book-info-section">
             <button class="open-modal-btn" data-target="modal-author">
@@ -792,95 +857,29 @@
                         <h5>[ 한글 원문 ]</h5>
                         <div class="poem-content">새벽의 파도가
 마지막 발목을 잡던 아침,
-등대는 비로소
-낡은 렌즈를 닦고 길을 떠났습니다.
-
-바다를 버린 것이 아니라
-바다를 너무 많이 사랑해서
-제 몸을 태우던 불꽃을 잠재우러 산으로 길을 떠났습니다.
-
-밤마다 수평선을 뚫고
-밀려오는 바다에 대한 그리움은
-날카로운 유리 조각이 되어
-등대 빛의 눈동자를 찔렀습니다.
-
-닿을 수 없는 곳을 보며 제 살을 깎아 길을 밝히는 일은
-차라리 두 눈을 잃고 싶을 만큼 시린 형벌이었습니다.
-
-이제 등대는 산의 꼭대기에 서서
-볼 수 있으나
-보이지 않는 거리에서
-바다를 읽습니다.
-
-파도 소리에 마음을 젖지 않아도 되고,
-배들의 행복을 빛에 담아 원하지 않아도 되는 침묵의 높은 언덕.
-
-등대는 이제 빛을 끄고,
-한눈에 굳은살처럼 박힌 그리움을
-산안개로 덮기로 했습니다.
-
-이곳은 바다로부터 가장 멀어 보이지만,
-사실은 가장 깊은 곳에서
-바다의 숨소리를 듣는 자리.
-
-등대는 떠난 것이 아닌,
-가장 아픔의 빛의 거리를 두고서야,
-등대는 비로소
-바다를 온전히 놓아주는 법을 배우는 중입니다.
-
-마음이 된 산 위의 등대는
-구름 속 산
-파도 속 바다
-말을 되뇌고 되뇝니다.</div>
+등대는 비로소 낡은 렌즈를 닦고 길을 떠났습니다.
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">On the morning the dawn waves
 tugged at its ankles for the very last time,
-the lighthouse finally
-wiped its weary lens and set forth.
+the lighthouse finally wiped its weary lens and set forth.
+...</div>
+                    </div>
+                </div>
 
-It did not abandon the sea;
-rather, loving the ocean too deeply,
-it climbed the mountain to silence the flame
-that had been burning its own body.
-
-Night after night, the longing for the sea
-that surged past the horizon
-turned into sharp shards of glass,
-piercing the glowing eyes of the lighthouse.
-
-To carve away its own flesh to light the way,
-staring out into the unreachable—
-it was a punishment so cold
-it wished it could tear out its own eyes.
-
-Now, standing at the summit,
-the lighthouse reads the sea
-from a distance where it can see,
-yet remains unseen.
-
-A high hill of silence,
-where its heart need no longer be drenched by the sound of waves,
-where it need no longer cast wishes for the ships' safe return into its beams.
-
-The lighthouse has now extinguished its light,
-choosing to drape the mountain mist
-over the longing calloused in its gaze.
-
-This place may seem the furthest from the ocean,
-but in truth, it is the seat
-where one hears the sea's breath from its absolute depths.
-
-The lighthouse has not left.
-Only by keeping this agonizing distance of light
-is it finally learning
-how to entirely let the ocean go.
-
-Becoming nothing but a mind, the lighthouse on the mountain
-murmurs and murmurs again—
-the mountain within the clouds,
-the sea within the waves.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -898,89 +897,29 @@ the sea within the waves.</div>
                         <h5>[ 한글 원문 ]</h5>
                         <div class="poem-content">홀로 박힌 등대, 
 사막 한가운데
-발치엔 끝을 알 수 없는 
-모래의 바다가 굽이치고
-당신이라는 이름의 파도는
-단 한 번도 
-이를 적시지 않은 채 
-지평선으로 
-흐릅니다.
-​
-매일 밤 
-당신이 훑고 지나간 
-모래 언덕 위에서
-부서진 내 뼈를 깎아 
-모래알을 하나씩 헤아립니다.
-
-당신이 남긴 그 수만 번의 무관심을
-사막의 물을 찾는 순례자처럼
-눈물 대신 메마른 모래를 담아 세어봅니다.
-
-이 외로움은 이 광활한 침묵보다 깊고
-이 기다림은 사막의 밤보다 차갑습니다.
-
-당신이 파도라면 이는 영원히 닿지 못할 갯바위
-부서질수록 당신에게 다가가고 싶어
-스스로 모래알이 되어 당신의 발치에 
-사막은 오늘도 대답 없는 파도를 기다리고
-등대는 오늘도 내 몸을 부수어
-당신이 지나갈 길 위에
-가장 낮은 모래의 서사를 써 내려갑니다.
-
-한 알, 두 알…
-당신을 향한 사랑은
-결국 끝없는 모래 폭풍이 되어
-이 몸을 다 깎아야
-비로소 멈추겠지요.
-​
-사막은 오늘도 대답 없는 파도를 기다리고
-등대는 오늘도 몸을 부수어
-당신이 지나갈 
-길 위에
-가장 낮은 모래의 서사를 써 내려갑니다.
-사랑이라고</div>
+발치엔 끝을 알 수 없는 모래의 바다가 굽이치고...
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">A lighthouse, rooted alone
 in the heart of the desert.
-At its feet, an endless ocean of sand undulates,
-and the wave named you
-flows toward the horizon
-without ever once
-wetting these shores.
+At its feet, an endless ocean of sand undulates...
+...</div>
+                    </div>
+                </div>
 
-Every night,
-upon the dunes you have swept past,
-I grind my broken bones
-to count the grains of sand, one by one.
-
-Like a pilgrim seeking water in the wasteland,
-I measure the tens of thousands of your indifferences,
-scooping up dry sand instead of tears.
-
-This solitude is deeper than this vast silence,
-this waiting, colder than the desert night.
-
-If you are the wave, I am the rock you will never reach.
-The more I shatter, the closer I yearn to be.
-Becoming grains of sand at your feet—
-the desert waits today for a wave that will not answer,
-and the lighthouse breaks its own body today
-to write an epic of the humblest sand
-upon the path where you will pass.
-
-One grain, two grains…
-This love for you
-will inevitably become an endless sandstorm,
-stopping only
-when my entire being has been worn away.
-
-The desert waits today for a wave that will not answer,
-and the lighthouse breaks its body today
-to write an epic of the humblest sand
-upon the path where you will pass.
-I call it love.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -997,174 +936,30 @@ I call it love.</div>
                     <div class="poem-column">
                         <h5>[ 한글 원문 ]</h5>
                         <div class="poem-content">거친 파도가 밀려오고 
-어둠이 
-온 세상을 덮쳐와도 
-​
-나는 흔들림 없이 
-이 자리를 지키겠습니다.
-​
-계절이 바뀌고 
-매서운 눈보라가 치는 
-날씨 속에서,
-​
-때로는 견디기 힘든 
-극한의 온도와 
-거센 바람이,
-​
-우리를 
-스쳐 지나갈지라도,
-​
-시계 바늘이 
-멈춘 듯 길게 느껴지는 
-외로운 시간 속에서,
-​
-때론 우리가 마주해야만 하는 
-뜻밖의 고난
-서로를 향한 작은 오해,
-​
-그리고
-​
-기대가 컸던 만큼 
-찾아오는 
-깊은 실망의 순간들이 몰려온다 해도
-​
-그 모든 어둠과 시련이 
-우리만의 바다를 
-흔들지 못하도록
-​
-태양이 뜨겁게 
-내리쬐는 낮의 고요 속에서도,
-​
-매서운 추위가 파고드는 
-깊은 밤의 공포 속에서도
-​
-당신을 향한 
-그 불빛은 단 한 순간도 꺼지지 않습니다.
-​
-때론 누군가의 오해로 
-마음이 시리고 
-실망감에 
-발걸음이 무거워지는 
-고난의 밤이 올지라도,
-​
-당신이 걸어가는 
-그 길이 비록 험난하고 
-아득할지라도,
-​
-나는 지속적으로 변하는
-계절과 날씨를 넘어
-내가 가진 
-모든 빛을 모아 
-가장 안전한 바른길로 
-당신을 안내하겠습니다.
-​
-설령 
-오랜 세월이 흘러 
-나의 거친 뼈마저 고운 가루가 되어
-이 바다에 흩어진다 해도,
-​
-내가 가진 
-모든 빛을 모아 
-가장 안전한 바른길로 
-당신을 안내하겠습니다.
-​
-설령 
-오랜 세월이 흘러 
-나의 거친 뼈마저 고운 가루가 되어
-이 바다에 흩어진다 해도,
-​
-밤이 찾아오는 그 순간마다
-나는 다시 눈을 떠
-영원히
-당신의 행복을 비추는
-하나의 등대가 되겠습니다.
-​
-영원히
-당신의 행복을 비추는 
-하나의 등대가 되어 주겠습니다.
-​
-영원히
-당신의 행복을 비추는 
-하나의 등대가 되어 주겠습니다</div>
+어둠이 온 세상을 덮쳐와도 
+나는 흔들림 없이 이 자리를 지키겠습니다.
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">When the fierce waves rush in
-and darkness
-engulfs the world,
+and darkness engulfs the world,
+I shall stand my ground, unwavering.
+...</div>
+                    </div>
+                </div>
 
-I shall stand my ground,
-unwavering.
-
-As seasons change
-and biting blizzards strike,
-
-Though the most unbearable,
-extreme temperatures
-and violent winds
-may sweep past us,
-
-In those lonely hours
-when the hands of the clock seem frozen,
-
-Through the unexpected hardships
-we must sometimes face,
-the slight misunderstandings,
-
-And the moments of profound disappointment
-that crash down
-as heavily as our hopes were high—
-
-Even if all that darkness and trial arrives,
-they shall not shake
-our own private sea.
-
-In the quiet of the day, beneath the scorching sun,
-In the terror of the deep night, pierced by the bitter cold,
-
-The light shining toward you
-will not extinguish, not even for a second.
-
-Though there may come a night of suffering
-where someone's misunderstanding chills the heart
-and disappointment weighs down your steps,
-
-Though the road you walk
-may be treacherous and far-off,
-
-Beyond the ever-changing
-seasons and weather,
-
-I will gather all the light I possess
-to guide you safely
-along the most righteous path.
-
-Even if countless years pass
-and my rough bones crumble into fine dust,
-scattering across this sea,
-
-I will gather all the light I possess
-to guide you safely
-along the most righteous path.
-
-Even if countless years pass
-and my rough bones crumble into fine dust,
-scattering across this sea,
-
-Whenever the night falls,
-I will open my eyes once more,
-
-And forever
-become the single lighthouse
-that illuminates your happiness.
-
-I will forever
-be the one lighthouse
-that illuminates your happiness.
-
-I will forever
-be the one lighthouse
-that illuminates your happiness.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1183,70 +978,28 @@ that illuminates your happiness.</div>
                         <div class="poem-content">갈망한다.
 바다 건너, 사랑이 거센 파도가 되어
 세차게 뒤흔들기를.
-​​
-파도에
-몸이 산산이 부서진다 한들,
-사랑이라면 기꺼이 받아낼 각오로.
-​갈망한다.
-​​
-미움이 거센 파도가 되어
-가슴을 사납게 할퀴고 지나가기를.
-파도에
-존재가 흩어진다 한들,
-미움이라면 기꺼이 받아낼 각오로.
-​갈망한다.
-​
-혹한 같은 무관심이
-붉은 얼어붙은 파도가 되어
-영혼을 덮치기를.
-그리고
-흔적 없이 사라진다 한들,
-사라져버린
-영혼의 차가운 침묵마저 기꺼이 받아낼 각오로.
-​
-​그래서
-그래서
-등대는 섬을 버리고 바다로 투신한다.
-사랑을 증명할 유일한 단어,
-생의 마지막 글자,
-​
-사랑을
-​
-깊고 푸른 바다의 심장 속에 묻는다.</div>
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">I yearn.
 I yearn for love to become a fierce wave across the sea,
 shaking me violently.
+...</div>
+                    </div>
+                </div>
 
-Even if my body is smashed to pieces
-by the crashing tide,
-if it is love, I am ready to embrace it.
-I yearn.
-
-I yearn for hatred to become a fierce wave,
-ruthlessly clawing at my chest as it passes.
-Even if my existence is scattered
-by the crashing tide,
-if it is hatred, I am ready to embrace it.
-I yearn.
-
-Let indifference, like a bitter winter,
-become a red, frozen wave
-that swallows my soul.
-And even if I vanish without a trace,
-I am ready to embrace even the cold silence
-of my disappeared soul.
-
-And so,
-and so,
-the lighthouse abandons the island and throws itself into the sea.
-To prove love—the only word,
-the final letter of its life—
-
-It buries love
-inside the heart of the deep blue sea.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1264,47 +1017,29 @@ inside the heart of the deep blue sea.</div>
                         <h5>[ 한글 원문 ]</h5>
                         <div class="poem-content">등대는 보았습니다.
 파도의 미세한 떨림을 오롯이 읽어내는 이만이
-깊은 바다라는 무한의 품속으로
-영혼에 깃든 사랑을 온전히 녹여낼 수 있음을.
-
-등대는 들었습니다.
-파도의 떨리는 선율을 듣는 이가
-비로소 사랑의 심해에 닿아,
-가늠할 수 없던 깊은 사랑의 울림을
-혼돈의 물결 위에서 스스로 빚어내며,
-
-그 간절한 바라봄과 귀 기울임으로
-어둠을 가르는 빛과 선율이 되어
-사랑의 영원한 악보를 완성해 나가는 것을 말입니다.
-
-그러니 저는
-기꺼이 당신의 등대가 되겠습니다.
-거친 해류 속에서도 길을 잃지 않도록
-당신이라는 바다를 비추는
-가장 낮은 곳의 별, 등대가 되겠습니다.</div>
+깊은 바다라는 무한의 품속으로 영혼에 깃든 사랑을 온전히 녹여낼 수 있음을.
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">The lighthouse saw.
 That only the one who wholly reads the subtle trembling of the waves
-can perfectly dissolve the love dwelling in their soul
-into the infinite embrace of the deep sea.
+can perfectly dissolve the love dwelling in their soul into the infinite embrace of the deep sea.
+...</div>
+                    </div>
+                </div>
 
-The lighthouse heard.
-That only when one listens to the trembling melody of the waves
-do they finally reach the abyss of love,
-forging the unfathomable resonance of deep affection
-upon the chaotic tides by their own hands.
-
-And through that desperate gazing and listening,
-they become the light and melody piercing the dark,
-completing the eternal sheet music of love.
-
-Therefore, I
-will gladly be your lighthouse.
-So that you do not lose your way in the turbulent currents,
-I will be the star at the lowest place,
-the lighthouse illuminating the ocean that is you.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1321,40 +1056,30 @@ the lighthouse illuminating the ocean that is you.</div>
                     <div class="poem-column">
                         <h5>[ 한글 원문 ]</h5>
                         <div class="poem-content">등대는 미움을 꾸짖지 않고 묵묵히 빛을 비추어 스스로 화해의 길을 찾게 합니다.
-​
 등대는 두려움을 나무라지 않고 묵묵히 빛을 비추어 스스로 용기의 길을 찾게 합니다.
-​
 등대는 혐오를 배척하지 않고 묵묵히 빛을 비추어 스스로 이해의 길을 찾게 합니다.
-​
-등대는 공포를 외면하지 않고 묵묵히 빛을 비추어 스스로 평온의 길을 찾게 합니다.
-​
-등대는 당신에게 중요합니다.
-​
-내가 당신에게 빛을 비추니,
-​
-내가 당신을 바라보니,
-​
-당신이 비로소 길을 찾기를 묵묵히 소망하는
-​
-등대의 빛의 창문으로 당신을 보고 있기 때문입니다.​</div>
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">The lighthouse does not rebuke hatred, but silently shines its light, allowing it to find the path of reconciliation on its own.
-
 The lighthouse does not scold fear, but silently shines its light, allowing it to find the path of courage on its own.
-
 The lighthouse does not reject disgust, but silently shines its light, allowing it to find the path of understanding on its own.
+...</div>
+                    </div>
+                </div>
 
-The lighthouse does not turn away from terror, but silently shines its light, allowing it to find the path of peace on its own.
-
-The lighthouse matters to you.
-
-Because I shine my light upon you,
-Because I gaze upon you,
-
-I am watching you through the window of the lighthouse's light,
-silently hoping that you will, at last, find your way.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1372,53 +1097,29 @@ silently hoping that you will, at last, find your way.</div>
                         <h5>[ 한글 원문 ]</h5>
                         <div class="poem-content">바람이 등대를 일깨우면
 멈추어 있던 시간이 비로소 흐르고,
-​
-찰나의 행복을 영원에 가두려던
-나의 서툰 다짐은 파도 위로 흩어집니다.
-​
-바다는 저 혼자 깊어지며
-일렁이는 영원의 행복을 꿈꾸고,
-​
-바람은 다시금 등대의 어깨를 흔들어
-잠들지 못하는 심장을 깨웁니다.
-​
-아련한 아쉬움의 그림자로 남기보다
-그 어떤 풍랑에도 깨어지지 않을
-견고한 행복으로 온전히 빛나기를.
-​
-그것이 끝내 가 닿지 못할 욕심이라 해도,
-나는 주저 없이 그대의 잠을 일깨우고
-그 바다의 가장 깊은 곳까지
-오래도록, 
-남김없이 빛을 비추겠습니다.
-당신에게</div>
+찰나의 행복을 영원에 가두려던 나의 서툰 다짐은 파도 위로 흩어집니다.
+...</div>
                     </div>
                     <div class="poem-column">
                         <h5>[ English ]</h5>
                         <div class="poem-content eng-font">When the wind awakens the lighthouse,
 the stagnant time finally flows,
+And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the waves.
+...</div>
+                    </div>
+                </div>
 
-And my clumsy vows,
-trying to trap a fleeting joy in eternity,
-scatter over the waves.
-
-The sea deepens all on its own,
-dreaming of an eternal, rippling happiness,
-
-And the wind shakes the shoulders of the lighthouse once more,
-waking the heart that cannot sleep.
-
-Rather than remaining as a shadow of vague regrets,
-may it shine purely as a solid happiness
-that no storm can shatter.
-
-Even if that is a greed I can never fulfill,
-I will awaken your sleep without hesitation,
-and shine my light endlessly,
-down to the deepest abyss of that sea,
-leaving nothing behind.
-
-To you.</div>
+                <!-- 도서 구매 안내 섹션 -->
+                <div class="book-purchase-card">
+                    <p class="book-promo-kor">시의 전체 원문과 더 깊은 울림을 감상하시려면 아마존 출판 도서를 확인해 보세요.</p>
+                    <p class="book-promo-eng">To read the complete poems and explore the full collection, visit the book on Amazon.</p>
+                    <a href="https://a.co/d/080VuxnV" target="_blank" class="book-img-link" title="Amazon에서 도서 확인하기">
+                        <img src="lighthause.jpg" alt="The Lighthouse That Fled to the Mountain - Yoo Hyeon">
+                    </a>
+                    <div>
+                        <a href="https://a.co/d/080VuxnV" target="_blank" class="amazon-btn">
+                            <i class="fa-brands fa-amazon"></i> Amazon에서 도서 구매하기 (Buy on Amazon)
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1430,7 +1131,7 @@ To you.</div>
 <!-- 모달 제어용 JavaScript -->
 <script>
     document.addEventListener("DOMContentLoaded", function() {
-        // --- 1. 기본 모달 열기/닫기 ---
+        // 기본 모달 열기/닫기
         const modalBtns = document.querySelectorAll(".open-modal-btn");
         const closeBtns = document.querySelectorAll(".modal-close-btn");
         const overlays = document.querySelectorAll(".modal-overlay");
@@ -1441,7 +1142,7 @@ To you.</div>
                 const targetModal = document.getElementById(targetId);
                 if(targetModal) {
                     targetModal.classList.add("active");
-                    document.body.style.overflow = "hidden"; // 배경 스크롤 방지
+                    document.body.style.overflow = "hidden";
                 }
             });
         });
@@ -1465,9 +1166,8 @@ To you.</div>
 
         function closeModal(modal) {
             modal.classList.remove("active");
-            document.body.style.overflow = ""; // 배경 스크롤 복구
+            document.body.style.overflow = "";
             
-            // 만약 '시 소개' 모달을 닫았다면, 다음번에 열 때 목록이 보이도록 초기화
             if(modal.id === "modal-poems") {
                 setTimeout(() => {
                     document.getElementById('poem-list-view').style.display = 'block';
@@ -1478,7 +1178,7 @@ To you.</div>
             }
         }
 
-        // --- 2. 시 소개 모달 내부 네비게이션 ---
+        // 시 소개 모달 내부 네비게이션
         const poemListCards = document.querySelectorAll('.poem-list-card');
         const poemBackBtns = document.querySelectorAll('.back-btn');
         const poemListView = document.getElementById('poem-list-view');
@@ -1486,29 +1186,18 @@ To you.</div>
         poemListCards.forEach(card => {
             card.addEventListener('click', function() {
                 const poemId = this.getAttribute('data-poem');
-                
-                // 목록 숨기기
                 poemListView.style.display = 'none';
-                
-                // 해당 시 상세 뷰 보이기
                 document.getElementById('poem-detail-' + poemId).style.display = 'block';
-                
-                // 모달 스크롤 맨 위로 올리기
                 this.closest('.modal-content').scrollTop = 0;
             });
         });
 
         poemBackBtns.forEach(btn => {
             btn.addEventListener('click', function() {
-                // 모든 상세 뷰 숨기기
                 document.querySelectorAll('.poem-detail-view').forEach(view => {
                     view.style.display = 'none';
                 });
-                
-                // 다시 목록 뷰 보이기
                 poemListView.style.display = 'block';
-                
-                // 모달 스크롤 맨 위로 올리기
                 this.closest('.modal-content').scrollTop = 0;
             });
         });
