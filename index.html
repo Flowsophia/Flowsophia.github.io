@@ -600,7 +600,7 @@
         }
         .modal-phone-input {
             flex: 1;
-            min-width: 0; /* 폭 찌그러짐 방지 핵심 */
+            min-width: 0;
         }
         textarea.modal-input-control {
             min-height: 120px;
@@ -741,7 +741,7 @@
             <div class="philosophy-eng-desc">Stepping beyond offering quiet comfort offline, I continue to communicate through warm voice and video to share light with weary souls in the wider world.</div>
         </div>
 
-        <!-- 문의 섹션 (클릭 시 모달창 오픈) -->
+        <!-- 문의 섹션 -->
         <div class="contact-section">
             <h3>문의 및 소통</h3>
             <span class="eng-contact-title">Contact & Inquiries</span>
@@ -1202,7 +1202,7 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
     </div>
 </div>
 
-<!-- 4. 문의 폼 전용 팝업 모달 -->
+<!-- 4. 문의 폼 전용 팝업 모달 (asiafield@msn.com 연동) -->
 <div class="modal-overlay" id="modal-contact">
     <div class="modal-content">
         <button class="modal-close-btn">&times;</button>
@@ -1212,33 +1212,33 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
                 강연, 시 기고, 인터뷰 및 협업 문의를 남겨주시면 정성껏 검토 후 회신드리겠습니다.
             </p>
 
-            <form action="#" method="POST" onsubmit="event.preventDefault(); alert('문의가 성공적으로 전달되었습니다. 확인 후 신속히 연락드리겠습니다.');">
+            <form id="contactForm" onsubmit="handleContactSubmit(event)">
                 
                 <!-- 문의 분야 -->
                 <div class="modal-form-group">
                     <label class="modal-form-label">Inquiry Type / Topic (문의 주제)</label>
-                    <input type="text" class="modal-input-control" placeholder="e.g., General Inquiry, Lecture, Poetry, Partnership" required>
+                    <input type="text" name="topic" class="modal-input-control" placeholder="e.g., General Inquiry, Lecture, Poetry, Partnership" required>
                 </div>
 
                 <!-- 이름 -->
                 <div class="modal-form-group">
                     <label class="modal-form-label">Enter your full Name (성명)</label>
                     <div class="modal-name-row">
-                        <select class="modal-input-control modal-title-select">
+                        <select name="title" class="modal-input-control modal-title-select">
                             <option value="Mr.">Mr.</option>
                             <option value="Ms.">Ms.</option>
                             <option value="Mrs.">Mrs.</option>
                             <option value="Dr.">Dr.</option>
                         </select>
-                        <input type="text" class="modal-input-control modal-name-input" placeholder="Your name (성함)" required>
+                        <input type="text" name="fullName" class="modal-input-control modal-name-input" placeholder="Your name (성함)" required>
                     </div>
                 </div>
 
-                <!-- 전화번호 (대한민국 기본 + 전세계 국가번호 + 입력창) -->
+                <!-- 전화번호 (대한민국 기본 + 전세계 국가번호) -->
                 <div class="modal-form-group">
                     <label class="modal-form-label">Enter your phone number (연락처)</label>
                     <div class="modal-phone-row">
-                        <select class="modal-input-control modal-country-select">
+                        <select name="countryCode" class="modal-input-control modal-country-select">
                             <option value="+82" selected>🇰🇷 +82 (Korea)</option>
                             <option value="+1">🇺🇸 +1 (USA/Canada)</option>
                             <option value="+81">🇯🇵 +81 (Japan)</option>
@@ -1341,20 +1341,20 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
                             <option value="+598">🇺🇾 +598 (Uruguay)</option>
                             <option value="+998">🇺🇿 +998 (Uzbekistan)</option>
                         </select>
-                        <input type="tel" class="modal-input-control modal-phone-input" placeholder="010-1234-5678" pattern="[0-9\- ]+" required>
+                        <input type="tel" name="phoneNumber" class="modal-input-control modal-phone-input" placeholder="010-1234-5678" pattern="[0-9\- ]+" required>
                     </div>
                 </div>
 
                 <!-- 이메일 -->
                 <div class="modal-form-group">
                     <label class="modal-form-label">eMail (이메일)</label>
-                    <input type="email" class="modal-input-control" placeholder="example@domain.com" required>
+                    <input type="email" name="email" class="modal-input-control" placeholder="example@domain.com" required>
                 </div>
 
                 <!-- 메시지 -->
                 <div class="modal-form-group">
                     <label class="modal-form-label">Message (문의 내용)</label>
-                    <textarea class="modal-input-control" placeholder="Write your message here..." required></textarea>
+                    <textarea name="message" class="modal-input-control" placeholder="Write your message here..." required></textarea>
                 </div>
 
                 <button type="submit" class="modal-submit-btn">
@@ -1372,7 +1372,6 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
         const closeBtns = document.querySelectorAll(".modal-close-btn");
         const overlays = document.querySelectorAll(".modal-overlay");
 
-        // 모달 열기
         modalBtns.forEach(btn => {
             btn.addEventListener("click", function(e) {
                 e.preventDefault();
@@ -1385,7 +1384,6 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
             });
         });
 
-        // 모달 닫기
         closeBtns.forEach(btn => {
             btn.addEventListener("click", function() {
                 const modal = this.closest(".modal-overlay");
@@ -1441,6 +1439,36 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
             });
         });
     });
+
+    // 폼 제출 처리 (안내창 띄운 후 asiafield@msn.com으로 메일 클라이언트 실행)
+    function handleContactSubmit(event) {
+        event.preventDefault();
+        const form = event.target;
+        
+        const topic = form.topic.value;
+        const title = form.title.value;
+        const fullName = form.fullName.value;
+        const countryCode = form.countryCode.value;
+        const phoneNumber = form.phoneNumber.value;
+        const email = form.email.value;
+        const message = form.message.value;
+
+        alert('문의가 성공적으로 전달되었습니다. 확인 후 신속히 연락드리겠습니다.');
+
+        const emailSubject = `[From Get In Touch] ${topic}`;
+        const emailBody = `관계자 분께,\n안녕하십니까,\n\n저는 ${title} ${fullName}입니다.\n\n${message}\n\n--------------------------\n[발신자 연락처 정보]\n전화번호: (${countryCode}) ${phoneNumber}\n이메일: ${email}`;
+
+        // asiafield@msn.com 수신자 연동
+        window.location.href = `mailto:asiafield@msn.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+
+        // 모달창 닫기 및 초기화
+        const modal = form.closest('.modal-overlay');
+        if (modal) {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        form.reset();
+    }
 </script>
 
 <!-- 채널톡 스크립트 -->
