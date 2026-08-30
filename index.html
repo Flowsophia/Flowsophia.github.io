@@ -1202,7 +1202,7 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
     </div>
 </div>
 
-<!-- 4. 문의 폼 전용 팝업 모달 (asiafield@msn.com 연동) -->
+<!-- 4. 문의 폼 전용 팝업 모달 (알림창 없이 바로 asiafield@msn.com 연동) -->
 <div class="modal-overlay" id="modal-contact">
     <div class="modal-content">
         <button class="modal-close-btn">&times;</button>
@@ -1440,7 +1440,7 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
         });
     });
 
-    // 폼 제출 처리 (안내창 띄운 후 asiafield@msn.com으로 메일 클라이언트 실행)
+    // 폼 제출 처리 (브라우저 alert 팝업 없이 바로 asiafield@msn.com 메일 앱 실행)
     function handleContactSubmit(event) {
         event.preventDefault();
         const form = event.target;
@@ -1453,12 +1453,10 @@ And my clumsy vows, trying to trap a fleeting joy in eternity, scatter over the 
         const email = form.email.value;
         const message = form.message.value;
 
-        alert('문의가 성공적으로 전달되었습니다. 확인 후 신속히 연락드리겠습니다.');
-
         const emailSubject = `[From Get In Touch] ${topic}`;
         const emailBody = `관계자 분께,\n안녕하십니까,\n\n저는 ${title} ${fullName}입니다.\n\n${message}\n\n--------------------------\n[발신자 연락처 정보]\n전화번호: (${countryCode}) ${phoneNumber}\n이메일: ${email}`;
 
-        // asiafield@msn.com 수신자 연동
+        // asiafield@msn.com 수신자 연동 (알림창 없이 바로 메일 앱 열기)
         window.location.href = `mailto:asiafield@msn.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
 
         // 모달창 닫기 및 초기화
