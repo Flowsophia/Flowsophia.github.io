@@ -1,0 +1,232 @@
+=== meta
+id: autumn-lighthouse
+title_ko: 가을 등대
+title_en: Autumn Lighthouse
+series: seasons
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224445000437
+genre_ko: 잔잔한 피아노 발라드 · 바리톤
+genre_en: Quiet piano ballad · baritone
+=== ko_lyrics
+나무 끝에 걸린 잎 하나
+가을 바람이 스치면 손을 놓는다
+죽는 게 아니라 감춰졌던
+노란 얼굴이 비로소 핀다
+
+한여름 푸르던 그 시간도
+저마다의 빛을 품고 있었네
+떠날 때가 되어 알게 되는
+내 안에 숨겨 두었던 색깔
+
+바람은 잎을 데려가지만
+나무는 그 자리를 기억하네
+떠나는 것마다 끝은 아니라고
+가을은 말없이 내게 말하네
+
+또 다른 인생, 또 다른 가을
+같은 뿌리에서 다른 빛이 난다
+나는 아직 다 못 본 색이 있어
+단풍처럼, 등대처럼
+
+흩날리는 저 잎들 사이로
+어제와 다른 내가 보인다
+지는 것이 끝은 아니라고
+가을은 또 나를 깨운다
+
+바닷가에 서 있는 등대
+가을 바다 위에서도 꺼지지 않는다
+파도가 매번 다른 노래를 불러도
+내 빛은 한 곳을 향한다
+
+수없이 계절이 지나가고
+수없이 파도가 나를 때려도
+바다를 떠나지 않는 까닭은
+아직 비출 길이 남아 있어서
+
+수없이 밀려오는 파도에도
+내 발아래 바다는 깊어지고
+세상이 나를 흔들어 놓아도
+나는 나의 빛을 잃지 않으리
+
+또 다른 인생, 또 다른 가을
+깊은 밤도 나를 바꾸지 못해
+누군가 길을 잃을 때마다
+나는 그냥 거기 서 있으면 된다
+
+누군가 내 빛을 바라본다면
+그것만으로 충분한 밤
+내 이름을 몰라도 괜찮아
+그대의 길이 밝아진다면
+
+마음이 자꾸 변하려고 해
+가을이 자꾸 흘러가네
+그래도 나는 나를 믿는다
+숨겨진 노랑이 언젠가 핀다는 걸
+
+어쩌면 나도 한 장의 잎
+바람 앞에 흔들리는 존재
+하지만 내 안의 작은 등대는
+오늘도 나를 비추고 있네
+
+또 다른 인생, 또 다른 계절
+가을은 지고 등대는 남아
+나는 떨어지는 것 하나도
+슬퍼하지 않기로 했다
+
+찬란했던 날도 지나가고
+아름다운 빛도 달라지지만
+내 안에 아직 남아 있는
+그 빛 하나를 믿기로 했다
+
+단풍처럼
+등대처럼
+
+또 다른 가을 속에
+나는 여전히 나로 서 있다
+=== en_lyrics
+A single leaf at the tip of a branch
+lets go when the autumn wind brushes by.
+It is not dying — a yellow face
+long hidden at last comes into bloom.
+
+Even those deep-green days of summer
+each held a light of their own.
+Only when it is time to leave do I learn
+the colour I kept hidden inside.
+
+The wind carries the leaf away,
+but the tree remembers the place.
+Not every leaving is an end —
+autumn tells me so without a word.
+
+Another life, another autumn —
+from the same root, a different light.
+There are colours in me I have yet to see,
+like maple leaves, like a lighthouse.
+
+Among the leaves that scatter
+I see a self unlike yesterday's.
+Falling is not the end, autumn says,
+and wakes me once again.
+
+The lighthouse standing by the shore
+does not go out, even on the autumn sea.
+Though every wave sings a different song,
+my light turns toward one place.
+
+Countless seasons pass,
+countless waves strike me,
+yet I do not leave the sea,
+for there are paths still left to light.
+
+Through all the waves that roll in,
+the sea beneath my feet grows deeper.
+Though the world shakes me,
+I will not lose my light.
+
+Another life, another autumn —
+even the deep night cannot change me.
+Whenever someone loses their way,
+all I need to do is stand there.
+
+If someone looks toward my light,
+that alone is enough for the night.
+It's all right if you don't know my name,
+as long as your road grows bright.
+
+My heart keeps trying to change,
+autumn keeps flowing on.
+Still, I believe in myself —
+that the hidden yellow will bloom someday.
+
+Perhaps I, too, am a single leaf,
+a being that trembles before the wind.
+But the small lighthouse within me
+is shining on me again today.
+
+Another life, another season —
+autumn fades, the lighthouse remains.
+I have decided not to grieve
+for a single thing that falls.
+
+The brilliant days pass by,
+and even lovely light will change,
+but I have decided to believe
+in the one light still left in me.
+
+Like maple leaves,
+like a lighthouse —
+
+in yet another autumn
+I am still standing as myself.
+=== ko_poem
+나무 끝에 걸린 잎 하나
+바람이 스치면 손을 놓는다
+죽는 것이 아니다
+감춰 두었던 노란 얼굴이
+비로소 피는 것이다
+
+바람은 잎을 데려가도
+나무는 그 자리를 기억한다
+떠나는 것마다 끝은 아니라고
+가을은 말없이 일러 준다
+
+바닷가의 등대는
+파도가 매번 다른 노래를 불러도
+한 곳을 비춘다
+아직 비출 길이 남아 있어서
+바다를 떠나지 않는다
+
+누군가 길을 잃을 때마다
+나는 그냥 거기 서 있으면 된다
+내 이름을 몰라도 괜찮다
+그대의 길이 밝아진다면
+
+어쩌면 나도 한 장의 잎
+바람 앞에 흔들리는 존재
+그러나 내 안의 작은 등대는
+오늘도 나를 비춘다
+
+가을은 지고 등대는 남아
+나는 떨어지는 것 하나도
+슬퍼하지 않기로 했다
+
+단풍처럼, 등대처럼
+또 다른 가을 속에
+나는 여전히 나로 서 있다
+=== en_poem
+One leaf at the end of a branch
+lets go when the wind passes.
+It is not dying.
+The yellow face it hid all summer
+is finally allowed to bloom.
+
+The wind takes the leaf,
+but the tree remembers where it hung.
+Not every leaving is an ending —
+autumn says so without speaking.
+
+The lighthouse on the shore
+shines toward one place
+though every wave sings a different song.
+It does not leave the sea;
+there are still roads to light.
+
+Whenever someone loses the way,
+all I have to do is stand here.
+You need not know my name,
+if only your road grows bright.
+
+Perhaps I am a leaf as well,
+a thing that trembles in the wind.
+Yet the small lighthouse inside me
+lights me again today.
+
+Autumn fades; the lighthouse stays.
+I have decided not to mourn
+a single thing that falls.
+
+Like the maples, like the light —
+in one more autumn
+I am still standing as myself.

@@ -1,0 +1,198 @@
+=== meta
+id: radiant-light
+title_ko: 찬란한 불빛 — 등대의 선택 제2부
+title_en: Radiant Light — The Lighthouse's Choice, Part II
+series: choice
+year: 2026
+youtube: h2PBmZVbf8g
+blog: https://m.blog.naver.com/flowsophia/224462372098
+genre_ko: 시네마틱 발라드 · 바이올린 · 첼로 · 오케스트라
+genre_en: Cinematic ballad · violin, cello, orchestra
+=== ko_lyrics
+어느 날 먼 수평선에
+작은 돛 하나 나타났네
+거친 바람에 흔들리며
+어둠 속을 헤매고 있었네
+등대는 처음으로
+자신의 빛을 멀리 보냈네
+빛이 바다를 건너가자
+작은 배가 길을 찾았네
+
+그날부터 등대는
+수많은 배를 바라보았네
+멀리 떠나는 배도
+그리운 곳으로 돌아오는 배도
+모두 서로 다른 꿈을 안고
+같은 바다를 건너갔네
+등대는 이제 알았네
+빛이 존재하는 또 다른 이유를
+
+나는 빛이 좋아
+처음 불을 밝혔지만
+이제는 알 것 같아
+누군가를 비추는 기쁨을
+
+파도는 떠나고
+불빛은 남아
+거센 바람 속에도
+나는 비추리라
+멀리 떠나는 배여
+길을 잃은 항해자여
+나의 빛을 따라
+너의 길을 찾아가라
+파도는 떠나고
+불빛은 남아
+나는 이제 알았네
+빛보다 더 빛나는 사랑을
+
+더 멀리
+더 넓게
+저 어두운 수평선 너머
+내가 가진 모든 빛으로
+너희의 밤을 비추리라
+그러나 등대는
+아직 알지 못했네
+자신이 사랑한 배들이
+결국 바다의 품에 있다는 것을
+
+파도는 떠나고
+불빛은 남아
+수많은 배가 떠나도
+나는 여기 서 있으리
+너희가 길을 찾는다면
+그것으로 충분하리
+나의 빛이
+너희의 희망이 되리라
+
+배들은 멀어져 가고
+등대는 다시 바다를 바라보았네
+그때 처음으로
+바다의 깊은 숨소리를 들었네
+=== en_lyrics
+One day on the far horizon
+a small sail appeared,
+tossed by a rough wind,
+wandering through the dark.
+For the first time the lighthouse
+sent its light far away.
+As the light crossed the sea,
+the small boat found its way.
+
+From that day the lighthouse
+watched over countless ships —
+ships leaving for distant places,
+ships returning to the places they missed,
+each carrying a different dream
+across the same sea.
+Now the lighthouse knew
+another reason for its light.
+
+I loved the light,
+so I first lit my lamp,
+but now I think I know
+the joy of shining on someone.
+
+The waves go,
+the light remains.
+Even in the fierce wind
+I will shine.
+O ship sailing far away,
+O sailor who has lost your way,
+follow my light
+and find your road.
+The waves go,
+the light remains.
+Now I know
+a love brighter than light.
+
+Farther,
+wider,
+beyond that dark horizon,
+with all the light I have
+I will light your nights.
+But the lighthouse
+did not yet know
+that the ships it loved
+were held, in the end, by the sea.
+
+The waves go,
+the light remains.
+Though countless ships depart,
+I will stand here.
+If you find your way,
+that will be enough.
+My light
+will become your hope.
+
+The ships grew distant,
+and the lighthouse looked at the sea again.
+And then, for the first time,
+it heard the sea's deep breathing.
+=== ko_poem
+어느 날 먼 수평선에
+작은 돛 하나 나타났다
+거친 바람에 흔들리며
+어둠 속을 헤매고 있었다
+
+등대는 처음으로
+자신의 빛을 멀리 보냈다
+빛이 바다를 건너가자
+작은 배가 길을 찾았다
+
+멀리 떠나는 배도
+그리운 곳으로 돌아오는 배도
+서로 다른 꿈을 안고
+같은 바다를 건너갔다
+
+빛이 좋아 처음 불을 밝혔지만
+이제는 알 것 같다
+누군가를 비추는 기쁨을
+
+파도는 떠나고 불빛은 남아
+수많은 배가 떠나도
+나는 여기 서 있으리
+너희가 길을 찾는다면
+그것으로 충분하리
+
+그러나 등대는 아직 알지 못했다
+자신이 사랑한 배들이
+결국 바다의 품에 있다는 것을
+
+배들이 멀어진 뒤
+등대는 다시 바다를 바라보았다
+그때 처음으로
+바다의 깊은 숨소리를 들었다
+=== en_poem
+One day on the far horizon
+a small sail appeared,
+shaken by a rough wind,
+lost in the dark.
+
+For the first time
+the lighthouse sent its light far out.
+When the light crossed the water,
+the small boat found its way.
+
+Ships leaving for far places,
+ships coming home to what they missed —
+each carried a different dream
+across the same sea.
+
+I lit my lamp because I loved the light.
+Now I think I understand
+the joy of shining on someone.
+
+The waves go; the light remains.
+Though ship after ship departs,
+I will stand here.
+If you find your way,
+that is enough.
+
+But the lighthouse did not yet know
+that every ship it loved
+was held, in the end, by the sea.
+
+When the ships had grown small,
+the lighthouse looked at the sea again,
+and for the first time
+heard its deep breathing.

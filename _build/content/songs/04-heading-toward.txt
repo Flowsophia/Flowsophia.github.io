@@ -1,0 +1,170 @@
+=== meta
+id: heading-toward
+title_ko: 무엇을 향해 가는가
+title_en: What Am I Heading Toward
+series: questions
+year: 2026
+youtube: RdxS1Xdf5MU
+blog: https://m.blog.naver.com/flowsophia/224447161748
+genre_ko: 시네마틱 크로스오버 · 바이올린 · 피아노 · 드럼
+genre_en: Cinematic crossover · violin, piano, drums
+=== ko_lyrics
+기차는 철길을 달리고
+등대는 철길 없는 바다를 걷는다
+
+기차는 몸이 가고
+등대는 빛이 간다
+
+기차는 작별을 싣고 떠나고
+등대는 이름 없는 귀환을 맞는다
+
+기적소리는 내가 여기 있었음을 알리고
+불빛은 네가 아직 살아 있음을 믿는다
+
+나는 무엇을 향해 가는가
+무엇을 지키며 살아가는가
+
+끝없이 달려가는 시간 속에서
+끝없이 빛을 보내는 세상 속에서
+
+나는 무엇을 향해 가는가
+무엇을 지키며 살아가는가
+
+멀리 달려왔다고
+깊이 산 것은 아니고
+
+오래 머물렀다고
+아무것도 지키지 못한 것도 아니다
+
+떠나는 것은 가는 것이고
+비추는 것은 지키는 것이며
+
+지키는 동안에도
+빛은 누군가의 미래로 간다
+
+몸은 선로를 따라가도
+빛은 선로 밖을 건너고
+
+인생은 두 길을 함께 사는 일이다
+
+나는 무엇을 향해 가는가
+무엇을 지키며 살아가는가
+
+떠나는 길에도 빛이 있고
+머무는 자리에도 미래가 있다
+
+기차는 몸이 가고
+등대는 빛이 간다
+
+기차는 몸이 가고
+등대는 빛이 간다
+=== en_lyrics
+The train runs along its rails;
+the lighthouse walks a sea that has no rails.
+
+The train sends the body;
+the lighthouse sends the light.
+
+The train leaves carrying farewells;
+the lighthouse welcomes nameless homecomings.
+
+The whistle announces that I was here;
+the light believes that you are still alive.
+
+What am I heading toward?
+What am I keeping as I live?
+
+In time that keeps on running,
+in a world that keeps on sending light —
+
+What am I heading toward?
+What am I keeping as I live?
+
+To have run far
+is not to have lived deep,
+
+and to have stayed long
+is not to have kept nothing.
+
+To leave is to go,
+to shine is to keep,
+
+and even while it keeps,
+the light travels into someone's future.
+
+The body may follow the tracks,
+but the light crosses beyond them —
+
+life is living both roads at once.
+
+What am I heading toward?
+What am I keeping as I live?
+
+There is light on the road of leaving,
+and a future in the place of staying.
+
+The train sends the body;
+the lighthouse sends the light.
+
+The train sends the body;
+the lighthouse sends the light.
+=== ko_poem
+기차는 철길을 달리고
+등대는 철길 없는 바다를 걷는다
+
+기차는 작별을 싣고 떠나고
+등대는 이름 없는 귀환을 맞는다
+기적소리는 내가 여기 있었음을 알리고
+불빛은 네가 아직 살아 있음을 믿는다
+
+멀리 달려왔다고
+깊이 산 것은 아니고
+오래 머물렀다고
+아무것도 지키지 못한 것도 아니다
+
+떠나는 것은 가는 것이고
+비추는 것은 지키는 것이며
+지키는 동안에도
+빛은 누군가의 미래로 간다
+
+몸은 선로를 따라가도
+빛은 선로 밖을 건넌다
+인생은 두 길을 함께 사는 일
+
+나는 무엇을 향해 가는가
+무엇을 지키며 살아가는가
+
+떠나는 길에도 빛이 있고
+머무는 자리에도 미래가 있다
+기차는 몸이 가고
+등대는 빛이 간다
+=== en_poem
+The train runs on its rails.
+The lighthouse walks a sea with none.
+
+The train departs with farewells on board;
+the lighthouse greets homecomings that have no names.
+The whistle says: I was here.
+The light believes: you are still alive.
+
+To have travelled far
+is not to have lived deep,
+and to have stayed a long time
+is not to have kept nothing.
+
+To leave is to go.
+To shine is to keep.
+And while it keeps,
+the light goes on into someone's future.
+
+The body follows the track;
+the light crosses where no track runs.
+A life is two roads, lived at once.
+
+What am I heading toward?
+What am I keeping as I live?
+
+There is light on the road that leaves,
+and a future in the place that stays.
+The train carries the body.
+The lighthouse carries the light.

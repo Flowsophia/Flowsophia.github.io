@@ -1,0 +1,250 @@
+=== meta
+id: texture-of-love
+title_ko: 사랑의 결 — 빛이 지나간 자리
+title_en: The Texture of Love — Where the Light Has Passed
+series: love
+year: 2026
+youtube: bqpl_z19dco
+blog: https://m.blog.naver.com/flowsophia/224464311405
+genre_ko: 테너 클래식 크로스오버
+genre_en: Tenor classical crossover
+=== ko_lyrics
+빛은 하나인데
+사랑의 결은 다르다
+
+같은 바다를 비추어도
+돌아오는 빛은 서로 다르다
+
+나는 모든 사랑이 같은 줄 알았다
+한 뼘의 차이도 없는 줄 알았다
+
+그대에게 보내던 빛
+가족을 기다리던 빛
+먼바다를 향해 비추던 빛
+
+모두 같은 사랑인 줄 알았다
+
+그러나 이제 알 것 같다
+사랑은 저마다
+다른 결을 가진다는 걸
+
+사랑은 그리움
+그리움은 결로 나타난다
+
+빛이 지나간 자리
+아직 남아 있는 공간
+
+그곳에 손을 대면
+아픔이 느껴진다
+
+아아, 사랑아
+너는 어디에 머무는가
+
+빛은 지나갔는데
+왜 아픔은 남아 있는가
+
+그리움아, 그리움아
+너는 사랑의 또 다른 이름인가
+
+빛은 같고
+그리움은 결로 남는다
+
+연인의 사랑은 떨림으로
+가족의 사랑은 기다림으로
+
+자녀를 향한 사랑은
+끝없는 내일의 기도로
+
+모두 다른 모습으로
+내 가슴에 파도를 만든다
+
+나는 오늘도 같은 빛을 보내지만
+돌아오는 사랑의 결은 다르다
+
+빛이 떠난 자리
+아무것도 없는 줄 알았다
+
+그러나 그곳에는
+보이지 않는 공간이 있었다
+
+손끝에 닿는 것은
+차가운 어둠이 아니라
+
+아픔
+그리움
+그리고 아직 끝나지 않은 사랑
+
+아아, 사랑아
+너는 사라지지 않는 빛인가
+
+한 번 스쳐 간 그 자리에도
+이토록 깊은 결을 남기는가
+
+그리움아, 그리움아
+이제야 너를 알 것 같다
+
+사랑은 하나의 빛이어도
+그 빛의 결은 모두 다르다
+
+빛은 같고
+그리움은 결로 남는다
+
+빛이 지나간 자리엔
+아픈 감촉만 남아
+
+나는 오늘도
+바다를 비춘다
+=== en_lyrics
+The light is one,
+but love has different grains.
+
+Shining on the same sea,
+the light comes back to each of us differently.
+
+I thought all love was the same,
+not a hand's breadth apart.
+
+The light I sent to you,
+the light that waited for my family,
+the light that reached toward the far sea —
+
+I thought it was all the same love.
+
+But now I think I understand:
+every love
+has a grain of its own.
+
+Love is longing,
+and longing shows itself as grain.
+
+Where the light has passed,
+a space still lingers.
+
+Lay your hand there
+and you feel the ache.
+
+Ah, love,
+where do you stay?
+
+The light has passed —
+why does the ache remain?
+
+Longing, O longing,
+are you another name for love?
+
+The light is the same;
+longing remains as grain.
+
+A lover's love, as a tremor;
+a family's love, as waiting;
+
+love for a child,
+as an endless prayer for tomorrow —
+
+each in a different shape
+raises waves in my heart.
+
+Today again I send the same light,
+but the grain of love that returns is different.
+
+Where the light had left
+I thought there was nothing.
+
+But there was
+a space no one could see.
+
+What my fingertips touched
+was not cold darkness
+
+but ache,
+longing,
+and a love not yet finished.
+
+Ah, love,
+are you a light that never fades?
+
+Even where you brushed past only once,
+do you leave so deep a grain?
+
+Longing, O longing,
+at last I think I know you.
+
+Though love is a single light,
+the grain of that light is never the same.
+
+The light is the same;
+longing remains as grain.
+
+Where the light has passed,
+only a tender ache remains.
+
+And today again
+I light the sea.
+=== ko_poem
+빛은 하나인데
+사랑의 결은 다르다
+같은 바다를 비추어도
+돌아오는 빛은 서로 다르다
+
+그대에게 보내던 빛
+가족을 기다리던 빛
+먼바다를 향해 비추던 빛
+모두 같은 사랑인 줄 알았다
+
+연인의 사랑은 떨림으로
+가족의 사랑은 기다림으로
+자녀를 향한 사랑은
+끝없는 내일의 기도로
+저마다 다른 모습으로
+내 가슴에 파도를 만든다
+
+빛이 떠난 자리
+아무것도 없는 줄 알았다
+그러나 손끝에 닿는 것은
+차가운 어둠이 아니라
+아픔, 그리움
+그리고 아직 끝나지 않은 사랑
+
+사랑은 그리움
+그리움은 결로 나타난다
+한 번 스쳐 간 자리에도
+이토록 깊은 결을 남긴다
+
+빛은 같고
+그리움은 결로 남는다
+나는 오늘도
+바다를 비춘다
+=== en_poem
+The light is one,
+yet love has many grains.
+Shining on the same sea,
+the light returns to each of us changed.
+
+The light I sent to you,
+the light that waited for my family,
+the light I aimed at the open sea —
+I thought they were one love.
+
+A lover's love arrives as a tremor,
+a family's love as waiting,
+love for a child
+as an endless prayer for tomorrow.
+Each, in its own shape,
+raises a wave in my chest.
+
+Where the light had gone
+I thought there was nothing left.
+But what my fingertips found
+was not cold dark —
+it was ache, it was longing,
+it was a love not yet finished.
+
+Love is longing,
+and longing shows itself as grain.
+Even where it brushed past only once
+it leaves a grain this deep.
+
+The light is the same.
+Longing stays, as grain.
+And today, again,
+I light the sea.

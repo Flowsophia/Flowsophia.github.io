@@ -1,0 +1,231 @@
+=== meta
+id: deep-light
+title_ko: 그윽한 불빛 — 등대의 선택 제3부
+title_en: Deep Light — The Lighthouse's Choice, Part III
+series: choice
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224462372098
+genre_ko: 시네마틱 발라드 · 오케스트라
+genre_en: Cinematic ballad · orchestra
+=== ko_lyrics
+수많은 배가 떠나가고
+수많은 배가 돌아왔네
+등대는 한결같이
+그 자리에서 빛을 보냈네
+어느 날 등대가
+바다에게 조용히 물었네
+나는 평생 배를 사랑했는데
+너는 무엇을 사랑하느냐
+
+바다는 한참 동안
+파도를 일으키다 말했네
+나는 떠나는 배도
+돌아오는 배도 사랑한단다
+길을 잃은 배도
+항해를 멈춘 배도
+그 모두를 품고
+다시 길을 열어준단다
+등대는 오랫동안
+바다의 말을 생각했네
+
+처음에는 빛이 좋아
+스스로 불을 밝혔고
+그다음에는 배가 좋아
+더 멀리 빛을 보냈네
+이제야 알 것 같아
+내가 정말 사랑하는 것을
+
+파도는 떠나고
+불빛은 남아
+배들은 떠나가도
+바다는 여기 있네
+나는 빛을 사랑했고
+나는 배를 사랑했네
+이제는 알 것 같아
+내가 사랑한 것은 바다
+파도는 떠나고
+불빛은 남아
+내가 비추는 모든 길에
+바다가 함께 있었네
+
+더 밝게 빛나지 않아도
+더 멀리 닿지 않아도
+누군가의 밤을 지키는
+작은 빛이면 충분하리
+빛은 나를 위한 것이었고
+빛은 배를 위한 것이었네
+그러나 이제 나의 빛은
+바다를 사랑하는 마음
+
+파도는 떠나고!
+불빛은 남아!
+세월이 흘러도
+나는 여기 있으리!
+첫 불빛의 설렘도
+찬란했던 사랑도
+모두 이 바다 안에서
+하나의 빛이 되었네
+파도는 떠나고!
+불빛은 남아!
+더 강한 빛이 아니라
+더 깊은 빛으로
+더 높은 곳이 아니라
+더 따뜻한 마음으로
+나는 오늘도
+바다를 비추리라!
+
+등대는 더 이상
+빛나는 이유를 묻지 않았네
+빛을 좋아했던 등대는
+배를 사랑하게 되었고
+배를 사랑했던 등대는
+마침내 바다를 사랑하게 되었네
+파도는 떠나고
+불빛은 남아
+=== en_lyrics
+Countless ships set out,
+countless ships came home.
+The lighthouse, unchanging,
+sent its light from the same place.
+One day the lighthouse
+quietly asked the sea:
+"All my life I have loved the ships —
+what is it that you love?"
+
+For a long while the sea
+raised its waves, then spoke:
+"I love the ships that leave
+and the ships that come home.
+The ships that have lost their way,
+the ships that have stopped sailing —
+I hold them all
+and open the way again."
+For a long time the lighthouse
+thought about the sea's words.
+
+At first I loved the light
+and lit myself on my own;
+then I loved the ships
+and sent my light farther.
+Now at last I think I know
+what it is I truly love.
+
+The waves go,
+the light remains.
+The ships sail away,
+but the sea is here.
+I loved the light,
+I loved the ships —
+now at last I know:
+what I loved was the sea.
+The waves go,
+the light remains.
+On every road I lit,
+the sea was with me.
+
+Even if I do not shine brighter,
+even if I do not reach farther,
+a small light that keeps
+someone's night is enough.
+The light was for me,
+the light was for the ships,
+but now my light
+is a heart that loves the sea.
+
+The waves go!
+The light remains!
+Though the years flow on,
+I will be here!
+The thrill of the first light,
+the radiant love —
+all of it, within this sea,
+has become one light.
+The waves go!
+The light remains!
+Not with a stronger light
+but with a deeper light,
+not to a higher place
+but with a warmer heart,
+today again
+I will light the sea!
+
+The lighthouse no longer
+asked why it shone.
+The lighthouse that loved the light
+came to love the ships,
+and the lighthouse that loved the ships
+came at last to love the sea.
+The waves go,
+the light remains.
+=== ko_poem
+수많은 배가 떠나가고
+수많은 배가 돌아왔다
+등대는 한결같이
+그 자리에서 빛을 보냈다
+
+어느 날 등대가
+바다에게 조용히 물었다
+나는 평생 배를 사랑했는데
+너는 무엇을 사랑하느냐
+
+바다는 한참 파도를 일으키다 말했다
+나는 떠나는 배도 돌아오는 배도
+길을 잃은 배도 항해를 멈춘 배도
+그 모두를 품고
+다시 길을 열어 준단다
+
+처음에는 빛이 좋아 불을 밝혔고
+그다음에는 배가 좋아 더 멀리 빛을 보냈다
+이제야 알 것 같다
+내가 사랑한 것은 바다
+
+더 밝게 빛나지 않아도
+더 멀리 닿지 않아도
+누군가의 밤을 지키는
+작은 빛이면 충분하리
+
+더 강한 빛이 아니라
+더 깊은 빛으로
+더 높은 곳이 아니라
+더 따뜻한 마음으로
+
+등대는 더 이상
+빛나는 이유를 묻지 않았다
+파도는 떠나고
+불빛은 남았다
+=== en_poem
+Ship after ship went out,
+ship after ship came home,
+and the lighthouse, unchanging,
+sent its light from the same place.
+
+One day it asked the sea, quietly:
+All my life I have loved the ships.
+What is it that you love?
+
+The sea raised its waves a long while, then said:
+I love the ships that leave and the ships that return,
+the ships that are lost and the ships that have stopped.
+I hold them all,
+and open the way again.
+
+First I loved the light, so I lit myself.
+Then I loved the ships, so I sent my light farther.
+Only now do I know:
+what I loved was the sea.
+
+No need to shine brighter,
+no need to reach farther —
+a small light that keeps
+someone's night is enough.
+
+Not a stronger light
+but a deeper one,
+not a higher place
+but a warmer heart.
+
+The lighthouse stopped asking
+why it shone.
+The waves went on.
+The light remained.
