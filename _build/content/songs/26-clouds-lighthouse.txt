@@ -1,0 +1,147 @@
+=== meta
+id: clouds-lighthouse
+title_ko: 구름과 등대
+title_en: Clouds and the Lighthouse
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224452655704
+genre_ko: 감성 발라드 · 피아노 · 스트링
+genre_en: Ballad · piano and strings
+origin: lyrics
+=== ko_lyrics
+맑은 하늘에 하얀 구름이 피어
+햇살이 그 가장자리를 물들여
+아무것도 묻지 않는 오후
+그때 나는 그냥 걷고 있었어
+
+구름이 낮아지고 하늘이 침침해져
+창문에 비친 내 얼굴이 흐려져
+그래도 나는 문을 열고 나가
+오늘도 내 길은 내 길이야
+
+구름은 바뀌어도 삶은 그대로야
+비가 와도 태풍이 와도
+등대는 한 자리에서 빛을 비추네
+등대의 빛은 항구다
+
+비가 창문을 두드리고
+바람이 지붕을 흔들어도
+구름 뒤에는 늘 같은 하늘이 있어
+너는 그 하늘을 보고 걸어
+
+구름은 바뀌어도 삶은 그대로야
+비가 와도 태풍이 와도
+등대는 한 자리에서 빛을 비추네
+등대의 빛은 항구다
+
+태풍이 와도 등대는 쓰러지지 않아
+빛은 바람보다 먼저 가 있으니까
+구름 뒤에 하늘은 언제나 있으니까
+너의 마음도 그렇게, 꺼지지 마
+
+구름 뒤에 하늘
+등대 뒤에 항구
+비가 와도 태풍이 와도
+너는 아직 여기 있으니까
+
+구름은 바뀌어도 삶은 그대로야
+비가 와도 태풍이 와도
+등대는 한 자리에서 빛을 비추네
+등대의 빛은 항구다
+우리는 그 빛 속에서 살아가
+
+항구다, 항구다, 항구다
+=== en_lyrics
+White clouds bloom in a clear sky,
+sunlight tints their edges;
+an afternoon that asks for nothing,
+and I was simply walking.
+
+The clouds sink low, the sky turns dim,
+my face in the window blurs,
+but still I open the door and go;
+today my road is still my road.
+
+The clouds may change, but life stays the same;
+come rain, come typhoon,
+the lighthouse shines from one place.
+The lighthouse's light is a harbor.
+
+Though rain knocks at the window
+and wind shakes the roof,
+the same sky is always behind the clouds;
+look at that sky and walk.
+
+The clouds may change, but life stays the same;
+come rain, come typhoon,
+the lighthouse shines from one place.
+The lighthouse's light is a harbor.
+
+Even in a typhoon the lighthouse does not fall,
+because the light has gone ahead of the wind,
+because the sky is always behind the clouds;
+so let your heart, too, not go out.
+
+Behind the clouds, the sky;
+behind the lighthouse, the harbor;
+come rain, come typhoon,
+you are still here.
+
+The clouds may change, but life stays the same;
+come rain, come typhoon,
+the lighthouse shines from one place.
+The lighthouse's light is a harbor;
+we live inside that light.
+
+A harbor, a harbor, a harbor.
+=== ko_poem
+맑은 하늘에 하얀 구름이 피고
+햇살이 그 가장자리를 물들이던
+아무것도 묻지 않는 오후
+나는 그냥 걷고 있었다
+
+구름이 낮아지고 하늘이 침침해져
+창문에 비친 얼굴이 흐려져도
+나는 문을 열고 나간다
+오늘도 내 길은 내 길이다
+
+비가 창문을 두드리고
+바람이 지붕을 흔들어도
+구름 뒤에는 늘 같은 하늘이 있다
+
+태풍이 와도 등대는 쓰러지지 않는다
+빛은 바람보다 먼저 가 있으니까
+너의 마음도 그렇게
+꺼지지 말기를
+
+구름 뒤에 하늘
+등대 뒤에 항구
+구름은 바뀌어도 삶은 그대로이고
+등대의 빛은 항구다
+우리는 그 빛 속에서 살아간다
+=== en_poem
+White clouds bloomed in a clear sky,
+sunlight tinting their edges —
+an afternoon that asked for nothing,
+and I was simply walking.
+
+The clouds sank low, the sky went dim,
+my face in the window blurred,
+and still I opened the door and went.
+Today my road is still my road.
+
+Though rain knocks at the window
+and wind shakes the roof,
+the same sky waits behind the clouds.
+
+Even in a typhoon the lighthouse does not fall;
+the light has already gone ahead of the wind.
+So let your heart, too,
+not go out.
+
+Behind the clouds, the sky.
+Behind the lighthouse, the harbor.
+The clouds change; life stays.
+The lighthouse's light is a harbor,
+and we live inside that light.

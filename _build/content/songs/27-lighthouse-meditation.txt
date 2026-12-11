@@ -1,0 +1,135 @@
+=== meta
+id: lighthouse-meditation
+title_ko: 등대의 명상
+title_en: The Lighthouse's Meditation
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224439701794
+genre_ko: 클래식 크로스오버 · 심포닉 록 발라드
+genre_en: Classical crossover · symphonic rock ballad
+origin: poem
+=== ko_lyrics
+구비치는 파도가 나를 안을 때
+그것이 바다의 사랑임을 안다
+어둠을 뚫고 뻗어 가는 빛줄기
+그것이 바다를 향한 나의 고백
+
+꽃은 향기를 실어 나비에게 보내고
+나비는 날개의 떨림으로 꽃잎을 쓰다듬네
+나무는 가지를 뻗어 새를 품고
+새는 깃털을 부벼 나무의 외로움을 달래네
+
+아, 세상의 모든 사랑은
+이토록 다른 몸짓을 하고 있구나
+
+사랑을 말하는 입술은 저마다 달라도
+그 깊이와 무게는 한 뼘도 다르지 않아
+모든 사랑은 같은 빛으로 흐르고
+존재하는 모든 사랑은 눈부시게 귀하다
+
+곤충들의 매서운 습격 속에서
+들짐승이 발치를 흔드는 두려움 속에서
+바다와는 다른 먼 산자락 풍경 속에서
+부딪히고 부서지며 나는 깨닫네
+
+사랑을 말하는 입술은 저마다 달라도
+그 깊이와 무게는 한 뼘도 다르지 않아
+모든 사랑은 같은 빛으로 흐르고
+존재하는 모든 사랑은 눈부시게 귀하다
+
+오늘도 나는 거친 파도 위에서
+먼 산 숲속의 생명까지 품으며
+가장 평등하고 눈부신 빛을
+멀리, 더 멀리 띄워 보낸다
+=== en_lyrics
+When the rolling waves hold me close,
+I know it is the sea's love;
+the beam that reaches through the dark
+is my confession to the sea.
+
+The flower sends its fragrance to the butterfly,
+the butterfly strokes the petal with trembling wings;
+the tree reaches out its branches to hold the birds,
+the bird rubs its feathers to ease the tree's loneliness.
+
+Ah, every love in the world
+moves in such different ways.
+
+The lips that speak of love are all different,
+yet not a hand's breadth apart in depth or weight;
+every love flows as the same light,
+and every love that exists is dazzlingly precious.
+
+Through the fierce assault of insects,
+through the fear of beasts shaking the ground at my feet,
+in far mountain landscapes unlike the sea,
+colliding and breaking, I come to know:
+
+the lips that speak of love are all different,
+yet not a hand's breadth apart in depth or weight;
+every love flows as the same light,
+and every love that exists is dazzlingly precious.
+
+Today again, above the rough waves,
+holding even the lives in the far mountain forests,
+I send the most equal, most dazzling light
+far away, and farther still.
+=== ko_poem
+구비치는 파도가 거친 품으로 등대를 안을 때,
+그것이 바다의 아낌없는 사랑임을 안다.
+어둠을 뚫고 뻗어 나가는 한 줄기 길고 긴 빛줄기,
+그것이 바다를 향한 나의 간절한 고백임을 안다.
+
+꽃이 아득한 향기를 실어 나비에게 보낼 때,
+나비가 여린 날개의 떨림으로 꽃잎을 가만히 쓰다듬을 때,
+나무가 밤낮으로 가지를 뻗어 하늘을 나는 새를 품어줄 때,
+
+그 품에 앉은 새가 깃털을 부벼 나무의 외로움을 달래줄 때,
+아, 세상의 모든 사랑은 이토록 다른 몸짓을 하고 있구나.
+
+때로는 윙윙거리는 곤충들의 매서운 습격 속에서,
+때로는 거친 들짐승들이 발치를 흔들고 지나가는 두려움 속에서,
+내가 서 있는 바다와는 전혀 다른 저 아득한 산자락의 낯선 풍경 속에서,
+수많은 다름을 겪고, 부딪히고, 부서지며
+나는 비로소 고요히 깨닫는다.
+
+사랑을 말하는 입술은 저마다 다르고
+사랑을 품는 생명의 모양새는 모두 제각각이지만,
+그 깊이와 무게에는 단 한 뼘의 차이도 없다는 것을.
+모든 사랑은 결국 같은 빛으로 흐르며,
+이 거대한 우주 속에서
+존재하는 모든 사랑은 그 자체로 눈부시게 귀하다는 것을.
+
+오늘도 기억 속의 나는 거친 파도 위에,
+저 아득한 산 위의 모든 숲속 생명들까지 남김없이 품으며,
+세상에서 가장 평등하고 눈부신 빛을 저 멀리, 더 멀리 띄워 보낸다.
+=== en_poem
+When the rolling waves hold the lighthouse in their rough embrace,
+I know it is the sea's unsparing love.
+When one long beam reaches out through the dark,
+I know it is my earnest confession to the sea.
+
+When the flower sends its distant fragrance to the butterfly,
+when the butterfly strokes the petal with the tremble of its fragile wings,
+when the tree reaches out its branches day and night to hold the birds of the sky,
+
+when the bird settled in that embrace rubs its feathers to ease the tree's loneliness —
+ah, every love in the world moves in such different ways.
+
+Sometimes in the fierce assault of buzzing insects,
+sometimes in the fear of wild beasts shaking the ground at my feet,
+in the strange landscape of far mountains so unlike the sea where I stand,
+living through countless differences, colliding, breaking,
+I come at last, quietly, to know:
+
+the lips that speak of love are each different,
+the shapes of the lives that hold love are all their own,
+yet in depth and weight there is not a hand's breadth between them.
+Every love flows, in the end, as the same light,
+and in this vast universe
+every love that exists is dazzlingly precious in itself.
+
+Today again, the self I remember stands above the rough waves
+and, holding every living thing in the far mountain forests,
+sends the most equal, most dazzling light far, and farther still.
