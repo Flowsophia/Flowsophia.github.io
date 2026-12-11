@@ -1,0 +1,187 @@
+=== meta
+id: light-speaks
+title_ko: 빛이 어둠에게 말한다
+title_en: Light Speaks to Darkness
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224479767581
+genre_ko: 랩 · 오페라 · 클래식 · 댄스 비트 크로스오버
+genre_en: Rap, opera, classical and dance-beat crossover
+origin: lyrics
+=== ko_lyrics
+어둠은 넓다, 빛보다 넓다
+하지만 어둠은 말이 없다
+
+어둠이 널 삼키려 해도 너는 서 있어
+비극들이 말했잖아, 그게 스승이래
+로미오는 어둠 속에서 사랑을 배웠고
+햄릿은 어둠 속에서 질문을 던졌어
+리어왕은 어둠 속에서 길을 잃었고
+맥베스는 어둠 속에서 무너졌어
+비극은 피해 갈 게 아니야, 읽을 거야
+비극은 달콤해, 즐기는 내가 등대야
+내 에너지는 적지만 손은 간다
+어렵지만 한다, 그게 나의 방식이야
+
+빛은 직진한다, 한 방향을 향한다
+어둠은 품는다, 모든 것을 안는다
+그래서 나는 어둠을 이기지 않아
+어둠을 존중하고 말을 건넨다
+
+빛이 부르면 어둠이 온다
+그게 만남이다
+어둠은 말이 없다
+빛이 먼저 말한다
+비추면 어둠도 대답한다
+
+한 줄기의 불빛이 닿는 곳은 그 주변뿐
+그 너머는 여전히 밤이다
+그러니 어둠 전체를 밝히려 하지 않는다
+내 빛을 어둠에게 보낸다
+배움의 요청으로
+한 줄기의 불빛으로
+
+어둠이 메시지를 갖고 있지 않으니
+빛이 던져야 어둠이 받는 거야
+선과 악 따지지 마
+이건 전쟁 아니야, 커뮤니케이션이야
+어둠을 악마로 보지 마
+어둠은 스승이야, 비극의 교실이야
+내가 비추면 어둠이 말한다
+그게 등대의 노래, 오늘 밤 시작한다
+
+빛이 부르면 어둠이 온다
+그게 만남이다
+어둠은 말이 없다
+빛이 먼저 말한다
+비추면 어둠도 대답한다
+
+어렵지만, 어렵지만 한다
+내 빛이 작다는 걸 안다
+그래도 비춘다
+비추지 않으면 어둠은 침묵한다
+
+빛이 부르면…
+어둠이 온다…
+그게 만남이다…
+=== en_lyrics
+Dark is wide, wider than light,
+but dark has no voice.
+
+Even when dark tries to swallow you, you stand.
+The tragedies all said it — that's the teacher.
+Romeo learned love inside the dark,
+Hamlet threw questions into the dark,
+King Lear lost his way in the dark,
+Macbeth fell apart in the dark.
+Tragedy isn't something to run from — read it.
+Tragedy is sweet — I savor it, I'm the lighthouse.
+My energy is small, but my hands still move.
+Hard, but I do — that's my way.
+
+Light moves straight, it aims one way;
+darkness holds, it takes everything in.
+So I don't defeat the dark;
+I honor it and speak to it.
+
+When light calls, dark comes.
+That is a meeting.
+Dark has no words;
+light speaks first.
+When you shine, dark answers too.
+
+One beam reaches only its edge;
+beyond it, still night.
+So I don't try to light the whole dark.
+I send my light to the dark
+as a request to learn,
+one beam of light.
+
+Dark carries no message of its own,
+so light must throw, and dark receives.
+Don't split it into good and evil —
+this isn't war, it's communication.
+Don't see dark as the devil;
+dark is the teacher, the classroom of tragedy.
+When I shine, dark speaks.
+That's the lighthouse song — it starts tonight.
+
+When light calls, dark comes.
+That is a meeting.
+Dark has no words;
+light speaks first.
+When you shine, dark answers too.
+
+Hard, but still I do.
+I know my light is small.
+Still I shine.
+If I don't shine, dark stays quiet.
+
+When light calls…
+dark comes…
+That is a meeting…
+=== ko_poem
+어둠은 빛보다 넓다
+그러나 어둠은 말이 없다
+
+로미오는 어둠 속에서 사랑을 배웠고
+햄릿은 어둠 속에서 질문을 던졌다
+리어왕은 어둠 속에서 길을 잃었고
+맥베스는 어둠 속에서 무너졌다
+비극은 피해 갈 것이 아니라 읽을 것
+어둠은 스승이고, 비극의 교실이다
+
+빛은 직진하여 한 방향을 향하고
+어둠은 품어서 모든 것을 안는다
+그래서 나는 어둠을 이기려 하지 않는다
+어둠을 존중하고 말을 건넨다
+
+한 줄기 불빛이 닿는 곳은 그 주변뿐
+그 너머는 여전히 밤이다
+어둠 전체를 밝히려 하지 않고
+배움을 청하듯
+내 작은 빛을 어둠에게 보낸다
+
+이것은 전쟁이 아니라 대화다
+빛이 먼저 말하고
+비추면 어둠도 대답한다
+빛이 부르면 어둠이 온다
+그것이 만남이다
+
+내 빛이 작다는 것을 안다
+어렵지만 그래도 비춘다
+비추지 않으면
+어둠은 끝내 침묵하니까
+=== en_poem
+The dark is wider than the light,
+but the dark has no voice.
+
+Romeo learned love in the dark,
+Hamlet threw his questions into it,
+Lear lost his way in the dark,
+Macbeth fell apart in it.
+Tragedy is not to be run from but read;
+the dark is a teacher, a classroom of tragedy.
+
+Light goes straight, toward one direction;
+the dark holds, taking everything in.
+So I do not try to defeat the dark.
+I honor it and speak to it.
+
+One beam reaches only its own edge;
+beyond it, still night.
+I do not try to light the whole of it.
+As if asking to learn,
+I send my small light into the dark.
+
+This is not war but conversation.
+Light speaks first,
+and when it shines, the dark answers.
+When light calls, the dark comes.
+That is a meeting.
+
+I know my light is small.
+It is hard, and still I shine,
+because if I don't,
+the dark stays silent to the end.

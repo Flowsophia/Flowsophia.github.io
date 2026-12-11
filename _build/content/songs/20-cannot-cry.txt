@@ -1,0 +1,129 @@
+=== meta
+id: cannot-cry
+title_ko: 등대 — 나는 울지 못하는 등대
+title_en: The Lighthouse — I Am a Lighthouse That Cannot Cry
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224437373638
+genre_ko: 피아노 · 오케스트라 · 오페라 크로스오버 발라드
+genre_en: Piano, orchestra and operatic crossover ballad
+origin: lyrics
+=== ko_lyrics
+나는 울지 못하는 등대
+
+그대 머물던 자리에
+햇살만 홀로 내려앉고
+불러도 불러보아도
+돌아오는 건 바람의 흔적뿐
+
+등대, 등대
+나는 그대의 등대
+돌아오지 않아도
+밤새 그대를 밝히리
+차마 꺼지지 못하는 이 불빛
+
+울고 싶어도 눈물은 메마르고
+빛이 되어 스스로 타오르네
+감고 싶은 두 눈을
+밤이 다하도록 뜨고 있으니
+
+등대, 등대
+나는 그대의 등대
+돌아오지 않아도
+밤새 그대를 밝히리
+차마 꺼지지 못하는 이 불빛
+
+눈 감으면 그대 올까 하여
+한 번도 감지 못한 긴 밤
+울지도 못한 채 타오르는
+이 사무치는 불빛이 나이거늘
+
+등대, 등대
+꺼지지 않는 등대
+눈 감지 못한 채
+오늘도 그대의 등대
+등대, 등대
+영원히 그대의 등대
+=== en_lyrics
+I am a lighthouse that cannot cry.
+
+On the place where you used to stay
+only sunlight settles, alone;
+I call and call again,
+and all that comes back is the trace of the wind.
+
+Lighthouse, lighthouse,
+I am your lighthouse;
+even if you don't come back
+I will light you all night long —
+this light that cannot bring itself to go out.
+
+I want to cry, but my tears have run dry;
+I burn myself into light.
+These eyes that long to close
+I keep open until the night is done.
+
+Lighthouse, lighthouse,
+I am your lighthouse;
+even if you don't come back
+I will light you all night long —
+this light that cannot bring itself to go out.
+
+Thinking you might come if I closed my eyes,
+long nights I never once closed them;
+burning without even weeping,
+this aching light is what I am.
+
+Lighthouse, lighthouse,
+a lighthouse that does not go out;
+unable to close my eyes,
+your lighthouse again today.
+Lighthouse, lighthouse,
+your lighthouse forever.
+=== ko_poem
+나는 울지 못하는 등대
+
+그대 머물던 자리에
+햇살만 홀로 내려앉고
+불러도 불러 보아도
+돌아오는 건 바람의 흔적뿐
+
+울고 싶어도 눈물은 메마르고
+나는 빛이 되어 스스로 타오른다
+감고 싶은 두 눈을
+밤이 다하도록 뜨고 있다
+
+눈 감으면 그대 올까 하여
+한 번도 감지 못한 긴 밤
+울지도 못한 채 타오르는
+이 사무치는 불빛이 나이거늘
+
+돌아오지 않아도
+밤새 그대를 밝힌다
+차마 꺼지지 못하는 불빛
+오늘도, 영원히
+그대의 등대
+=== en_poem
+I am a lighthouse that cannot cry.
+
+On the place where you used to stay
+only sunlight settles, alone.
+I call and call again,
+and all that returns is the trace of the wind.
+
+I want to weep, but my tears have dried;
+I burn myself into light.
+These eyes that long to close
+I keep open until the night is done.
+
+Thinking you might come if I closed them,
+through long nights I never once did.
+Burning without even weeping,
+this aching light is what I am.
+
+Even if you never return,
+I light you all night long —
+a light that cannot bring itself to go out,
+today, and always,
+your lighthouse.

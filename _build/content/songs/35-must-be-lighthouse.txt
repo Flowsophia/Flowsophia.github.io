@@ -1,0 +1,229 @@
+=== meta
+id: must-be-lighthouse
+title_ko: 등대여야 한다 — 겸손을 배우는 빛
+title_en: I Must Be a Lighthouse — A Light Learning Humility
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224476355002
+genre_ko: 서정 발라드
+genre_en: Lyrical ballad
+origin: lyrics
+=== ko_lyrics
+하나의 빛, 한 곳뿐
+등대의 전부는 그것뿐
+그래도 천천히, 충실히 도네
+좌로, 우로
+그리지 못한 바다 위로
+
+등대는 알고 있어
+전체를 알 수 없다는 걸
+전체를 알 수 없다는 걸
+하지만 비추는 만큼은 안다
+그 빛이 전부인지는 몰라도
+알고 있다는 사실을 알고
+부분이라는 사실도 안다
+그것이 겸손이야
+
+모든 해안에 고개 숙여
+모든 날씨에, 모든 상처에
+가르쳐 줘, 더 가르쳐 줘
+겸손에서 더 많이 배우겠어
+
+빛이여, 가르쳐 달라
+어둠이여, 가르쳐 달라
+아직 배우는 중이야
+등대가 되는 법을
+
+보이지 않는 떨림이 먼저 와
+끝을 알 수 없는 어둠 속을 헤맬 때
+기다리는 눈이 어둠에 잠겨도
+등대는 빛을 밝혀야 한다
+
+답을 달라는 소리에
+빈손은 무거워져도
+답을 만들어내지 못한 채
+이 밤을 견디며
+등대는 빛을 지켜야 한다
+
+기름이 다 타기 전까진
+한 줄기의 빛만 쥐고
+남은 어둠은 맡은 몫이 아니야
+시야는 좁고 시간은 빨라
+미처 못 본 파도들이 지나가도
+다시 돌고, 다시 찾아
+기운이 다할 때까지 찾아
+끝까지 등대여야 한다
+
+누군가 길을 잃었다 해도
+비출 수 있는 곳은 여기뿐
+그래도 이 한 칸을
+끝까지 지키겠어
+
+정교한 계산이 닿지 않는 자리
+길 잃은 모든 이에게
+같은 파도였던 기억을
+노래에 실어 보내리
+
+전력이 다하는 밤에도
+불은 꺼지지 않으려 애써
+보이지 않는 것까지
+사랑하려는 불빛
+
+눈이 내리는 것처럼
+소리 없이 쌓이는 질문들
+다 녹지 않아도 괜찮아
+봄이 오면 알게 되니까
+
+등대여, 빛을 밝혀
+기름이 떨어지고 렌즈가 흐려져도
+한 방향을 오래 바라보는 일
+등대의 존재를 증명하는 법
+끝까지 등대여야 한다
+끝까지 등대여야 한다
+=== en_lyrics
+One light, one place —
+that is all a lighthouse is.
+Yet it turns, slow and faithful,
+sweeping left, then right,
+across a sea it cannot map.
+
+And the lighthouse knows this:
+I do not know the whole.
+I do not know the whole.
+But what I shine upon —
+that much, I know.
+I do not know if it is everything.
+I only know I know it.
+And I know it is a part.
+That is what humility is.
+
+So I bow to every shore,
+to every weather, every wound.
+Teach me. Teach me more.
+From humility, learn more.
+
+Light — teach me.
+Darkness — teach me.
+I am still learning
+how to be a lighthouse.
+
+An unseen trembling comes first,
+drifting through a dark with no edge.
+Even when the waiting eyes go blind,
+I am a lighthouse — I only shine.
+
+When they ask for an answer,
+my empty hands grow heavy.
+This self that cannot make,
+I will not let go — not tonight.
+
+While the oil still burns,
+one thread of light is all I hold.
+The rest of the dark was never mine.
+The lens is small, the hours run quick,
+waves I missed still slip away —
+yet I turn, and turn, and search,
+until the fuel is gone.
+
+If someone is lost out there,
+all I can reach is this small place.
+Still, this one square of sea
+I will guard until the end.
+
+Where no equation holds,
+where every soul gets lost —
+I was that same wave, too.
+Let this song carry it home.
+
+On nights the power runs dry,
+the flame keeps trying not to die,
+loving even what it cannot see.
+
+Like snow that falls in silence,
+questions gather without a sound.
+They need not all melt —
+spring will teach us why.
+
+Lighthouse — I am a lighthouse.
+Though the oil runs low, the lens grows dim,
+to look one way, and keep looking,
+is how I know I'm still me.
+I must be a lighthouse.
+I must be a lighthouse.
+=== ko_poem
+하나의 빛, 한 곳뿐
+그것이 등대의 전부다
+그래도 천천히, 충실히 돈다
+그리지 못한 바다 위로
+
+등대는 안다
+전체를 알 수 없다는 것을
+다만 비추는 만큼은 안다
+알고 있다는 사실을 알고
+그것이 부분이라는 사실도 안다
+그것이 겸손이다
+
+빛이여, 가르쳐 다오
+어둠이여, 가르쳐 다오
+나는 아직
+등대가 되는 법을 배우는 중이다
+
+답을 달라는 소리에 빈손이 무거워져도
+기름이 다 타기 전까지
+한 줄기의 빛만 쥐고
+남은 어둠은 내 몫이 아니라고
+다시 돌고, 다시 찾는다
+
+누군가 길을 잃었다 해도
+내가 비출 수 있는 곳은 여기뿐
+그래도 이 한 칸의 바다를
+끝까지 지키겠다
+
+눈이 내리는 것처럼
+소리 없이 쌓이는 질문들
+다 녹지 않아도 괜찮다
+봄이 오면 알게 되니까
+
+기름이 떨어지고 렌즈가 흐려져도
+한 방향을 오래 바라보는 일
+그것이 나를 증명하는 법
+끝까지, 등대여야 한다
+=== en_poem
+One light, one place —
+that is all a lighthouse is.
+Still it turns, slow and faithful,
+over a sea it cannot map.
+
+The lighthouse knows
+it cannot know the whole.
+It knows only what it lights,
+knows that it knows it,
+and knows that it is a part.
+That is humility.
+
+Light, teach me.
+Darkness, teach me.
+I am still learning
+how to be a lighthouse.
+
+When they ask for answers and my empty hands grow heavy,
+until the oil burns out
+I hold one thread of light;
+the rest of the dark was never mine,
+and I turn again, and search again.
+
+If someone is lost out there,
+all I can light is this place.
+Still, this one square of sea
+I will guard to the end.
+
+Like snow falling in silence,
+questions gather without a sound.
+They need not all melt;
+spring will teach us why.
+
+Though the oil runs low and the lens grows dim,
+to look one way, and keep looking,
+is how I prove myself.
+To the end, I must be a lighthouse.

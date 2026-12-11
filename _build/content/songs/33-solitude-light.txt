@@ -1,0 +1,281 @@
+=== meta
+id: solitude-light
+title_ko: 고독도 빛이 된다
+title_en: Even Solitude Becomes Light
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224462719636
+genre_ko: 오리지널 크로스오버
+genre_en: Original crossover
+origin: lyrics
+=== ko_lyrics
+별빛마저 잠든 이 밤
+바다는 소리를 잃고
+파도마저 숨을 멈춘 곳에
+홀로 선 등대 하나
+
+아무도 묻지 않는 이 밤
+등대는 묻는다
+누구를 위해 빛나는가
+
+가슴이 아프다
+이유도 모르는 이 밤
+하늘에는 별이 없고
+바다에는 파도 소리조차 없다
+
+날아가던 새는 어디에 있는가
+나를 바라보던 배는 어디에 있는가
+모두가 떠난 자리
+남겨진 것은 기다림뿐
+
+아아, 그리움이여
+왜 떠나지 않는가
+
+빛나라, 고독아
+어둠보다 깊은 사랑아
+아무도 바라보지 않아도
+여기 살아 있다
+
+그리움은 노래
+기다림은 숨결
+오늘도 빛난다
+누군가 돌아올 그날까지
+
+어느 날 바람이 물었다
+왜 그렇게 외롭게 서 있느냐고
+외로운 게 아니라
+기다리는 거라고
+
+새가 날아와 내 어깨에 앉고
+파도가 돌아와 발끝을 적시네
+멀리서 작은 배 하나
+불빛을 따라 다가오네
+
+반갑구나, 친구야
+얼마나 먼 길을 돌아왔느냐
+말하지 않아도 괜찮아
+왔다는 것만으로 충분해
+
+빛나라, 사랑아
+바다보다 넓은 마음아
+만남은 짧아도 아름답고
+그 순간은 영원보다 깊다
+
+춤추어라, 파도야
+노래하라, 바람아
+오늘 밤 우리는 하나다
+고독마저 노래가 된다
+
+그러나 새는 다시 날아가고
+배는 수평선 너머로 떠나간다
+파도는 밀려왔다 돌아가고
+바람은 이름도 남기지 않는다
+
+가지 말라고 말하지 않으리
+머물러 달라 붙잡지도 않으리
+만남이 아름다웠기에
+헤어짐도 사랑하리라
+
+아아, 친구여
+부디 평안히 가거라
+
+빛나라! 고독아!
+결코 슬픔만이 아니었다
+
+그리움이 있었기에 기다렸고
+기다림이 있었기에 만났으며
+만남이 있었기에 사랑했고
+사랑했기에 보내줄 수 있었다
+
+빛나라! 등대여!
+어둠을 원망하지 말아라
+누군가 돌아오지 않아도
+빛은 사라지지 않는다
+
+오늘도 빛난다!
+오늘도 빛난다!
+
+모두가 고독하다
+바다도 새도
+그리고 나도
+
+그러나 고독은
+사랑이 머물다 간 자리
+
+오늘도 그 자리를 비춘다
+=== en_lyrics
+On this night when even the starlight sleeps,
+the sea has lost its voice,
+and where even the waves hold their breath
+stands one lone lighthouse.
+
+On this night that no one asks,
+the lighthouse asks:
+for whom do I shine?
+
+My heart aches
+on this night, without knowing why;
+there are no stars in the sky
+and not even the sound of waves on the sea.
+
+Where is the bird that was flying by?
+Where is the ship that used to watch me?
+In the place everyone has left
+only waiting remains.
+
+Ah, longing,
+why won't you leave?
+
+Shine, O solitude,
+love deeper than the dark;
+though no one is looking,
+here I am, alive.
+
+Longing is a song,
+waiting is a breath;
+today again I shine
+until the day someone returns.
+
+One day the wind asked
+why I stand so lonely;
+I'm not lonely, I said —
+I'm waiting.
+
+A bird flies in and lands on my shoulder,
+the waves return to wet my feet;
+far off, one small boat
+comes closer, following the light.
+
+How glad I am, my friend —
+how long a road you've come round by!
+You needn't say a thing;
+that you came is enough.
+
+Shine, O love,
+heart wider than the sea;
+a meeting, though short, is beautiful,
+and that moment is deeper than forever.
+
+Dance, waves;
+sing, wind;
+tonight we are one,
+and even solitude becomes a song.
+
+But the bird flies off again,
+the boat leaves beyond the horizon,
+the waves roll in and go back,
+and the wind leaves not even a name.
+
+I won't say don't go,
+I won't hold you and beg you to stay;
+because the meeting was beautiful
+I will love the parting too.
+
+Ah, my friend,
+go in peace.
+
+Shine! O solitude!
+It was never only sorrow.
+
+Because there was longing, I waited;
+because there was waiting, we met;
+because we met, I loved;
+because I loved, I could let you go.
+
+Shine! O lighthouse!
+Do not resent the dark;
+even if no one returns,
+the light does not disappear.
+
+Today again I shine!
+Today again I shine!
+
+Everyone is alone —
+the sea, the bird,
+and I.
+
+But solitude
+is the place where love stayed for a while.
+
+Today again I light that place.
+=== ko_poem
+별빛마저 잠든 밤
+바다는 소리를 잃고
+파도마저 숨을 멈춘 곳에
+홀로 선 등대 하나가 묻는다
+누구를 위해 빛나는가
+
+날아가던 새는 어디에 있는가
+나를 바라보던 배는 어디에 있는가
+모두가 떠난 자리에 남은 것은 기다림뿐
+왜 그렇게 외롭게 서 있느냐고 바람이 물었다
+외로운 게 아니라, 기다리는 거라고
+
+어느 날 새가 날아와 어깨에 앉고
+파도가 돌아와 발끝을 적시고
+작은 배 하나가 불빛을 따라 다가왔다
+말하지 않아도 괜찮아
+왔다는 것만으로 충분해
+
+만남은 짧아도 아름답고
+그 순간은 영원보다 깊다
+오늘 밤 우리는 하나
+고독마저 노래가 된다
+
+그러나 새는 다시 날아가고
+배는 수평선 너머로 떠나간다
+가지 말라고 말하지 않으리
+만남이 아름다웠기에
+헤어짐도 사랑하리라
+
+그리움이 있었기에 기다렸고
+기다림이 있었기에 만났으며
+만남이 있었기에 사랑했고
+사랑했기에 보내줄 수 있었다
+
+모두가 고독하다
+바다도, 새도, 그리고 나도
+그러나 고독은
+사랑이 머물다 간 자리
+오늘도 그 자리를 비춘다
+=== en_poem
+On a night when even the starlight sleeps,
+the sea has lost its voice,
+and where even the waves hold their breath
+one lone lighthouse asks:
+for whom do I shine?
+
+Where is the bird that was flying by?
+Where is the ship that used to watch me?
+In the place everyone has left, only waiting remains.
+Why do you stand so lonely? the wind asked.
+I'm not lonely. I'm waiting.
+
+One day a bird landed on my shoulder,
+the waves came back to wet my feet,
+and a small boat followed the light in.
+You needn't say a thing;
+that you came is enough.
+
+A meeting, though short, is beautiful,
+and the moment is deeper than forever.
+Tonight we are one,
+and even solitude becomes a song.
+
+But the bird flies off again,
+the boat leaves beyond the horizon.
+I won't say don't go.
+Because the meeting was beautiful
+I will love the parting too.
+
+Because there was longing, I waited;
+because there was waiting, we met;
+because we met, I loved;
+because I loved, I could let you go.
+
+Everyone is alone —
+the sea, the bird, and I.
+But solitude
+is the place where love stayed for a while,
+and today again I light that place.

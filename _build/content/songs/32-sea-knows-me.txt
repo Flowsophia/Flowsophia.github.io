@@ -1,0 +1,291 @@
+=== meta
+id: sea-knows-me
+title_ko: 바다는 나를 안다
+title_en: The Sea Knows Me
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224451863667
+genre_ko: 희망의 발라드 · 파도와 포말의 노래
+genre_en: Ballad of hope · a song of waves and sea foam
+origin: lyrics
+=== ko_lyrics
+저기, 저 하얀 것
+이름도 모르는 하얀 것
+돌 위에 잠시 내려앉아
+햇살 속에 숨을 쉬다가
+바람 한 번 스쳐 가니
+어느새 사라져 버렸네
+
+파도야, 와라 와라
+등대 아래 바위들아
+부딪히고 부서져라
+오늘도 아침이 밝으니까
+
+하얀 포말 피어난다
+눈부시게, 신이 나게
+누가 보아도 즐거운 아침
+바다가 웃음을 터뜨린다
+
+손을 뻗어 보아도
+손끝에 닿지 않는 것들
+잠시 머물다 떠나가는
+저 하얀 빛의 조각들
+
+사라진다고 끝은 아니야
+다시 밀려올 파도가 있으니
+
+잡을 수 없어도
+나는 또 뻗는다
+등대의 빛이
+바다 끝까지 가 있으니까
+닿을 수 없어도
+나는 또 뻗는다
+포말이 부서져도
+바다는 나를 안다
+바다는 나를 안다
+
+아, 벌써 사라졌구나
+조금은 아쉽고 슬프지만
+괜찮아, 저기 또 온다
+새로운 파도가 달려온다
+
+어제의 물결은 떠났어도
+오늘의 바다는 다시 웃고
+등대는 말없이 서서
+그 모든 아침을 비춘다
+
+잠깐 피었다 사라진다고
+아름답지 않은 것은 아니야
+짧은 순간에도 온 세상을
+눈부시게 빛낼 수 있으니
+
+바람이 불면 휩쓸리고
+비가 오면 넘어지기도 하지
+하지만 다시 일어서는 너를
+나는 오래도록 기억하리
+
+흔들리는 것은 살아 있다는 것
+다시 손을 뻗는 것은 희망이라는 것
+
+잡을 수 없어도
+나는 또 뻗는다
+등대의 빛이
+바다 끝까지 가 있으니까
+닿을 수 없어도
+나는 또 뻗는다
+포말이 부서져도
+바다는 나를 안다
+바다는 나를 안다
+
+어쩌면 나도
+저 하얀 포말 하나
+끝없는 시간의 바다 위에
+잠시 피어나는 작은 생명
+
+누군가 나를 기억하지 못해도
+내가 지나간 자리가 사라져도
+한 번은 눈부시게 살아 있었다고
+저 넓은 바다는 알고 있겠지
+
+잡을 수 없어도
+나는 또 뻗는다
+등대의 빛이
+바다 끝까지 가 있으니까
+사라진다 해도
+나는 또 피어난다
+포말이 부서져도
+바다는 나를 안다
+
+바람아, 다시 불어라
+파도야, 다시 밀려와라
+수없이 부서지는 순간에도
+나는 살아 있음을 노래한다
+
+저기, 또 하얀 것이 온다
+이름도 모르는 하얀 것
+잠시 피었다 사라져도
+나는 오늘을 사랑한다
+
+바다는 나를 안다
+바다는 나를 안다
+바다는…
+나를 안다
+=== en_lyrics
+Look there, that white thing,
+a white thing I can't even name,
+settling for a moment on the rock,
+breathing in the sunlight —
+one brush of the wind,
+and before I knew it, it was gone.
+
+Waves, come on, come on,
+you rocks beneath the lighthouse,
+crash and break apart;
+morning is breaking again today.
+
+White foam blooms,
+dazzling, full of joy;
+a morning anyone would delight in,
+the sea bursting into laughter.
+
+However I reach out my hand,
+things my fingertips cannot touch —
+those white fragments of light
+that stay a moment and leave.
+
+Vanishing is not the end;
+there are waves still to roll in.
+
+Though I can't hold it,
+I reach out again,
+because the lighthouse's light
+has gone to the end of the sea.
+Though I can't reach it,
+I reach out again;
+though the foam breaks apart,
+the sea knows me,
+the sea knows me.
+
+Ah, it's gone already —
+a little sad, a little sorry,
+but it's all right, here comes another,
+a new wave running in.
+
+Yesterday's waters have gone,
+but today's sea laughs again,
+and the lighthouse stands without a word,
+lighting every one of those mornings.
+
+Blooming a moment and vanishing
+does not make a thing less beautiful;
+even in so short a moment
+it can make the whole world dazzle.
+
+When the wind blows we're swept away,
+when it rains we sometimes fall,
+but you who stand up again
+I will remember for a long, long time.
+
+To sway is to be alive;
+to reach out again is hope.
+
+Though I can't hold it,
+I reach out again,
+because the lighthouse's light
+has gone to the end of the sea.
+Though I can't reach it,
+I reach out again;
+though the foam breaks apart,
+the sea knows me,
+the sea knows me.
+
+Perhaps I, too,
+am one of those white flecks of foam,
+a small life blooming for a moment
+on the endless sea of time.
+
+Even if no one remembers me,
+even if the place I passed disappears,
+that I was once dazzlingly alive —
+that wide sea will know.
+
+Though I can't hold it,
+I reach out again,
+because the lighthouse's light
+has gone to the end of the sea.
+Though I may vanish,
+I bloom again;
+though the foam breaks apart,
+the sea knows me.
+
+Wind, blow again;
+waves, roll in again;
+even in the countless moments of breaking
+I sing that I am alive.
+
+Look there, another white thing comes,
+a white thing I can't even name;
+though it blooms a moment and vanishes,
+I love today.
+
+The sea knows me,
+the sea knows me,
+the sea…
+knows me.
+=== ko_poem
+저기, 저 하얀 것
+이름도 모르는 하얀 것
+돌 위에 잠시 내려앉아 햇살 속에 숨 쉬다가
+바람 한 번 스쳐 가니
+어느새 사라져 버렸다
+
+파도가 바위에 부딪혀 부서지고
+하얀 포말이 피어난다
+누가 보아도 즐거운 아침
+바다가 웃음을 터뜨린다
+
+손을 뻗어도 손끝에 닿지 않는
+잠시 머물다 떠나는 하얀 빛의 조각들
+사라진다고 끝은 아니다
+다시 밀려올 파도가 있으니
+
+잡을 수 없어도 나는 또 뻗는다
+등대의 빛이 바다 끝까지 가 있으니까
+포말이 부서져도
+바다는 나를 안다
+
+잠깐 피었다 사라진다고
+아름답지 않은 것은 아니다
+흔들리는 것은 살아 있다는 것
+다시 손을 뻗는 것은 희망이라는 것
+
+어쩌면 나도 저 하얀 포말 하나
+끝없는 시간의 바다 위에
+잠시 피어나는 작은 생명
+누군가 나를 기억하지 못해도
+한 번은 눈부시게 살아 있었다고
+저 넓은 바다는 알고 있겠지
+
+저기, 또 하얀 것이 온다
+잠시 피었다 사라져도
+나는 오늘을 사랑한다
+바다는 나를 안다
+=== en_poem
+Look there, that white thing,
+a white thing I can't even name,
+settling a moment on the rock, breathing in the sun —
+one brush of wind
+and it was gone.
+
+The waves crash on the rocks and break,
+and white foam blooms;
+a morning anyone would delight in,
+the sea bursting into laughter.
+
+White fragments of light that stay a moment and leave,
+that my fingertips cannot touch —
+vanishing is not the end;
+there are waves still to roll in.
+
+Though I can't hold it, I reach out again,
+because the lighthouse's light has gone to the end of the sea.
+Though the foam breaks apart,
+the sea knows me.
+
+Blooming a moment and vanishing
+does not make a thing less beautiful.
+To sway is to be alive;
+to reach out again is hope.
+
+Perhaps I, too, am a fleck of that foam,
+a small life blooming for a moment
+on the endless sea of time.
+Even if no one remembers me,
+that I was once dazzlingly alive
+the wide sea will know.
+
+Look, another white thing comes.
+Though it blooms a moment and vanishes,
+I love today.
+The sea knows me.
