@@ -1,0 +1,413 @@
+=== meta
+id: seagull-lighthouse
+title_ko: 갈매기와 등대 — 날개는 늙어도 하늘은 늙지 않는다
+title_en: The Seagull and the Lighthouse — Wings Grow Old, the Sky Does Not
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224452470079
+genre_ko: 심포닉 클래식 크로스오버 · 팝페라 · 테너
+genre_en: Symphonic classical crossover · popera · tenor
+origin: lyrics
+=== ko_lyrics
+어느 날 아침
+어린 갈매기가 등대에게 물었다
+
+너는 왜 언제나
+그 자리에 서 있니
+
+저 넓은 바다가
+궁금하지도 않니
+
+등대가 조용히 대답했다
+
+너는 저 하늘을 날아서
+무엇을 찾으려 하느냐
+
+갈매기가 작은 날개를 펼쳤다
+
+아직은 모르겠어
+하지만 날아가 보고 싶어
+
+바람이 작은 날개를 스치고
+햇살이 하얀 깃털에 내려앉았다
+
+처음 만나는 푸른 하늘
+처음 바라보는 넓은 바다
+
+갈매기는 웃으며 날아올랐다
+
+등대야 잘 있거라
+나는 세상을 만나러 간다
+
+날아라 날아라
+푸른 하늘을 향하여
+
+날아라 날아라
+저 수평선 너머로
+
+작은 날개에 꿈을 싣고
+날아라 날아라
+
+날아라 날아라
+세상이 나를 부른다
+
+세월이 흘러
+작은 날개는 강해지고
+
+어린 갈매기는 어느새
+하늘을 가르는 젊은 갈매기가 되었다
+
+거센 바람이 몰아치고
+거대한 파도가 솟구쳤다
+
+갈매기는 바람을 향해 외쳤다
+
+바람아 더 세게 불어라
+파도야 더 높이 일어나라
+
+나는 너를 피하지 않으리
+네 거센 숨결을 타고
+더 높은 하늘로 오르리
+
+날아라 날아라
+폭풍을 넘어 날아라
+
+날아라 날아라
+더 높이 더 높이 날아라
+
+천둥이 하늘을 흔들어도
+내 날개는 꺾이지 않는다
+
+바람이 거셀수록
+나는 더 높이 날아오르리
+
+바람이 거셀수록
+나는 더 높이 날아오르리!
+
+그러나 수많은 계절이 지나고
+함께 날던 친구들은 하나둘 떠나갔다
+
+끝없이 강할 것 같던 날개에도
+세월의 흔적이 내려앉았다
+
+갈매기는 문득
+먼 수평선을 바라보았다
+
+그곳에는 여전히
+변하지 않는 빛 하나가 있었다
+
+아, 등대야
+너는 아직도 그 자리에 있구나
+
+어느 날 저녁
+늙은 갈매기가 등대로 돌아왔다
+
+등대는 여전히
+그 자리에 서 있었다
+
+갈매기가 조용히 물었다
+
+너는 아직도
+나를 기억하느냐
+
+등대가 대답했다
+
+네가 처음 날개를 펼친 날에도
+폭풍 속을 날아가던 날에도
+
+그리고 돌아온 오늘에도
+나는 같은 빛을 비추고 있단다
+
+늙은 갈매기가 말했다
+
+젊었을 때 나는
+바람을 이기려 날았지
+
+그러나 이제는 알겠어
+
+바람을 이기는 것보다
+바람과 함께 나는 것이
+더 멀리 갈 수 있다는 것을
+
+등대가 조용히 대답했다
+
+너의 날개는 세월을 품었지만
+너의 하늘은 아직 끝나지 않았단다
+
+날아라 날아라
+다시 날개를 펼쳐라
+
+날아라 날아라
+나의 하늘은 끝나지 않았다
+
+세월이 날개를 늙게 해도
+하늘은 늙지 않는다
+
+하늘은 늙지 않는다
+하늘은 늙지 않는다!
+
+세상은 변하여도
+빛은 변하지 않으리
+
+빛은 변하지 않으리
+빛은 변하지 않으리!
+
+아아— 날아라!
+
+날아라!
+날아라!
+
+나의 하늘은
+아직 끝나지 않았다!
+
+늙은 갈매기는
+다시 하늘로 날아올랐다
+
+젊은 날과 같은 하늘
+그러나 다른 마음으로
+
+등대는 오늘도
+변함없이 빛나고 있었다
+=== en_lyrics
+One morning
+a young seagull asked the lighthouse:
+
+Why do you always
+stand in the same place?
+
+Aren't you curious
+about that wide sea?
+
+The lighthouse answered quietly:
+
+And what is it you hope to find
+by flying through that sky?
+
+The seagull spread its small wings:
+
+I don't know yet,
+but I want to fly and see.
+
+The wind brushed the small wings,
+sunlight settled on the white feathers;
+
+the first blue sky it had ever met,
+the first wide sea it had ever seen.
+
+Laughing, the seagull flew up:
+
+Goodbye, lighthouse,
+I'm off to meet the world.
+
+Fly, fly,
+toward the blue sky;
+
+fly, fly,
+beyond that horizon.
+
+With a dream on small wings,
+fly, fly;
+
+fly, fly,
+the world is calling me.
+
+The years went by,
+the small wings grew strong,
+
+and the young seagull became, before it knew,
+a seagull in its prime, cutting through the sky.
+
+A fierce wind came roaring,
+great waves rose up,
+
+and the seagull cried into the wind:
+
+Wind, blow harder!
+Waves, rise higher!
+
+I will not run from you;
+I'll ride your raging breath
+up to a higher sky.
+
+Fly, fly,
+fly beyond the storm;
+
+fly, fly,
+higher, higher still.
+
+Though thunder shakes the sky,
+my wings will not break.
+
+The fiercer the wind,
+the higher I will rise;
+
+the fiercer the wind,
+the higher I will rise!
+
+But many seasons passed,
+and the friends it flew with left one by one;
+
+even on wings that seemed endlessly strong
+the marks of the years settled.
+
+Suddenly the seagull
+looked toward the far horizon,
+
+and there, still,
+was one unchanging light.
+
+Ah, lighthouse,
+you are still there.
+
+One evening
+the old seagull came back to the lighthouse.
+
+The lighthouse
+was standing in the same place.
+
+The seagull asked quietly:
+
+Do you still
+remember me?
+
+The lighthouse answered:
+
+On the day you first spread your wings,
+on the days you flew through storms,
+
+and today, now that you're back,
+I have been shining the same light.
+
+The old seagull said:
+
+When I was young
+I flew to beat the wind.
+
+But now I understand:
+
+flying with the wind
+takes you farther
+than beating it.
+
+The lighthouse answered quietly:
+
+Your wings have taken in the years,
+but your sky is not over yet.
+
+Fly, fly,
+spread your wings again;
+
+fly, fly,
+my sky is not over.
+
+Though the years may age the wings,
+the sky does not grow old.
+
+The sky does not grow old,
+the sky does not grow old!
+
+Though the world may change,
+the light will not;
+
+the light will not change,
+the light will not change!
+
+Ah — fly!
+
+Fly!
+Fly!
+
+My sky
+is not over yet!
+
+The old seagull
+flew up into the sky once more —
+
+the same sky as in its youth,
+but with a different heart,
+
+and the lighthouse, today again,
+was shining, unchanged.
+=== ko_poem
+어느 날 아침 어린 갈매기가 물었다
+너는 왜 언제나 그 자리에 서 있니
+등대가 되물었다
+너는 저 하늘을 날아서 무엇을 찾으려 하느냐
+아직은 모르겠어, 하지만 날아가 보고 싶어
+
+처음 만나는 푸른 하늘
+처음 바라보는 넓은 바다
+등대야 잘 있거라
+나는 세상을 만나러 간다
+
+세월이 흘러 작은 날개는 강해지고
+거센 바람 속에서 갈매기는 외쳤다
+바람아 더 세게 불어라
+바람이 거셀수록 나는 더 높이 날아오르리
+
+그러나 수많은 계절이 지나고
+함께 날던 친구들은 하나둘 떠나갔다
+날개에도 세월이 내려앉은 저녁
+늙은 갈매기가 등대로 돌아왔다
+
+너는 아직도 나를 기억하느냐
+네가 처음 날개를 펼친 날에도
+폭풍 속을 날던 날에도
+돌아온 오늘에도
+나는 같은 빛을 비추고 있단다
+
+젊었을 때 나는 바람을 이기려 날았지
+이제는 안다
+바람과 함께 나는 것이
+더 멀리 갈 수 있다는 것을
+
+너의 날개는 세월을 품었지만
+너의 하늘은 아직 끝나지 않았다
+날개는 늙어도 하늘은 늙지 않는다
+
+늙은 갈매기는 다시 날아올랐다
+젊은 날과 같은 하늘
+그러나 다른 마음으로
+등대는 오늘도 변함없이 빛나고 있었다
+=== en_poem
+One morning a young seagull asked:
+Why do you always stand in the same place?
+The lighthouse asked in return:
+What do you hope to find, flying through that sky?
+I don't know yet, but I want to fly and see.
+
+The first blue sky it had ever met,
+the first wide sea it had ever seen —
+Goodbye, lighthouse,
+I'm off to meet the world.
+
+The years went by, the small wings grew strong,
+and in a fierce wind the seagull cried:
+Wind, blow harder!
+The fiercer the wind, the higher I'll rise.
+
+But many seasons passed;
+the friends it flew with left one by one.
+On an evening when the years had settled on its wings
+the old seagull came back to the lighthouse.
+
+Do you still remember me?
+On the day you first spread your wings,
+on the days you flew through storms,
+and today, now you're home,
+I have shone the same light.
+
+When I was young I flew to beat the wind.
+Now I know
+that flying with the wind
+takes you farther.
+
+Your wings have taken in the years,
+but your sky is not over.
+Wings grow old; the sky does not.
+
+The old seagull flew up again —
+the same sky as in its youth,
+but with a different heart —
+and the lighthouse, today again, shone unchanged.

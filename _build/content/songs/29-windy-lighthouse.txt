@@ -1,0 +1,233 @@
+=== meta
+id: windy-lighthouse
+title_ko: 바람이 부는 등대
+title_en: The Lighthouse in the Wind
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224450556242
+genre_ko: 어쿠스틱 포크 팝 · 클래식 크로스오버 · 미네르 소피아 등장
+genre_en: Acoustic folk pop · classical crossover · featuring Miner Sophia
+origin: lyrics
+=== ko_lyrics
+바람이 분다
+오늘도 분다
+가만히 선 등대 곁에
+세상이 온다
+
+등대가 묻는다
+오늘은 어디 다녀왔니
+
+바람이 웃는다
+산을 넘고 강을 건너
+꽃들이 손을 잡고
+나무는 그늘을 주고
+아이들은 두 팔 벌려
+나를 안으려 했지
+
+나는 여기 서 있는데
+너는 어디든 가는구나
+왜 자꾸 내게 돌아오니
+
+바람아 오늘은
+무슨 이야길 가져왔니
+나는 빛을 보내고
+너는 이야길 데려와
+서로 다른 길을 걸어도
+같은 바다를 사랑하네
+
+바람이 분다
+등대가 웃는다
+오늘도 세상은
+우리 사이를 지나간다
+
+오늘은 누구 만났니
+구름하고 숨바꼭질했지
+누가 이겼느냐
+구름이 비가 되어 달아났지
+그럼 넌 뭘 얻었니
+마른 들판에 봄을 두고 왔지
+
+어느 날 등대가 물었다
+그렇게 자유로운데
+왜 한곳에 머물지 못하니
+
+바람은 한참 말이 없다
+조용히 속삭였다
+
+내가 어디든 갈 수 있는 건
+돌아올 곳이 있기 때문이야
+내가 길을 잃지 않는 건
+네가 그곳에 있기 때문이야
+
+등대는 말없이
+빛을 더 멀리 보냈다
+
+내일은 어디로 떠나려니
+아직은 나도 모르겠어
+
+너는 세상을 여행하고
+나는 이곳을 지키지만
+네가 가져온 이야기로
+나도 세상을 여행한다
+
+떠나는 자유도
+기다리는 사랑도
+참 아름답다
+
+오늘도 바람이 분다
+등대의 어깨를 스친다
+
+어디를 가든
+무엇을 만나든
+돌아오면 들려주렴
+네가 만난 세상을
+
+나는 여기서
+빛을 켜 둘게
+=== en_lyrics
+The wind is blowing,
+blowing again today;
+beside the lighthouse standing still
+the world comes by.
+
+The lighthouse asks:
+Where did you go today?
+
+The wind laughs:
+Over the mountains, across the rivers;
+the flowers held hands,
+the trees gave shade,
+and the children opened their arms wide
+trying to hug me.
+
+I stand right here,
+and you go anywhere at all —
+why do you keep coming back to me?
+
+Wind, what story
+did you bring today?
+I send out light,
+you bring back stories;
+though we walk different roads
+we love the same sea.
+
+The wind is blowing,
+the lighthouse is smiling;
+today again the world
+passes between us.
+
+Who did you meet today?
+I played hide-and-seek with the clouds.
+Who won?
+The clouds turned to rain and ran away.
+Then what did you get?
+I left spring behind on a dry field.
+
+One day the lighthouse asked:
+You are so free —
+why can't you stay in one place?
+
+For a long while the wind said nothing,
+then softly whispered:
+
+I can go anywhere
+because I have somewhere to come back to.
+I don't lose my way
+because you are there.
+
+Without a word the lighthouse
+sent its light farther out.
+
+Where will you go tomorrow?
+I don't know yet myself.
+
+You travel the world
+and I keep this place,
+but through the stories you bring
+I travel the world too.
+
+The freedom of leaving
+and the love of waiting
+are both so beautiful.
+
+Today again the wind is blowing,
+brushing the lighthouse's shoulder.
+
+Wherever you go,
+whatever you meet,
+when you come back, tell me
+about the world you found.
+
+I'll keep the light on
+here for you.
+=== ko_poem
+바람이 분다
+가만히 선 등대 곁에
+오늘도 세상이 온다
+
+오늘은 어디 다녀왔니
+산을 넘고 강을 건너
+꽃들이 손을 잡고 나무는 그늘을 주고
+아이들은 두 팔 벌려 나를 안으려 했지
+
+구름하고 숨바꼭질했어
+구름은 비가 되어 달아났고
+나는 마른 들판에 봄을 두고 왔지
+
+그렇게 자유로운데
+왜 한곳에 머물지 못하니
+바람은 한참 말이 없다가 속삭였다
+내가 어디든 갈 수 있는 건
+돌아올 곳이 있기 때문이야
+내가 길을 잃지 않는 건
+네가 그곳에 있기 때문이야
+
+등대는 말없이
+빛을 더 멀리 보냈다
+
+너는 세상을 여행하고
+나는 이곳을 지키지만
+네가 가져온 이야기로
+나도 세상을 여행한다
+
+떠나는 자유도
+기다리는 사랑도
+참 아름답다
+돌아오면 들려주렴
+나는 여기서 빛을 켜 둘게
+=== en_poem
+The wind is blowing,
+and beside the lighthouse standing still
+the world comes by again today.
+
+Where did you go today?
+Over the mountains, across the rivers;
+the flowers held hands, the trees gave shade,
+the children opened their arms to hug me.
+
+I played hide-and-seek with the clouds;
+they turned to rain and ran away,
+and I left spring behind on a dry field.
+
+You are so free —
+why can't you stay in one place?
+For a long while the wind was silent, then whispered:
+I can go anywhere
+because I have somewhere to come back to.
+I don't lose my way
+because you are there.
+
+Without a word
+the lighthouse sent its light farther out.
+
+You travel the world
+and I keep this place,
+but through the stories you bring
+I travel the world too.
+
+The freedom of leaving,
+the love of waiting —
+both are beautiful.
+Tell me when you come back.
+I'll keep the light on here.

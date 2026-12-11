@@ -1,0 +1,433 @@
+=== meta
+id: clover-lighthouse
+title_ko: 네잎클로버와 등대 — 발견되지 않아도 우리는 이미 빛나고 있다
+title_en: The Four-Leaf Clover and the Lighthouse — Unfound, We Are Already Shining
+series: hope
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224452549377
+genre_ko: 클래식 크로스오버 · 심포닉 팝페라
+genre_en: Classical crossover · symphonic popera
+origin: lyrics
+=== ko_lyrics
+어느 날 새벽
+등대 아래 작은 언덕에서
+
+네잎클로버 하나가
+아직 잠든 세상에게 물었다
+
+누군가 나를 발견하기 전에도
+나는 특별한 존재였을까
+
+아무도 바라보지 않는 꽃도
+꽃이라 부를 수 있을까
+
+아무도 찾지 않는 행운도
+행운이라 할 수 있을까
+
+바람은 대답하지 않았고
+새벽 이슬만 조용히 빛났다
+
+세 장의 잎들 사이에서
+홀로 네 장의 잎을 펼친 작은 생명
+
+나는 다르게 태어나려
+애쓴 적이 없는데
+
+사람들은 어째서
+나를 행운이라 부를까
+
+그때 등대가 조용히 말했다
+
+누군가 너를 발견하지 않아도
+너의 초록은 사라지지 않는단다
+
+네가 세상에 피어난 순간부터
+너는 이미 하나의 생명이었지
+
+네잎클로버가 다시 물었다
+
+그렇다면 나의 네 번째 잎은
+무엇을 위해 태어난 걸까
+
+등대가 대답했다
+
+모든 존재가
+이유를 알고 태어나는 것은 아니란다
+
+때로는 살아가는 동안
+그 의미를 만나게 되지
+
+피어나라 피어나라
+작은 초록의 희망아
+
+아무도 너를 찾지 않아도
+너의 계절은 피어나리
+
+피어나라 피어나라
+세상에 하나뿐인 너
+
+행운은 우연히 찾아와도
+생명의 가치는 사라지지 않아
+
+어느 날 한 사람이
+지친 걸음으로 언덕을 지나갔다
+
+고개를 숙인 그 사람 앞에
+작은 네잎클로버가 있었다
+
+아, 네잎클로버구나
+
+그 사람은 한참을 바라보며
+조용히 숨을 돌렸다
+
+아무것도 달라진 것은 없는데
+마음에 작은 빛이 켜졌다
+
+네잎클로버가 등대에게 물었다
+
+나는 그저 여기 있었는데
+어떻게 누군가의 희망이 되었을까
+
+등대가 조용히 대답했다
+
+너에게는 평범한 하루가
+그에게는 새로운 시작이 된 것이지
+
+네잎클로버가 다시 물었다
+
+그렇다면 행운을 만나지 못한
+사람들은 어떻게 해야 하니
+
+등대가 대답했다
+
+행운은 기다려야 만날 수도 있지만
+희망은 오늘부터 비출 수 있단다
+
+피어나라 피어나라
+작은 희망아 피어나라
+
+어둠 속에 길을 잃어도
+내일의 빛은 기다리고 있어
+
+빛나라 빛나라
+저 수평선 끝까지
+
+행운은 우연히 피어나도
+희망은 우리가 비출 수 있다
+
+빛나라 빛나라
+희망은 우리가 비출 수 있다
+
+네잎클로버가 등대에게 물었다
+
+너는 아무도 바라보지 않는 밤에도
+왜 빛을 비추는 거니
+
+등대가 대답했다
+
+누군가 나를 바라보기 때문에
+빛나는 것은 아니란다
+
+보이지 않는 먼바다에도
+돌아올 길은 필요하니까
+
+네잎클로버가 조용히 웃었다
+
+이제 조금 알 것 같아
+
+나는 발견되는 행운이고
+너는 기다려 주는 희망이구나
+
+피어나라 피어나라
+세상의 희망아 피어나라
+
+아무도 너를 발견하지 않아도
+너의 가치는 사라지지 않아
+
+빛나라 빛나라
+영원한 등대의 빛이여
+
+우연히 피어난 작은 생명이
+누군가의 내일을 밝힌다
+
+행운은 우연히 피어나도
+희망은 우리가 비출 수 있다
+
+희망은 우리가 비출 수 있다!
+
+피어나라 피어나라
+빛나라 빛나라
+
+세상은 변하여도
+희망의 빛은 이어지리
+
+아아— 피어나라!
+
+아아— 빛나라!
+
+발견되지 않아도
+우리는 이미 빛나고 있다!
+
+새벽이 지나고
+다시 아침이 찾아왔다
+
+네잎클로버는
+여전히 그 자리에서 자라고 있었다
+
+등대는 오늘도
+변함없이 빛을 비추고 있었다
+
+서로 다른 모습으로
+같은 희망을 품은 채
+=== en_lyrics
+One dawn,
+on a small hill beneath the lighthouse,
+
+a four-leaf clover
+asked the still-sleeping world:
+
+Before anyone found me,
+was I already special?
+
+Can a flower no one looks at
+still be called a flower?
+
+Can luck that no one seeks
+still be called luck?
+
+The wind did not answer;
+only the dawn dew quietly shone.
+
+Among the three-leaf clovers,
+one small life that opened four leaves alone:
+
+I never tried
+to be born different,
+
+so why do people
+call me luck?
+
+Then the lighthouse spoke softly:
+
+Even if no one finds you,
+your green does not disappear.
+
+From the moment you bloomed into the world
+you were already a life.
+
+The clover asked again:
+
+Then my fourth leaf —
+what was it born for?
+
+The lighthouse answered:
+
+Not every being
+is born knowing why.
+
+Sometimes, while living,
+we come upon the meaning.
+
+Bloom, bloom,
+little green hope;
+
+even if no one looks for you,
+your season will bloom.
+
+Bloom, bloom,
+the only one of you in the world;
+
+luck may come by chance,
+but the worth of a life does not vanish.
+
+One day a person
+passed the hill with weary steps.
+
+In front of that person, head bowed,
+was a small four-leaf clover.
+
+Ah — a four-leaf clover.
+
+The person gazed at it a long while
+and quietly caught their breath.
+
+Nothing had changed,
+yet a small light came on in their heart.
+
+The clover asked the lighthouse:
+
+I was only here —
+how did I become someone's hope?
+
+The lighthouse answered quietly:
+
+What was an ordinary day for you
+became a new beginning for them.
+
+The clover asked again:
+
+Then what should people do
+who never meet their luck?
+
+The lighthouse answered:
+
+Luck may have to be waited for,
+but hope can shine starting today.
+
+Bloom, bloom,
+little hope, bloom;
+
+even if you lose your way in the dark,
+tomorrow's light is waiting.
+
+Shine, shine,
+to the edge of the horizon;
+
+luck may bloom by chance,
+but hope is ours to shine.
+
+Shine, shine,
+hope is ours to shine.
+
+The clover asked the lighthouse:
+
+Why do you shine
+even on nights when no one is watching?
+
+The lighthouse answered:
+
+I don't shine
+because someone is looking at me.
+
+Even on the far sea no one can see,
+there must be a way home.
+
+The clover smiled quietly:
+
+I think I understand a little now —
+
+I am the luck that is found,
+and you are the hope that waits.
+
+Bloom, bloom,
+hope of the world, bloom;
+
+even if no one ever finds you,
+your worth does not vanish.
+
+Shine, shine,
+light of the everlasting lighthouse;
+
+a small life that bloomed by chance
+lights someone's tomorrow.
+
+Luck may bloom by chance,
+but hope is ours to shine.
+
+Hope is ours to shine!
+
+Bloom, bloom,
+shine, shine;
+
+though the world may change,
+the light of hope goes on.
+
+Ah — bloom!
+
+Ah — shine!
+
+Even unfound,
+we are already shining!
+
+The dawn passed,
+and morning came again.
+
+The four-leaf clover
+was still growing in its place,
+
+and the lighthouse, today again,
+was shining, unchanged —
+
+each in a different form,
+holding the same hope.
+=== ko_poem
+어느 날 새벽, 등대 아래 작은 언덕에서
+네잎클로버 하나가 잠든 세상에게 물었다
+누군가 나를 발견하기 전에도
+나는 특별한 존재였을까
+아무도 찾지 않는 행운도
+행운이라 할 수 있을까
+
+등대가 조용히 말했다
+누군가 너를 발견하지 않아도
+너의 초록은 사라지지 않는단다
+네가 피어난 순간부터
+너는 이미 하나의 생명이었지
+모든 존재가 이유를 알고 태어나는 것은 아니란다
+살아가는 동안 그 의미를 만나게 되지
+
+어느 날 지친 걸음의 한 사람이
+언덕을 지나다 고개를 숙였다
+아, 네잎클로버구나
+아무것도 달라진 것은 없는데
+마음에 작은 빛이 켜졌다
+
+나는 그저 여기 있었는데
+어떻게 누군가의 희망이 되었을까
+너에게는 평범한 하루가
+그에게는 새로운 시작이 된 것이지
+행운은 기다려야 만날 수도 있지만
+희망은 오늘부터 비출 수 있단다
+
+너는 아무도 바라보지 않는 밤에도
+왜 빛을 비추니
+누군가 나를 바라보기 때문에 빛나는 것은 아니란다
+보이지 않는 먼바다에도
+돌아올 길은 필요하니까
+
+나는 발견되는 행운이고
+너는 기다려 주는 희망이구나
+서로 다른 모습으로 같은 희망을 품은 채
+발견되지 않아도
+우리는 이미 빛나고 있다
+=== en_poem
+One dawn, on a small hill beneath the lighthouse,
+a four-leaf clover asked the sleeping world:
+Before anyone found me,
+was I already special?
+Can luck that no one seeks
+still be called luck?
+
+The lighthouse said softly:
+Even if no one finds you,
+your green does not disappear.
+From the moment you bloomed
+you were already a life.
+Not every being is born knowing why;
+we come upon the meaning while we live.
+
+One day a person with weary steps
+passed the hill and bowed their head.
+Ah — a four-leaf clover.
+Nothing had changed,
+yet a small light came on in their heart.
+
+I was only here —
+how did I become someone's hope?
+What was an ordinary day for you
+became a new beginning for them.
+Luck may have to be waited for,
+but hope can shine starting today.
+
+Why do you shine
+on nights when no one is watching?
+I don't shine because someone is looking.
+Even on the far sea no one can see
+there must be a way home.
+
+I am the luck that is found,
+and you are the hope that waits —
+each in a different form, holding the same hope.
+Even unfound,
+we are already shining.
