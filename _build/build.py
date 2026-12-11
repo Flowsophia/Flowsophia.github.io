@@ -35,11 +35,9 @@ FULL = {s["id"]: s for s in (parse_song(p) for p in sorted(glob.glob(os.path.joi
 # songs published on YouTube whose lyrics are not yet in content/songs
 LINK_ONLY = {
     "first-light": dict(title_ko="첫 불빛 — 등대의 선택 제1부", title_en="First Light — The Lighthouse's Choice, Part I", series="choice", youtube="71wPpk0jE9Y", blog="https://m.blog.naver.com/flowsophia/224462372098", genre_ko="시네마틱 발라드", genre_en="Cinematic ballad"),
-    "fog-lighthouse": dict(title_ko="안개와 등대 — 빛이 지나간 자리", title_en="The Fog and the Lighthouse — Where the Light Has Passed", series="lighthouse", youtube="00qh2Qn90ng", blog="https://m.blog.naver.com/flowsophia/224453539115", genre_ko="팝페라 · 스토리텔링 랩", genre_en="Popera · storytelling rap"),
     "record-of-wind": dict(title_ko="바람의 기록", title_en="The Record of the Wind", series="lighthouse", youtube="MFjaSmKMXuw", blog="", genre_ko="시네마틱 크로스오버 · 아킬라 소피아 등장", genre_en="Cinematic crossover · featuring Aquila Sophia"),
     "autumn-maples": dict(title_ko="가을의 단풍과 등대", title_en="Autumn Maples and the Lighthouse", series="seasons", youtube="JesSWX9g4BI", blog="https://m.blog.naver.com/flowsophia/224444991593", genre_ko="바리톤 시네마틱 록 발라드", genre_en="Baritone cinematic rock ballad"),
     "follow-question": dict(title_ko="질문을 따라가라", title_en="Follow the Question", series="questions", youtube="4MvP7qJXHJk", blog="", genre_ko="심포닉 록 크로스오버 발라드", genre_en="Symphonic rock crossover ballad"),
-    "four-leaf-clover": dict(title_ko="네잎클로버 — 오늘은 행운의 날", title_en="Four-Leaf Clover — Today Is a Lucky Day", series="hope", youtube="GT-nQ2AD0YM", blog="", genre_ko="응원 발라드", genre_en="Ballad of encouragement"),
 }
 for k, v in LINK_ONLY.items():
     v.update(id=k, full=False)
@@ -52,7 +50,7 @@ SERIES = [
     ("hope", "Hope", "희망", ["white-moon-green", "four-leaf-clover"]),
 ]
 ALL = {**LINK_ONLY, **FULL}
-POEM_ORDER = ["radiant-light", "deep-light", "lighthouse-starlight", "texture-of-love", "autumn-lighthouse", "heading-toward", "white-moon-green"]
+POEM_ORDER = ["radiant-light", "deep-light", "lighthouse-starlight", "fog-lighthouse", "texture-of-love", "autumn-lighthouse", "heading-toward", "white-moon-green", "four-leaf-clover"]
 LATEST = ["texture-of-love", "deep-light", "lighthouse-starlight", "heading-toward"]
 
 COLLECTION = [

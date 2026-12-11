@@ -1,0 +1,206 @@
+=== meta
+id: four-leaf-clover
+title_ko: 네잎클로버 — 오늘은 행운의 날
+title_en: Four-Leaf Clover — Today Is a Lucky Day
+series: hope
+year: 2026
+youtube: GT-nQ2AD0YM
+blog:
+genre_ko: 응원 발라드 · 행운을 나누는 노래
+genre_en: Ballad of encouragement · a song for sharing luck
+=== ko_lyrics
+백토 위에 물을 더해
+손끝으로 중심을 세워
+물레 위에 둥근 하루
+내 마음도 모양을 찾아
+말리고 불길을 지나
+맑은 유약 빛을 입으면
+내가 빚은 작은 달이
+세상 향해 떠오르네
+
+풀잎 사이 초록 별 하나
+네 잎을 품은 작은 발견
+오래 멈춰 있던 마음에
+다시 봄이 들어오네
+
+찾았다, 네잎클로버
+오늘은 행운의 날
+잊고 있던 내 희망이
+다시 나를 부르는 날
+내 손에서 너의 손으로
+기쁜 소식 건너가
+한 사람의 작은 웃음이
+우리 모두의 빛이 돼
+
+내일이란 말조차 멀게
+느껴지던 어느 날
+풀잎 사이 네 잎 하나
+내게 먼저 말을 걸었네
+오랜만에 찾은 기쁨
+혼자 두기 아까워
+친구에게 건넸더니
+그의 눈에도 봄이 오네
+
+내가 몰랐던 작은 행운
+나누고 싶어 건넸더니
+좋아하는 마음이 돌아와
+더 큰 기쁨이 되었네
+
+찾았다, 네잎클로버
+오늘은 행운의 날
+잊고 있던 내 희망이
+다시 나를 부르는 날
+내 손에서 너의 손으로
+기쁜 소식 건너가
+한 사람의 작은 웃음이
+우리 모두의 빛이 돼
+
+흙에서 시작해 불길을 지나
+기다림은 아름다운 모양이 돼
+행운은 혼자 간직할 때보다
+나눌 때 더 멀리 번져가
+작은 발견, 새로운 용기
+멈춘 마음 다시 걷게 해
+한 사람의 손에서 모두의 춤으로
+오늘의 기쁨, 내일의 희망으로
+
+찾았다, 네잎클로버
+오늘은 행운의 날
+잊고 있던 내 희망이
+우리 모두의 노래가 돼
+내 손에서 너의 손으로
+기쁜 소식 건너가
+한 사람의 작은 웃음이
+온 세상에 빛이 돼
+오늘은 행운의 날
+오늘은 우리 모두의 날
+Today is our lucky day
+=== en_lyrics
+Adding water to white clay,
+setting the center with my fingertips,
+a round day on the potter's wheel —
+my heart, too, finds its shape.
+Dried, then carried through the flames,
+dressed in the light of a clear glaze,
+the small moon I made
+rises toward the world.
+
+Among the blades of grass, one green star,
+a small discovery holding four leaves.
+Into a heart that had stood still so long
+spring comes in again.
+
+Found it — a four-leaf clover,
+today is a lucky day,
+the day the hope I had forgotten
+calls my name again.
+From my hand into yours
+the good news crosses over;
+one person's small smile
+becomes light for us all.
+
+On a day when even the word tomorrow
+felt far away,
+one four-leaf among the grass
+spoke to me first.
+A joy found after so long
+was too precious to keep alone;
+I gave it to a friend,
+and spring came into their eyes too.
+
+A small luck I hadn't known,
+I wanted to share, so I gave it,
+and fondness came back to me
+and grew into a greater joy.
+
+Found it — a four-leaf clover,
+today is a lucky day,
+the day the hope I had forgotten
+calls my name again.
+From my hand into yours
+the good news crosses over;
+one person's small smile
+becomes light for us all.
+
+Beginning in clay, passing through fire,
+waiting becomes a beautiful shape.
+Luck kept alone goes less far
+than luck that is shared.
+A small discovery, a new courage,
+lets a stopped heart walk again —
+from one person's hand to everyone's dance,
+today's joy into tomorrow's hope.
+
+Found it — a four-leaf clover,
+today is a lucky day,
+the hope I had forgotten
+becomes a song for us all.
+From my hand into yours
+the good news crosses over;
+one person's small smile
+becomes light for the whole world.
+Today is a lucky day,
+today is a day for all of us.
+Today is our lucky day.
+=== ko_poem
+백토에 물을 더해
+손끝으로 중심을 세운다
+물레 위에 둥근 하루
+내 마음도 모양을 찾는다
+불길을 지나 맑은 유약을 입으면
+내가 빚은 작은 달이 세상으로 떠오른다
+
+내일이란 말조차 멀게 느껴지던 날
+풀잎 사이 초록 별 하나
+네 잎을 품은 작은 발견이
+내게 먼저 말을 걸었다
+오래 멈춰 있던 마음에
+다시 봄이 들어왔다
+
+혼자 두기 아까운 기쁨을
+친구에게 건넸더니
+그의 눈에도 봄이 왔다
+좋아하는 마음이 돌아와
+더 큰 기쁨이 되었다
+
+흙에서 시작해 불길을 지나
+기다림은 아름다운 모양이 된다
+행운은 혼자 간직할 때보다
+나눌 때 더 멀리 번진다
+
+찾았다, 네잎클로버
+내 손에서 너의 손으로
+한 사람의 작은 웃음이
+우리 모두의 빛이 되는
+오늘은 행운의 날
+=== en_poem
+Adding water to white clay,
+I set the center with my fingertips.
+A round day turns on the wheel
+and my heart, too, finds its shape.
+Through the flames, in a clear glaze,
+the small moon I made rises into the world.
+
+On a day when even tomorrow felt far,
+one green star among the grass,
+a small find holding four leaves,
+spoke to me first.
+Into a heart stopped for so long,
+spring came back.
+
+A joy too good to keep alone —
+I gave it to a friend
+and spring came into their eyes.
+Fondness came back to me
+and grew into a larger joy.
+
+Beginning in clay, passing through fire,
+waiting becomes a beautiful shape.
+Luck goes farther
+shared than kept.
+
+Found it: a four-leaf clover.
+From my hand to yours,
+one person's small smile
+becomes light for us all.
+Today is a lucky day.
