@@ -1,0 +1,229 @@
+=== meta
+id: light-melody-confession
+title_ko: 등대, 빛과 선율의 고백
+title_en: Lighthouse — A Confession of Light and Melody
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224412990531
+genre_ko: 발라드 (피아노 · 클래식 기타 · 첼로)
+genre_en: Ballad (piano, classical guitar, cello)
+origin: both
+=== ko_lyrics
+등대는 보았습니다.
+
+작은 파도의 떨림을,
+가만히 바라보는 사람을.
+
+말하지 않아도,
+그 마음을 읽는 사람을.
+
+깊은 바다의 품속에,
+사랑을 녹이는 사람.
+
+부서진 물결 사이로,
+한마디 빛을 건네는 사람.
+
+바람은 길을 지우고,
+어둠은 바다를 덮어도.
+
+그대의 작은 떨림을,
+나는 놓치지 않으리.
+
+가까이 갈 수 없어도,
+바라볼 수는 있으니.
+
+그대의 파도 끝에서,
+나는 불을 밝히리.
+
+기꺼이,
+당신의 등대가 되겠습니다.
+
+거친 바다에서도,
+길을 잃지 않도록.
+
+당신이라는 바다를,
+밤새도록 비추는.
+
+가장 낮은 곳의 별,
+그 등대가 되겠습니다.
+
+등대는 들었습니다.
+
+흔들리는 파도의 노래.
+
+말하지 못한 사랑이,
+물결이 되는 소리를.
+
+혼돈의 바다 위에서,
+그대가 빚어낸 선율.
+
+바라보고 귀 기울여,
+마침내 피어난 마음.
+
+사랑의 깊은 곳까지,
+닿을 수 있는 사람은.
+
+작은 떨림 하나까지,
+끝내 들어주는 사람.
+
+기꺼이,
+당신의 등대가 되겠습니다.
+
+거센 해류 속에서도,
+혼자 울지 않도록.
+
+당신이라는 바다를,
+밤새도록 지키는.
+
+가장 낮은 곳의 별,
+그 등대가 되겠습니다.
+
+내 빛이 닿지 않아도,
+나는 사라지지 않으리.
+
+그대가 길을 찾는다면,
+내 이름 몰라도 좋아.
+
+사랑은 붙잡는 일이 아니라,
+돌아올 길을 밝히는 일.
+
+그대가 그대의 마음으로,
+다시 걸어갈 수 있도록.
+
+기꺼이,
+당신의 등대가 되겠습니다.
+
+깊고 어두운 밤에도,
+그대를 외면하지 않겠습니다.
+
+당신이라는 바다에,
+빛과 선율을 보내는.
+
+가장 낮은 곳의 별,
+나는 등대가 되겠습니다.
+
+아— 그대의 바다에.
+
+아— 하나의 빛으로.
+
+사랑의 영원한 악보를,
+우리 함께 완성하리.
+
+눈을 감고,
+가만히 들어보세요.
+
+그대 마음의 물결이,
+조금은 부드러워지도록.
+
+기꺼이,
+당신의 등대가 되겠습니다.
+=== en_lyrics
+The lighthouse saw it all.
+A soul who reads
+the smallest trembling wave.
+A heart that hears
+what silence cannot say.
+
+Deep in the arms of the ocean,
+you let your hidden love unfold.
+Between the broken waves,
+you gave the dark a thread of gold.
+The wind may steal the pathway.
+The night may hide the sea.
+But every quiet tremble
+will still be seen by me.
+
+Though I may never reach you,
+I can still watch from afar.
+At the edge of every wave,
+I will shine where you are.
+
+I will gladly be
+your lighthouse.
+Through the wild and restless sea,
+you will never lose your way.
+Over the ocean
+that you are,
+I will shine through every night,
+the lowest star beneath the sky.
+I will gladly be
+your lighthouse.
+
+The lighthouse heard it all.
+A song inside
+the trembling tide.
+The love you could not speak
+became a wave beneath the night.
+Above the sea of chaos,
+you shaped a melody.
+By watching and by listening,
+you set the darkness free.
+
+Only those who listen
+to the smallest breaking wave
+can reach the depths of love
+where unspoken music waits.
+
+I will gladly be
+your lighthouse.
+Through the fierce and turning tide,
+you will never weep alone.
+Over the ocean
+that you are,
+I will guard you through the night,
+the lowest star that leads you home.
+I will gladly be
+your lighthouse.
+=== ko_poem
+등대는 보았다
+작은 파도의 떨림을 가만히 바라보는 사람을
+말하지 않아도 그 마음을 읽는 사람을
+부서진 물결 사이로 한마디 빛을 건네는 사람을
+
+바람이 길을 지우고 어둠이 바다를 덮어도
+그대의 작은 떨림을 나는 놓치지 않으리
+가까이 갈 수 없어도 바라볼 수는 있으니
+그대의 파도 끝에서 나는 불을 밝히리
+
+등대는 들었다
+말하지 못한 사랑이 물결이 되는 소리를
+혼돈의 바다 위에서 그대가 빚어낸 선율을
+작은 떨림 하나까지 끝내 들어주는 사람만이
+사랑의 깊은 곳에 닿을 수 있다는 것을
+
+내 빛이 닿지 않아도 나는 사라지지 않으리
+그대가 길을 찾는다면 내 이름은 몰라도 좋다
+사랑은 붙잡는 일이 아니라
+돌아올 길을 밝히는 일
+
+당신이라는 바다를 소유하려 하지 않고
+가장 낮은 곳의 별이 되어
+기꺼이,
+당신의 등대가 되겠습니다
+=== en_poem
+The lighthouse saw
+someone quietly watching the trembling of small waves,
+someone who reads a heart without being told,
+someone who hands a word of light between the broken waves.
+
+Though the wind erases the road and darkness covers the sea,
+I will not miss your smallest trembling.
+Though I cannot come near, I can still watch,
+and at the edge of your waves I will keep my light burning.
+
+The lighthouse heard
+the sound of love that could not be spoken becoming a wave,
+the melody you shaped above the sea of chaos,
+and knew that only one who listens to the end, even to a single tremor,
+can reach the depths of love.
+
+Even if my light does not reach you, I will not disappear.
+If you find your way, you need not know my name.
+Love is not holding on
+but lighting the way back.
+
+Not trying to own the sea that you are,
+becoming the lowest star,
+gladly,
+I will be your lighthouse.
