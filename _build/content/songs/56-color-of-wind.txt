@@ -1,0 +1,225 @@
+=== meta
+id: color-of-wind
+title_ko: 바람의 색
+title_en: The Color of the Wind
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504021102
+genre_ko: 감성 발라드
+genre_en: Lyrical ballad
+origin: lyrics
+=== ko_lyrics
+먼 나라 바다를 건너온 바람
+내가 선 이곳을 스쳐 가는 바람
+서로 다른 길을 지나왔지만
+같은 하늘 아래 숨 쉬고 있네
+
+초록은 초록의 빛으로 피어나고
+노랑은 노랑의 빛으로 물드네
+다르다는 건 멀어진다는 게 아냐
+저마다 다른 색으로 빛나는 것
+
+이름 없는 아름다움 하나
+마음 깊은 곳에 숨어 있다가
+너를 만나는 그 순간에야
+행운의 빛으로 깨어나네
+
+바람은 달라도 하늘은 하나
+빛깔은 달라도 마음은 닿아
+작은 파동이 먼 곳을 건너
+너의 창가에 노래가 되네
+
+다르다는 이유로 멀어지지 않게
+서로의 빛을 지우지 않게
+한 걸음 다가가 손을 내밀면
+사랑은 그곳에서 시작되네
+
+보이지 않는 파동 하나가
+파장을 만들고 공간을 채우네
+작은 떨림이 마음에 닿으면
+고요한 물결도 노래가 되네
+
+완전한 말은 아직 없어도
+서툰 한마디 건넬 수 있다면
+오늘의 한 발이 이해를 향해
+너의 마음에 가까워지네
+
+어제의 문만 두드리다 보면
+새로운 기쁨을 놓칠지 몰라
+다른 바람이 불어오는 쪽으로
+나는 다시 창을 열어 보네
+
+바람은 달라도 하늘은 하나
+빛깔은 달라도 마음은 닿아
+작은 파동이 먼 곳을 건너
+너의 창가에 노래가 되네
+
+다르다는 이유로 멀어지지 않게
+서로의 빛을 지우지 않게
+한 걸음 다가가 손을 내밀면
+사랑은 그곳에서 시작되네
+
+초록은 초록으로
+노랑은 노랑으로
+너는 너의 빛으로
+나는 나의 빛으로
+
+같아지지 않아도 알아볼 수 있게
+다른 바람 속에도 곁에 설 수 있게
+서로의 창을 열어 두는 일
+그것이 사랑이라면
+
+바람은 달라도 하늘은 하나
+서로 다른 빛이 세상을 채워
+작은 파동이 파장을 이루어
+우리의 마음에 물결이 되네
+
+다르다는 이유로 멀어지지 않게
+서로의 빛을 오래 간직하게
+한 걸음 다가가 함께 걸으면
+새로운 삶이 여기서 시작되네
+
+초록은 초록의 빛으로
+노랑은 노랑의 빛으로
+다른 바람이 만나
+하나의 노래가 되네
+=== en_lyrics
+A wind has crossed a distant sea,
+Another finds its way to me.
+They traveled down a different road,
+Beneath one sky, they share one home.
+
+Green awakens in its own light,
+Gold unfolds in the morning bright.
+Being different doesn’t mean apart;
+Each color shines with its own heart.
+
+A beauty waits where no one sees,
+A quiet gift beneath the leaves.
+And only when I meet your eyes
+Does hidden fortune come to life.
+
+The winds may change, the sky is one;
+Different colors, reaching hearts.
+A little wave can cross the sea
+And find your window like a song.
+
+Let difference never draw us far;
+Let neither dim the other’s light.
+If I take one step and reach for you,
+Love begins where we draw near.
+
+An unseen tremor starts to rise,
+It finds its rhythm, travels wide.
+A gentle pulse can cross the space
+And stir a song in someone’s heart.
+
+Though perfect words have yet to come,
+I can offer one imperfect one.
+And if my first step leads to you,
+Understanding finds a road to walk.
+
+If I keep knocking on yesterday’s door,
+I may miss what waits beyond.
+So I turn toward the changing breeze
+And open up the window once more.
+
+The winds may change, the sky is one;
+Different colors, reaching hearts.
+A little wave can cross the sea
+And find your window like a song.
+
+Let difference never draw us far;
+Let neither dim the other’s light.
+If I take one step and reach for you,
+Love begins where we draw near.
+
+Green in green,
+Gold in gold,
+You in your light,
+Me in mine.
+
+We don’t have to be the same
+To know each other by the light.
+We can stand through changing winds
+And leave the windows open wide.
+
+The winds may change, the sky is one;
+Different lights can fill the world.
+A little wave becomes a tide
+And carries our song across the sea.
+
+Let difference never draw us far;
+May we keep each other’s light.
+If we take one step and walk as one,
+A different life can start right here.
+
+Green in its own light,
+Gold in its own glow—
+Different winds meet,
+And one song flows.
+=== ko_poem
+먼 나라 바다를 건너온 바람과
+내가 선 이곳을 스쳐 가는 바람은
+서로 다른 길을 지나왔지만
+같은 하늘 아래 숨 쉰다
+
+초록은 초록의 빛으로 피어나고
+노랑은 노랑의 빛으로 물든다
+다르다는 것은 멀어진다는 뜻이 아니라
+저마다 다른 색으로 빛난다는 것
+
+보이지 않는 파동 하나가
+공간을 건너 다른 마음에 닿으면
+고요한 물결도 노래가 된다
+완전한 말은 아직 없어도
+서툰 한마디, 한 걸음의 다가섬이
+이해를 향한 길이 된다
+
+어제의 문만 두드리다 보면
+새로운 기쁨을 놓칠지 몰라
+나는 다른 바람이 불어오는 쪽으로
+다시 창을 연다
+
+같아지지 않아도 알아볼 수 있게
+다른 바람 속에도 곁에 설 수 있게
+서로의 창을 열어 두는 일
+그것이 사랑이라면
+
+너는 너의 빛으로
+나는 나의 빛으로
+다른 바람이 만나
+하나의 노래가 된다
+=== en_poem
+The wind that crossed a distant sea
+and the wind that passes where I stand
+have traveled different roads,
+yet breathe beneath one sky.
+
+Green blooms in the light of green,
+gold is dyed in the light of gold.
+Being different does not mean drifting apart;
+it means each shines in a color of its own.
+
+When one unseen wave
+crosses the space and reaches another heart,
+even still water becomes a song.
+Though the perfect words have not yet come,
+one clumsy word, one step closer,
+becomes a road toward understanding.
+
+If I only knock on yesterday's door
+I may miss a new joy,
+so I open the window again
+toward where a different wind is blowing.
+
+So we can know each other without becoming the same,
+so we can stand side by side in different winds,
+to leave each other's window open —
+if that is love,
+
+you in your light,
+I in mine,
+different winds meet
+and become one song.

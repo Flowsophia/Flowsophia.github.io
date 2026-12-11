@@ -1,0 +1,281 @@
+=== meta
+id: friday-letter
+title_ko: 금요일에 보내는 편지 — 프리지아 한 송이를 담아
+title_en: A Letter Sent on Friday — With a Freesia
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224503973691
+genre_ko: 편지 시 · 서정 발라드
+genre_en: Letter poem · lyrical ballad
+origin: poem
+=== ko_lyrics
+여기는 더운 바람이 창문을 흔들고
+그곳엔 차가운 저녁이
+당신의 어깨 위에 내려앉겠죠
+오늘은 당신에게 편지를 써요
+
+노란 프리지아 한 송이
+편지 사이에 살며시 끼워
+내 그리움 꽃잎에 묻혀
+당신 손끝까지 보내요
+
+여기는 낮, 그곳은 밤
+내가 햇살을 보는 동안
+당신은 별빛 아래 서서
+오지 않은 아침을 기다리겠죠
+
+여기는 금요일이에요
+한 주의 끝에 잠시 멈춰
+보고 싶은 마음을 골라
+이 편지에 담았어요
+당신이 받을 때도
+그곳이 금요일이면 좋겠어요
+다른 요일이라도 괜찮아요
+늦게 핀 꽃처럼 머물 테니
+
+여기는 덥고, 그곳은 추워요
+이 온도의 차이가
+내 마음의 온도까지
+다르게 만들까요
+먼 거리와 다른 계절이
+마음의 길을 잠시
+돌아가게 할 뿐이라고
+나는 믿고 싶어요
+
+같은 하늘 아래 있으면서
+서로 다른 빛 속에 살아도
+내가 지나는 오늘의 시간은
+여전히 당신을 향해요
+
+여기는 금요일이에요
+한 주의 끝에 잠시 멈춰
+보고 싶은 마음을 골라
+이 편지에 담았어요
+당신이 받을 때도
+그곳이 금요일이면 좋겠어요
+다른 요일이라도 괜찮아요
+늦게 핀 꽃처럼 머물 테니
+
+꽃향기가 먼저 닿고
+내 마음은 그 뒤를 따라
+천천히, 그러나 끝내
+당신에게 닿기를
+당신의 계절이 춥더라도
+이 편지를 읽는 동안만은
+마음 한구석에
+작은 봄이 피어나기를
+=== en_lyrics
+Here a warm wind shakes the window,
+there a cold evening
+settles on your shoulders —
+today I'm writing you a letter.
+
+One yellow freesia
+slipped between the pages,
+my longing pressed into its petals,
+sent all the way to your fingertips.
+
+Here it's day, there it's night;
+while I look into the sunlight
+you stand beneath the stars
+waiting for a morning not yet come.
+
+Here, it's Friday.
+At the end of the week I pause,
+gather up how much I miss you,
+and fold it in this letter.
+When it reaches you
+I hope it's Friday there too —
+and if it's another day, that's fine,
+it will stay like a flower that bloomed late.
+
+Here it's warm, and there it's cold;
+does that difference in temperature
+change the temperature
+of my heart as well?
+I want to believe the miles
+and the different seasons
+only send the heart
+the longer way around.
+
+Under the same sky
+we live in different light,
+but the hours I pass through today
+are still turning toward you.
+
+Here, it's Friday.
+At the end of the week I pause,
+gather up how much I miss you,
+and fold it in this letter.
+When it reaches you
+I hope it's Friday there too —
+and if it's another day, that's fine,
+it will stay like a flower that bloomed late.
+
+Let the fragrance arrive first,
+and my heart follow after,
+slowly, but at last,
+until it reaches you.
+Though your season may be cold,
+for as long as you read this,
+may a small spring bloom
+in a corner of your heart.
+=== ko_poem
+날씨와 기온이 다를 만큼
+멀리 떨어진 곳에 있는 당신에게
+오늘은 편지를 씁니다.
+
+여기는 더운 바람이 창문을 흔들고
+그곳은 차가운 저녁이
+당신의 어깨 위에 내려앉겠지요.
+
+이곳에서 피어난 프리지아 한 송이를
+편지 사이에 살며시 끼워 보냅니다.
+노란 꽃잎에 내 그리움을 조금 묻히고
+그 향기가 종이의 결을 따라
+당신의 손끝까지 닿기를 바라면서요.
+
+여기는 덥고
+그곳은 춥습니다.
+
+이런 온도의 차이가
+내가 보내는 마음의 온도도
+다르게 만들까요.
+
+내 마음이 약해서
+당신에게 닿지 못하는 걸까요,
+아니면 먼 거리와 다른 계절이
+마음의 길을 잠시 돌아가게 하는 걸까요.
+
+여기는 낮인데
+그곳은 밤이겠지요.
+
+내가 햇살을 바라보는 동안
+당신은 별빛 아래 있을 테고,
+내가 오늘의 시간을 지나가는 동안
+당신은 아직 오지 않은 아침을 기다릴지도 모릅니다.
+
+우리는 같은 하늘 아래 있으면서도
+서로 다른 빛 속에 살고 있네요.
+내가 있는 시간을 당신과 나누지 못한다고
+그 시간이 당신을 향하지 않는 것은 아닐 텐데,
+그래도 문득 궁금해집니다.
+
+내가 지금 보내는 그리움은
+당신의 밤에 도착할까요.
+당신이 편지를 펼치는 순간에도
+이곳의 금요일은 금요일일까요.
+
+여기는 금요일입니다.
+한 주의 끝에 잠시 멈춰 서서
+보고 싶은 마음을 고르고
+그 마음을 편지에 담았습니다.
+
+당신이 받을 때
+그곳도 금요일이면 좋겠습니다.
+혹시 다른 요일이라 해도 괜찮아요.
+늦게 도착한 마음은
+늦게 피어난 꽃처럼
+당신의 하루에 조용히 머물 테니까요.
+
+편지를 보냅니다.
+
+멀리 있는 당신에게
+프리지아 한 송이와
+이곳의 따뜻한 바람,
+그리고 당신을 보고 싶은 마음을 함께 보냅니다.
+
+꽃향기가 먼저 도착하고
+내 마음은 그 뒤를 따라
+천천히, 그러나 끝내
+당신에게 닿기를 바랍니다.
+
+오늘도 나는
+당신을 생각하며 금요일을 건넙니다.
+당신의 계절이 춥더라도
+이 편지를 읽는 잠깐만큼은
+마음 한구석에 작은 봄이 피어나기를.
+=== en_poem
+To you, who live so far away
+that even the weather has changed,
+I’m writing a letter today.
+
+Here, the warm wind stirs the window.
+There, I imagine the cold evening
+settling softly on your shoulders.
+
+I tuck a freesia between these pages
+and send it on its way.
+I leave a little of my longing
+in its yellow petals,
+hoping its fragrance will travel
+along the grain of the paper
+and find your fingertips.
+
+Here, it is warm.
+There, it is cold.
+
+Does the difference in temperature
+make my feelings seem colder, too?
+
+Is my heart too faint
+to reach you across the distance,
+or have the miles and changing seasons
+only asked it to take the longer way?
+
+It is daytime here.
+Night must have fallen where you are.
+
+While I look toward the sunlight,
+you may be standing beneath the stars.
+While I move through the hours of today,
+you may be waiting for a morning
+that has not yet arrived.
+
+We live beneath the same sky,
+yet in different light.
+Though I cannot share the very hour
+you are living through,
+I hope the hours here
+are still turning toward you.
+
+I wonder:
+Will this longing reach you tonight?
+When you open this letter,
+will it still be Friday here?
+
+Here, it is Friday.
+At the edge of the week,
+I pause, gather up the feeling
+of missing you,
+and place it inside these lines.
+
+I hope it will be Friday
+when the letter reaches you, too.
+But even if another day has come,
+that is all right.
+A feeling that arrives late
+is like a flower blooming late—
+it can still bring a little spring
+to your day.
+
+I’m sending this letter
+to you, far away,
+with a freesia,
+the warmth of the wind here,
+and all the love I carry
+in the simple words:
+I miss you.
+
+May the fragrance arrive first,
+and my heart follow after—
+slowly, but surely—
+until it finds you.
+
+Today, I’ll cross this Friday
+thinking of you.
+And though your season may be cold,
+may a small spring bloom
+somewhere in your heart
+as you read.

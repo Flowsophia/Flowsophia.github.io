@@ -1,0 +1,289 @@
+=== meta
+id: freesia-vessel
+title_ko: 프리지아, 마음을 담는 그릇
+title_en: Freesia, a Vessel for the Heart
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504362974
+genre_ko: 시 · 서정 발라드
+genre_en: Poem · lyrical ballad
+origin: poem
+=== ko_lyrics
+젊음은 아침 햇살을 향해
+먼저 고개 드는 꽃봉오리
+세상의 모든 길을
+한 걸음에 건널 듯 눈부시죠
+
+오래 걸어온 마음은
+노란 프리지아처럼
+천천히 피어나
+지나온 비까지 향기로 건네요
+
+세월은 나를 낡게만 하지 않아
+모난 곳을 다듬어
+누군가의 슬픔이 쉬어 갈
+넉넉한 그릇을 빚어요
+
+그 그릇에 겸손을 담고
+그 그릇에 존경을 담고
+그 그릇에 사랑을 담아
+긴 밤을 지키는 등불처럼
+꽃잎의 빛이 저물어도
+향기로 오래 머무는
+마음이라는 그릇
+노란 프리지아 한 송이
+
+혈기는 바람보다 앞서 달리고
+경험은 바람이 지나간 자리를 살펴요
+무엇이 꺾였는지
+무엇이 아픔 속에도 살아남았는지
+
+세월이 새겨 놓은 주름과
+말없이 견뎌 낸 하루하루를
+프리지아 한 송이처럼
+귀하게 바라보고 싶어요
+
+그 그릇에 겸손을 담고
+그 그릇에 존경을 담고
+그 그릇에 사랑을 담아
+긴 밤을 지키는 등불처럼
+꽃잎의 빛이 저물어도
+향기로 오래 머무는
+마음이라는 그릇
+노란 프리지아 한 송이
+
+가장 먼저 피어서
+아름다운 게 아니에요
+저마다 자기의 때를 기다려
+한 줄기에서 차례로 봄을 밝히죠
+
+그러니 천천히 가도 괜찮아요
+나이 듦은 저무는 일이 아니라
+마음이라는 그릇이
+깊어지는 일이니까요
+=== en_lyrics
+Youth is a bud that lifts its head
+first toward the morning sun,
+dazzling, as if every road in the world
+could be crossed in a single step.
+
+A heart that has walked a long way
+blooms slowly,
+like a yellow freesia,
+turning even the old rain into fragrance.
+
+The years don't only wear me down;
+they smooth the rough edges
+and shape a generous vessel
+where someone's sorrow can rest.
+
+Into that vessel, humility;
+into that vessel, respect;
+into that vessel, love —
+like a lamp that keeps the long night,
+a warmth that stays as fragrance
+when the petals' light has faded:
+the vessel of the heart,
+one yellow freesia.
+
+Vigor runs ahead of the wind;
+experience studies where the wind has been —
+what was broken,
+what lived on even through the pain.
+
+The lines the years have carved,
+the days endured without a word —
+I want to see them as precious
+as a single freesia.
+
+Into that vessel, humility;
+into that vessel, respect;
+into that vessel, love —
+like a lamp that keeps the long night,
+a warmth that stays as fragrance
+when the petals' light has faded:
+the vessel of the heart,
+one yellow freesia.
+
+It isn't beautiful
+because it blooms first;
+each bud waits for its own hour,
+lighting spring in turn along one stem.
+
+So it's all right to go slowly —
+growing older is not a fading,
+it is the vessel of the heart
+growing deep.
+=== ko_poem
+젊음은
+아침 햇살을 향해 먼저 고개 드는 꽃봉오리,
+세상의 모든 길을
+한 걸음에 건널 듯 눈부십니다.
+
+그러나 오래 걸어온 마음은
+노란 프리지아처럼 천천히 피어
+지나온 계절의 빗방울까지
+은은한 향기로 건넵니다.
+
+바람이 꽃대를 흔들어도
+프리지아는 저마다의 꽃잎을 열어
+작은 빛을 품습니다.
+한 송이가 피고, 또 한 송이가 피어나
+긴 줄기 위에 봄의 이야기를 이어 갑니다.
+
+혈기는 바람보다 앞서 달리지만
+경험은 바람이 지나간 자리를 살핍니다.
+무엇이 꺾였는지,
+무엇이 아픔 속에서도 살아남았는지,
+말없이 바라보는 눈을 가졌습니다.
+
+세월은 사람을 낡게만 하지 않습니다.
+마음의 모난 곳을 조금씩 다듬어
+누군가의 슬픔이 잠시 쉬어 갈
+넉넉한 그릇을 빚습니다.
+
+그 그릇에
+겸손을 담습니다.
+내가 모르는 길도 있음을 알고,
+먼저 걸어온 이의 발자국 앞에
+고개 숙여 귀 기울이는 마음을 담습니다.
+
+그 그릇에
+존경을 담습니다.
+세월이 새겨 놓은 주름과
+말없이 견뎌 낸 하루하루를
+프리지아 한 송이처럼
+귀하고 아름답게 바라보는 마음을 담습니다.
+
+그리고 그 그릇에
+사랑을 담습니다.
+한순간 타올랐다 사라지는 불꽃이 아니라
+긴 밤에도 곁을 지키는 등불처럼,
+꽃잎의 빛이 저물어도
+향기로 오래 머무는 따뜻함을 담습니다.
+
+젊음은 아름답습니다.
+햇살을 향해 뻗어 가는
+그 맑은 용기도 아름답습니다.
+
+그러나 삶은 젊음에만 머물지 않습니다.
+비바람을 지나 깊어진 눈빛,
+서두르지 않고 내딛는 걸음,
+다른 이의 마음을 헤아리는 손길에도
+삶은 조용히 꽃을 피웁니다.
+
+프리지아는
+가장 먼저 피어서 아름다운 것이 아닙니다.
+저마다 다른 꽃봉오리가
+자기만의 때를 기다려 피어나고,
+한 줄기에서 차례로 봄을 밝혀
+마침내 마음에 향기를 남기기에 아름답습니다.
+
+그러니 천천히 가도 괜찮습니다.
+겸손으로 배우고,
+존경으로 바라보고,
+사랑으로 품으며 걸어가는 길.
+
+그 길 위에서 나이 듦은
+저무는 일이 아니라
+마음이라는 그릇이 깊어지는 일입니다.
+
+삶은 그렇게
+젊음의 햇살을 지나
+세월의 비와 바람을 품고,
+마침내 마음마다 향기를 건네는
+노란 프리지아 한 송이로 피어납니다.
+=== en_poem
+Youth
+is a bud reaching first for the morning sun,
+bright as if every road in the world
+could be crossed in a single step.
+
+But a heart that has traveled far
+blooms slowly, like a yellow freesia,
+offering the stories of its seasons
+in a fragrance soft as spring.
+
+Even when the wind sways its stem,
+the freesia opens petal by petal,
+holding a little light.
+One blossom opens, then another,
+and along the slender stem
+the story of spring goes on.
+
+Vigor races ahead of the wind,
+but experience studies the place
+the wind has left behind:
+what was broken,
+what survived, even through sorrow.
+It has learned to see
+without needing to speak.
+
+Time does not simply wear us down.
+Little by little, it smooths
+the heart’s rough edges
+and shapes a generous vessel
+where another’s sorrow may rest.
+
+Into that vessel,
+we pour humility:
+the knowledge that there are roads
+we have yet to discover,
+and the willingness to bow our heads
+and listen to those who walked before us.
+
+Into that vessel,
+we pour respect:
+a heart that sees the years etched into a face,
+the days endured without a word,
+and honors them
+as tenderly as a single freesia in bloom.
+
+And into that vessel,
+we pour love:
+not a flame that flares and disappears,
+but a lamp that keeps watch
+through the longest night;
+a warmth that lingers in the heart
+like fragrance,
+even after the petals have faded.
+
+Youth is beautiful.
+So is the courage
+that reaches toward the sun.
+
+Yet life does not dwell in youth alone.
+It blooms quietly
+in eyes deepened by wind and rain,
+in steps taken without haste,
+in hands that know how to care
+for another’s heart.
+
+The freesia is not beautiful
+because it blooms first.
+Each bud waits for its own hour,
+then opens in its own time.
+One by one, along a single stem,
+the blossoms brighten spring
+and leave their fragrance in the heart.
+
+So it is all right
+to walk slowly.
+To learn with humility,
+to look upon others with respect,
+and to keep walking,
+holding them with love.
+
+On that road, growing older
+is not a fading away.
+It is the deepening
+of the vessel we carry within us.
+
+And so life passes
+through the sunlight of youth,
+holds the rain and wind of passing years,
+and at last blooms
+as a yellow freesia—
+offering its fragrance
+to every heart it meets.

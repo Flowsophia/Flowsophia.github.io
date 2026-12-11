@@ -1,0 +1,235 @@
+=== meta
+id: sculptor-of-love
+title_ko: 점과 선의 조각가 — 사랑을 빚는 작은 빛
+title_en: The Sculptor of Love
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504001205
+genre_ko: 감성 팝 발라드
+genre_en: Lyrical pop ballad
+origin: lyrics
+=== ko_lyrics
+점 하나, 마음에 내려와
+고요한 밤을 깨우면
+아주 작은 빛 하나
+이야기의 문을 연다
+
+점은 선이 되어
+서로에게 길을 내고
+선은 단어가 되어
+마음속에 피어난다
+
+단어들이 모여
+한 줄의 문장이 되고
+문장들은 오래 머물러
+우리의 이야기가 된다
+
+보이지 않는 마음도
+누군가에게 닿으면
+조용한 선 하나 되어
+세상 위에 그려진다
+
+점은 선이 되고
+선은 면이 되고
+면은 깊은 공간이 되어
+사랑을 품는다
+
+사랑은 점과 선과 면
+작은 파티클의 빛
+나는 그 빛을 빚어 내는
+사랑의 조각가
+
+선들이 겹쳐 면이 되고
+면은 공간을 열어
+그 안에 시간이 흐르면
+새로운 이야기가 된다
+
+그 공간에 사랑을 담아
+따뜻한 빛을 놓으면
+머물 곳 없던 마음에도
+작은 집이 생겨난다
+
+그리움은 점이 되고
+기다림은 선이 되어
+마침내 서로의 마음에
+넓은 자리를 만든다
+
+점은 선이 되고
+선은 면이 되고
+면은 깊은 공간이 되어
+사랑을 품는다
+
+사랑은 점과 선과 면
+작은 파티클의 빛
+나는 그 빛을 빚어 내는
+사랑의 조각가
+
+한 점의 사랑이
+한 사람에게 닿고
+한 줄의 마음이
+두 사람을 잇는다
+
+작은 빛들이 모여
+어둠 속에 길을 내면
+우리의 이야기는
+더 큰 하늘이 된다
+
+점은 선이 되고
+선은 면이 되고
+면은 우리의 시간이 되어
+사랑을 그린다
+
+사랑은 점과 선과 면
+끝없이 번지는 빛
+나는 그 빛을 빚어 내는
+사랑의 조각가
+
+오늘 놓은 점 하나
+내일 이어질 선 하나
+그 안에 사랑을 담아
+이야기를 만들어 간다
+
+점 하나, 선 하나
+사랑이 머물 공간
+나는 그 파티클을 빚는
+사랑의 조각가
+=== en_lyrics
+A single point falls
+into the quiet of my heart.
+A little light awakens
+and opens up a story.
+
+A point becomes a line,
+reaching out to meet another.
+A line becomes a word
+that blooms inside the heart.
+
+Words gather into sentences,
+sentences begin to breathe.
+They linger through the passing years
+and turn to stories we believe.
+
+Even feelings without words
+can find someone to reach.
+Then a quiet line appears
+and draws across the world.
+
+A point becomes a line,
+a line becomes a plane.
+The plane opens into space
+and gives love room to stay.
+
+Love is made of points and lines,
+of tiny particles of light.
+I am the one who shapes their glow,
+the sculptor of love.
+
+Lines overlap and form a plane;
+the plane unfolds to space.
+And when time begins to flow,
+a story finds its place.
+
+I fill that space with love
+and set a gentle light inside.
+A heart that had nowhere to rest
+can find a home tonight.
+
+Longing becomes a point;
+waiting draws a line.
+And slowly, heart to heart,
+we make a space where love can shine.
+
+A point becomes a line,
+a line becomes a plane.
+The plane opens into space
+and gives love room to stay.
+
+Love is made of points and lines,
+of tiny particles of light.
+I am the one who shapes their glow,
+the sculptor of love.
+
+One point of love
+can reach a lonely heart.
+One line of tenderness
+can bring two worlds together.
+
+When all our little lights
+gather in the dark,
+they make a path to follow
+and a sky where stories start.
+
+A point becomes a line,
+a line becomes a plane.
+The plane becomes our time,
+where love draws out its name.
+
+Love is made of points and lines,
+of endless particles of light.
+I am the one who shapes their glow,
+the sculptor of love.
+
+One point we place today,
+one line we’ll draw tomorrow.
+We fill the space with love
+and shape a story there.
+
+A point, a line,
+a space where love can stay.
+I shape these particles of light—
+the sculptor of love.
+=== ko_poem
+점 하나가 마음에 내려와
+고요한 밤을 깨우면
+아주 작은 빛 하나가
+이야기의 문을 연다
+
+점은 선이 되어 서로에게 길을 내고
+선은 단어가 되어 마음속에 피어난다
+단어들이 모여 한 줄의 문장이 되고
+문장은 오래 머물러 우리의 이야기가 된다
+
+선들이 겹쳐 면이 되고
+면은 공간을 연다
+그 공간에 사랑을 담아 따뜻한 빛을 놓으면
+머물 곳 없던 마음에도 작은 집이 생긴다
+
+그리움은 점이 되고
+기다림은 선이 되어
+마침내 서로의 마음에
+넓은 자리를 만든다
+
+사랑은 점과 선과 면
+작은 파티클의 빛
+오늘 놓은 점 하나, 내일 이어질 선 하나
+나는 그 빛을 빚어
+사랑이 머물 공간을 만드는
+조각가이고 싶다
+=== en_poem
+When a single point comes down into the heart
+and wakes the quiet night,
+one very small light
+opens the door to a story.
+
+A point becomes a line and makes a way to another;
+a line becomes a word and blooms in the heart.
+Words gather into a sentence,
+and sentences linger to become our story.
+
+Lines overlap into a plane,
+and the plane opens into space.
+Set love in that space, place a warm light there,
+and even a heart with nowhere to stay finds a small house.
+
+Longing becomes a point,
+waiting becomes a line,
+and at last, in each other's hearts,
+they make a wide place.
+
+Love is points and lines and planes,
+the light of tiny particles.
+One point placed today, one line to follow tomorrow —
+I want to be the sculptor
+who shapes that light
+into a space where love can stay.
