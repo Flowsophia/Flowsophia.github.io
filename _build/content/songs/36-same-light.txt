@@ -1,0 +1,283 @@
+=== meta
+id: same-light
+title_ko: 등대는 누구에게나 같은 빛을 보낸다 — 같은 빛, 같은 사랑
+title_en: The Lighthouse Sends the Same Light to Everyone — Same Light, Same Love
+series: lighthouse
+year: 2026
+youtube:
+blog: https://m.blog.naver.com/flowsophia/224462362071
+genre_ko: 클래식 크로스오버 · 오케스트라 팝페라
+genre_en: Classical crossover · orchestral popera
+origin: lyrics
+=== ko_lyrics
+깊은 밤 바다 위에
+수많은 길이 떠 있었네
+어떤 길은 가까웠고
+어떤 길은 멀리 있었지
+등대는 아무 말 없이
+그 모든 길을 바라보았네
+
+작은 돛 하나가
+바람에 흔들리고
+커다란 그림자는
+수평선을 지나가네
+낡은 갑판 위에도
+새하얀 돛 위에도
+저마다 다른 꿈을 싣고
+같은 바다를 건너가네
+등대는 묻지 않았네
+어디에서 왔느냐고
+얼마나 크고 강한지
+무엇을 가졌느냐고
+
+바다는 모두에게
+서로 다른 파도를 주지만
+등대는 누구에게나
+한결같은 빛을 보내네
+
+같은 빛을 보내리라
+같은 사랑을 보내리라
+작은 돛에도
+커다란 배에도
+어둠을 건너는
+모든 항해자에게
+같은 빛을 보내리라
+같은 사랑을 보내리라
+네가 어디에 있든
+어떤 길을 가든
+나는 여기서
+너의 바다를 비추리라
+
+어떤 이는 웃으며
+잔잔한 물결을 지나고
+어떤 이는 울면서
+거센 파도를 견디네
+누군가는 길을 찾고
+누군가는 길을 잃었네
+그러나 등대의 빛은
+그 누구도 외면하지 않았네
+빛은 말하지 않았네
+너는 더 소중하다고
+너는 너무 작으니
+멀리 돌아가라고
+
+서로 다른 항해 속에
+서로 다른 마음이 있어도
+밤하늘 아래 등대는
+오직 하나의 빛을 보내네
+
+같은 빛을 보내리라
+같은 사랑을 보내리라
+멀리 떠나는 배에도
+돌아오는 배에도
+오늘을 살아가는
+모든 항해자에게
+같은 빛을 보내리라
+같은 사랑을 보내리라
+너의 이름을 몰라도
+너의 아픔을 몰라도
+나는 여기서
+너의 내일을 비추리라
+
+어느 날 작은 배가 물었네
+왜 나에게도
+저 커다란 배와
+같은 빛을 보내시나요
+등대가 조용히 대답했네
+빛은 크기를 재지 않는단다
+사랑은 높이를 묻지 않는단다
+나는 너의 길을
+대신 선택할 수 없지만
+네가 길을 찾을 때
+언제나 여기 있겠노라
+
+같은 빛을 보내리라!
+같은 사랑을 보내리라!
+폭풍 속에도
+고요한 밤에도
+작은 희망 하나
+꺼지지 않도록
+같은 빛을 보내리라!
+같은 사랑을 보내리라!
+세상의 모든 바다에
+서로 다른 항해 위에
+단 하나의 빛으로
+변함없는 사랑으로
+나는 영원히
+너희의 길을 비추리라!
+
+배들은 떠나가고
+파도는 다시 밀려와도
+등대는 오늘도
+그 자리에 서 있네
+같은 빛으로
+같은 사랑으로
+모든 바다를 바라보며
+=== en_lyrics
+Deep in the night, upon the sea
+countless roads were floating —
+some of them were near,
+some were far away;
+without a word the lighthouse
+watched every one of them.
+
+A small sail
+sways in the wind,
+a great shadow
+passes the horizon;
+on a worn-out deck,
+on a snow-white sail,
+each carrying a different dream,
+they cross the same sea.
+The lighthouse did not ask
+where they had come from,
+how big or strong they were,
+or what they owned.
+
+The sea gives everyone
+a different wave,
+but the lighthouse sends everyone
+one unchanging light.
+
+I will send the same light,
+I will send the same love,
+to the small sail,
+to the great ship,
+to every sailor
+crossing the dark.
+I will send the same light,
+I will send the same love;
+wherever you are,
+whatever road you take,
+from here
+I will light your sea.
+
+Some pass calm waters
+laughing;
+some endure rough waves
+in tears.
+Someone finds the way,
+someone loses it,
+but the lighthouse's light
+turned away from no one.
+The light did not say
+that you were more precious,
+or that you were too small
+and should go the long way round.
+
+Though there are different hearts
+on different voyages,
+under the night sky the lighthouse
+sends only one light.
+
+I will send the same light,
+I will send the same love,
+to the ship that sails far away,
+to the ship coming home,
+to every sailor
+living through today.
+I will send the same light,
+I will send the same love;
+though I don't know your name,
+though I don't know your pain,
+from here
+I will light your tomorrow.
+
+One day a small boat asked:
+Why do you send me
+the same light
+as that great ship?
+The lighthouse answered quietly:
+Light does not measure size;
+love does not ask about height.
+I cannot choose
+your road for you,
+but when you look for your way
+I will always be here.
+
+I will send the same light!
+I will send the same love!
+In the storm,
+on the quiet night,
+so that one small hope
+does not go out,
+I will send the same light!
+I will send the same love!
+To every sea in the world,
+over every different voyage,
+with one single light,
+with an unchanging love,
+forever I
+will light your roads!
+
+The ships sail away,
+the waves roll in again,
+and the lighthouse, today again,
+stands in its place —
+with the same light,
+with the same love,
+watching over every sea.
+=== ko_poem
+깊은 밤 바다 위에 수많은 길이 떠 있었다
+작은 돛 하나가 바람에 흔들리고
+커다란 그림자가 수평선을 지나갔다
+저마다 다른 꿈을 싣고
+같은 바다를 건너갔다
+
+등대는 묻지 않았다
+어디에서 왔느냐고
+얼마나 크고 강한지
+무엇을 가졌느냐고
+바다는 모두에게 서로 다른 파도를 주지만
+등대는 누구에게나 한결같은 빛을 보낸다
+
+어떤 이는 웃으며 잔잔한 물결을 지나고
+어떤 이는 울면서 거센 파도를 견딘다
+그러나 빛은 말하지 않았다
+너는 더 소중하다고
+너는 너무 작으니 멀리 돌아가라고
+
+어느 날 작은 배가 물었다
+왜 나에게도 저 커다란 배와 같은 빛을 보내시나요
+빛은 크기를 재지 않는단다
+사랑은 높이를 묻지 않는단다
+나는 너의 길을 대신 고를 수 없지만
+네가 길을 찾을 때 언제나 여기 있겠다
+
+너의 이름을 몰라도
+너의 아픔을 몰라도
+같은 빛으로, 같은 사랑으로
+나는 여기서
+너의 내일을 비춘다
+=== en_poem
+Deep in the night, countless roads floated on the sea.
+A small sail swayed in the wind,
+a great shadow passed the horizon,
+each carrying a different dream
+across the same sea.
+
+The lighthouse did not ask
+where they came from,
+how big or strong they were,
+or what they owned.
+The sea gives each a different wave,
+but the lighthouse sends everyone one unchanging light.
+
+Some pass calm waters laughing,
+some endure rough waves in tears,
+yet the light never said
+you are more precious,
+or you are too small, go the long way round.
+
+One day a small boat asked:
+Why do you send me the same light as that great ship?
+Light does not measure size;
+love does not ask about height.
+I cannot choose your road for you,
+but when you look for your way I will always be here.
+
+Though I don't know your name,
+though I don't know your pain,
+with the same light, the same love,
+from here
+I light your tomorrow.
