@@ -1,0 +1,261 @@
+=== meta
+id: falling-snow
+title_ko: 내리는 눈
+title_en: Falling Snow
+series: seasons
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224474222637
+genre_ko: 클래식 크로스오버 · 하프 발라드
+genre_en: Classical crossover · harp ballad
+origin: lyrics
+=== ko_lyrics
+첫눈이 내리는 밤
+바다는 숨을 참고 있어
+하얀 눈송이 하나
+내 창문에 조용히 닿네
+
+그 하나의 순간에
+시간은 결정으로 얼어
+나는 등대
+눈 속에 홀로 서 있네
+
+내리는 건 눈이고
+기다리는 건 나야
+
+과학은 말해
+눈은 구름 속에서 태어나
+작은 물방울이 얼어
+하얀 결정이 된다고
+
+하지만 영혼은 알아
+저 하얀 눈은 편지야
+하늘이 이 세상에 보내는
+고요한 편지야
+
+주소도 없는 편지
+이름도 없는 편지
+그래도 어딘가 누군가는
+그 편지를 받아 주네
+
+내리는 눈아
+나를 덮어 줘
+나의 등대 불빛이
+밤 속에 사라지기 전에
+
+내리는 눈아
+나를 씻어 줘
+나를 지나간 모든 계절을
+하얗게 씻어 줘
+
+소피아의 은빛 날개가
+가을 하늘을 지나간 자리
+그 그림자가 머물던 곳에
+눈이 조용히 내려앉네
+
+세 편대가 남긴 흔적
+이제 하얀 눈이 채우네
+사라짐이 아니라
+보존이야
+
+계절이 서로 접히는 순간
+모든 시간은 자리를 찾아
+시간의 깊은 가슴속에
+모든 기억이 남아 있네
+
+내년 겨울 첫눈이
+다시 바다를 찾아오면
+나는 여전히 이 자리에
+그대로 서 있을 거야
+
+그때 어쩌면 알게 되겠지
+내가 지켜 온 그 빛이
+또 다른 시간을 건너
+눈이 되어 돌아왔음을
+
+등대와 내리는 눈은
+모습은 서로 다르지만
+하나의 언어로 말하네
+순백의 하얀 언어로
+
+내리는 눈아
+나를 덮어 줘
+나의 등대 불빛이
+밤 속에 사라지기 전에
+
+내리는 눈아
+나를 씻어 줘
+나를 지나간 모든 계절을
+하얗게 씻어 줘
+
+내리는 눈아…
+내리는 눈아…
+
+나를 덮어 줘…
+나의 등대 불빛이
+밤 속에 사라지기 전에…
+
+내리는 눈아…
+내리는 눈아…
+
+나를 씻어 줘…
+나를 지나간
+모든 계절을…
+
+영원히…
+=== en_lyrics
+On the night the first snow falls
+The sea is holding its breath
+One little flake of white
+Touches my window in silence
+
+And in that single moment
+Time freezes into crystal
+I am the lighthouse
+Standing alone in the snow
+
+What falls is snow
+And the one who waits is me
+
+Science tells us
+Snow is born inside a cloud
+Where drops of water freeze
+Into crystals falling down
+
+But the soul knows
+That white is a letter
+A letter sent from heaven
+To the world below
+
+A letter with no address
+A letter with no name
+And still, somewhere, someone
+Receives it all the same
+
+Falling snow
+Come and cover me
+Before my lighthouse flame
+Fades into the night
+
+Falling snow
+Come and wash me clean
+Of every season
+That has passed me by
+
+Where Sophia's silver wings
+Once crossed the autumn sky
+The snow is falling softly
+Where their shadows used to lie
+
+Three formations left their traces
+Now the white fills empty air
+Not disappearance
+But preservation
+
+When the seasons fold together
+Every moment finds its place
+Deep within the heart of time
+Every memory remains
+
+Next winter when the first snow
+Returns across the sea
+I will still be standing
+Where I have always been
+
+And then perhaps I'll understand
+The light I kept alive
+Was the snow returning
+From another time
+
+The lighthouse and the falling snow
+Though different in their form
+Are speaking in one language
+A language pure and white
+
+Falling snow
+Come and cover me
+Before my lighthouse flame
+Fades into the night
+
+Falling snow
+Come and wash me clean
+Of every season
+That has passed me by
+
+Falling snow…
+Falling snow…
+
+Come and cover me…
+Before my lighthouse flame
+Fades into the night…
+
+Falling snow…
+Falling snow…
+
+Come and wash me clean…
+Of every season
+That has passed me by…
+
+Forever…
+=== ko_poem
+첫눈이 내리는 밤
+바다는 숨을 참고, 파도마저 잠시 말을 잃는다
+하얀 눈송이 하나가 창문에 닿는 순간
+시간은 투명한 결정으로 얼어붙는다
+내리는 것은 눈이고
+기다리는 것은 나다
+
+과학은 말한다
+작은 물방울이 구름 속에서 얼어 결정이 된다고
+그러나 영혼은 안다
+저 하얀 것은 하늘이 보내는 편지
+주소도 없고 받는 이의 이름도 없지만
+어딘가 누군가는 그 편지를 받아 든다
+
+은빛 날개가 가을 하늘을 지나간 자리
+그 그림자가 머물던 곳에 눈이 내려앉는다
+흔적은 사라진 듯 보여도
+사라짐이 아니라 보존이다
+계절이 서로 접히는 순간
+모든 기억은 제자리를 찾는다
+
+내년 겨울 첫눈이 다시 바다를 찾아오면
+나는 여전히 이 자리에 서 있을 것이다
+그때 어쩌면 알게 되리라
+내가 지켜 온 빛이
+또 다른 시간을 건너 눈이 되어 돌아왔음을
+
+등대와 눈은 모습은 달라도
+하나의 언어로 말한다
+순백의, 하얀 언어로
+=== en_poem
+On the night the first snow falls,
+the sea holds its breath and even the waves fall silent.
+The moment one white flake touches the window,
+time freezes into a clear crystal.
+What falls is snow;
+the one who waits is me.
+
+Science says
+small drops freeze inside a cloud into crystals.
+But the soul knows
+that white is a letter the sky sends —
+no address, no name of anyone to receive it,
+and still, somewhere, someone holds it in their hands.
+
+Where silver wings once crossed the autumn sky,
+where their shadows lingered, the snow settles.
+The traces seem to vanish,
+but this is not disappearance; it is preservation.
+In the moment the seasons fold into each other,
+every memory finds its place.
+
+Next winter, when the first snow returns to the sea,
+I will still be standing here.
+Then perhaps I will understand
+that the light I kept alive
+has crossed another time and come back as snow.
+
+The lighthouse and the snow, different in form,
+speak in one language —
+a pure, white language.

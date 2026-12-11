@@ -1,0 +1,233 @@
+=== meta
+id: fig
+title_ko: 무화과 — 닫힌 여름 속에 피어난 봄
+title_en: Fig — Spring Blooming Inside a Closed Summer
+series: seasons
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224492533511
+genre_ko: 감성 발라드
+genre_en: Lyrical ballad
+origin: lyrics
+=== ko_lyrics
+문 하나 닫힌 여름
+그 안에 봄이 와 있었다
+아무도 모르는 계절
+조용히 숨 쉬고 있었다
+
+접힌 날개가 떨리고
+문 너머 두드리는 소리
+아주 작은 씨앗 하나
+어둠 속에서 깨어난다
+달콤함이 스며들고
+그녀의 눈가에 웃음
+씨앗은 노래를 배워
+오래된 기억을 부른다
+기억은 아픈 줄기를 타고
+천천히 위로 올라간다
+그 끝에 걸린 햇살을 향해
+한 걸음씩 기어간다
+
+그녀는 오래 기다렸다
+나는 그 마음을 몰랐다
+그녀의 작은 손끝이
+계절을 고르고 있었다
+
+웃음은 기억이 되고
+기억은 아픔이 되고
+아픔은 햇살이 되어
+닫힌 문을 밝혀 준다
+햇살은 단맛이 되고
+한 알의 열매가 된다
+쓴맛이 없었다면
+단맛도 없었으리라
+
+초록 껍질 안쪽으로
+자주색 그림자가 돈다
+닫힌 여름 한가운데
+분홍빛 봄이 와 있다
+접힌 날개를 펴는 듯
+금빛 소리가 번지고
+말하지 못했던 마음이
+줄기 끝에 맺혀 간다
+오래된 노래 속에는
+회갈색 아픔이 살고
+그 아픔은 붉은 줄기를 타고
+햇살 속으로 올라간다
+
+그녀는 여전히 기다렸다
+나는 이제 조금 안다
+무르익는 시간 속에서
+마음도 함께 여물어 간다
+
+웃음은 기억이 되고
+기억은 아픔이 되고
+아픔은 햇살이 되어
+닫힌 문을 밝혀 준다
+햇살은 단맛이 되고
+한 알의 열매가 된다
+쓴맛이 없었다면
+단맛도 없었으리라
+
+문은 닫혀 있었지만
+계절은 멈추지 않았다
+보이지 않는 자리에서
+봄은 뿌리를 내렸다
+아픈 시간도 지나가며
+빛의 결을 배웠다
+그녀가 기다린 마음이
+오늘의 열매가 되었다
+
+웃음은 기억이 되고
+기억은 아픔이 되고
+아픔은 햇살이 되어
+내 안의 봄을 깨운다
+햇살은 단맛이 되고
+한 알의 씨앗이 된다
+쓴맛이 없었다면
+이 봄도 오지 않았으리라
+
+한알
+새로 핀다
+닫힌 여름 너머
+오늘은 또 다른 봄
+=== en_lyrics
+One door closed on summer,
+and inside it spring had come —
+a season no one knew of,
+quietly breathing.
+
+Folded wings were trembling,
+a knocking past the door;
+one very small seed
+woke up in the dark.
+Sweetness seeped in,
+a smile at the corner of her eyes;
+the seed learned to sing
+and called up an old memory.
+The memory climbed slowly
+up the aching stem,
+crawling step by step
+toward the sunlight at its tip.
+
+She had waited a long time;
+I never knew her heart.
+Her small fingertips
+were choosing the season.
+
+Laughter turns to memory,
+memory turns to pain,
+pain turns into sunlight
+and lights the closed door.
+Sunlight turns to sweetness
+and becomes a single fruit.
+Without the bitterness
+there would have been no sweet.
+
+Inside the green skin
+a purple shadow turns;
+in the middle of the closed summer
+a pink spring has come.
+As if folded wings were opening,
+a golden sound spreads out;
+the heart that could not speak
+ripens at the tip of the stem.
+Inside an old song
+lives a grey-brown pain,
+and the pain climbs the red stem
+up into the sunlight.
+
+She was waiting still;
+now I understand a little.
+In the ripening time
+the heart ripens too.
+
+Laughter turns to memory,
+memory turns to pain,
+pain turns into sunlight
+and lights the closed door.
+Sunlight turns to sweetness
+and becomes a single fruit.
+Without the bitterness
+there would have been no sweet.
+
+The door was closed,
+but the seasons did not stop.
+In a place no one could see
+spring put down its roots.
+Even the aching time, passing,
+learned the grain of light.
+The heart she waited with
+became today's fruit.
+
+Laughter turns to memory,
+memory turns to pain,
+pain turns into sunlight
+and wakes the spring in me.
+Sunlight turns to sweetness
+and becomes a single seed.
+Without the bitterness
+this spring would never have come.
+
+One fig,
+blooming new —
+beyond the closed summer,
+today, another spring.
+=== ko_poem
+문 하나 닫힌 여름
+그 안에 아무도 모르게 봄이 와 있었다
+
+접힌 날개처럼 웅크린 마음이
+작은 두드림을 듣고
+씨앗 하나 어둠 속에서 깨어난다
+오래된 기억이 아픈 줄기를 타고
+천천히, 햇살을 향해 올라간다
+
+그녀는 오래 기다렸고
+나는 그 마음을 몰랐다
+그녀의 작은 손끝이
+계절을 고르고 있었다는 것을
+
+초록 껍질 안쪽으로 자주색 그림자가 돌고
+닫힌 여름 한가운데 분홍빛 봄이 와 있다
+말하지 못했던 마음이
+줄기 끝에 맺혀 간다
+
+웃음은 기억이 되고
+기억은 아픔이 되고
+아픔은 마침내 햇살과 단맛이 된다
+쓴맛이 없었다면 단맛도 없었으리라
+
+문은 닫혀 있었지만 계절은 멈추지 않았다
+보이지 않는 자리에서 봄은 뿌리를 내렸고
+그녀가 기다린 마음이
+오늘, 한 알의 열매가 되었다
+=== en_poem
+One door closed on summer,
+and inside it, unknown to anyone, spring had come.
+
+A heart curled like folded wings
+heard a small knocking,
+and a seed woke in the dark.
+An old memory climbed the aching stem
+slowly, toward the light.
+
+She had waited a long time,
+and I never knew her heart —
+never knew her small fingertips
+were choosing the season.
+
+Inside the green skin a purple shadow turns;
+in the middle of the closed summer, a pink spring.
+The heart that could not speak
+ripens at the tip of the stem.
+
+Laughter becomes memory,
+memory becomes pain,
+and pain at last becomes sunlight and sweetness.
+Without the bitter there would be no sweet.
+
+The door was closed, but the seasons did not stop.
+Where no one could see, spring put down roots,
+and the heart she waited with
+became, today, a single fruit.
