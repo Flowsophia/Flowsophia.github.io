@@ -1,0 +1,247 @@
+=== meta
+id: handing-unseen
+title_ko: 보이지 않는 것을 건네는 일
+title_en: The Work of Handing Over What Cannot Be Seen
+series: life
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504914499
+genre_ko: 시 · 서정 발라드
+genre_en: Poem · lyrical ballad
+origin: poem
+=== ko_lyrics
+젊은 날엔 몰랐던 길이
+먼 훗날 발밑에 드러나고
+먼저 걸어 본 사람은
+뒤따라오는 이에게 말하지
+“이쪽으로 가면 조금 덜 아플 거야”
+
+하지만 그 말은
+곧바로 길이 되진 않아
+겪은 마음과 아직 겪지 않은 마음 사이엔
+건너야 할 시간이 흐르니까
+
+보이지 않는 것을 건네는 일
+말보다 큰 마음이 드는 일
+한 걸음 내딛을 용기와
+그 걸음을 견디는 힘
+그리고 때가 올 때까지
+기다릴 줄 아는 마음
+누군가의 경험은 이야기가 되고
+누군가의 기다림은 길이 되네
+
+세상에 지식은 많아도
+모든 게 제자리를 찾진 않아
+무엇을 먼저 알고 무엇을 나중에 깨닫는지
+그 기다림은 지식이 대신할 수 없어
+
+이해하려는 사람과
+이해시키려는 사람이
+서로의 시간을 내어 놓을 때
+말이 놓이고, 침묵이 놓이고
+마음 하나가 천천히 건너가네
+
+보이지 않는 것을 건네는 일
+말보다 큰 마음이 드는 일
+한 걸음 내딛을 용기와
+그 걸음을 견디는 힘
+그리고 때가 올 때까지
+기다릴 줄 아는 마음
+누군가의 경험은 이야기가 되고
+누군가의 기다림은 길이 되네
+
+그 길 위에서
+아직 오지 않은 미래가
+조금씩 모습을 드러내네
+=== en_lyrics
+A road I never knew when young
+shows up beneath my feet years on,
+and the one who walked it first
+turns and tells the ones behind,
+"Go this way — it may hurt a little less."
+
+But words like that
+don't turn into a road at once;
+between a heart that's lived it and one that hasn't
+there's time that has to be crossed.
+
+Handing over what can't be seen
+takes more heart than words can give:
+the courage to take one step,
+the strength to bear its weight,
+and a heart that knows
+how to wait until the time has come.
+Someone's experience becomes a story,
+someone's waiting becomes a road.
+
+There's so much knowledge in the world,
+yet not everything finds its place;
+what we learn first, what we understand later —
+no knowledge can take the place of that waiting.
+
+When the one who tries to understand
+and the one who tries to be understood
+offer each other their time,
+words are laid down, then silence,
+and slowly one heart makes its way across.
+
+Handing over what can't be seen
+takes more heart than words can give:
+the courage to take one step,
+the strength to bear its weight,
+and a heart that knows
+how to wait until the time has come.
+Someone's experience becomes a story,
+someone's waiting becomes a road.
+
+And along that road
+a future not yet here
+slowly begins to take shape.
+=== ko_poem
+나이 든다는 것은
+시간을 지나온 자리에
+경험을 한 겹씩 쌓는 일.
+
+젊은 날에는 몰랐던 길이
+먼 훗날에야 발밑에 드러나고,
+그 길을 먼저 걸어본 사람은
+뒤따라오는 이에게 말한다.
+
+“이쪽으로 가면 조금 덜 아플 거야.”
+
+그러나 그 말이
+곧바로 길이 되지는 않는다.
+먼저 겪은 사람의 마음과
+아직 겪지 않은 사람의 마음 사이에는
+건너야 할 시간이 흐르고,
+마음을 건네는 데에는
+말보다 큰 에너지가 든다.
+
+지금에 머무르지 않고
+아직 오지 않은 미래로 나아가려면
+무엇이 필요한가.
+
+한 걸음 내딛을 용기,
+그 걸음을 견디는 힘,
+그리고 때가 올 때까지
+기다릴 줄 아는 마음.
+
+고통은 그 길에 남은
+지나간 자국이 아니라,
+앞으로 나아가는 발걸음에
+함께 실리는 무게인지도 모른다.
+
+세상에는 지식이 많다.
+그러나 지식이 많다고
+모든 것이 제자리를 찾는 것은 아니다.
+
+무엇을 먼저 알고,
+무엇을 나중에 깨달을지.
+그 순서를 따라가는 동안
+얼마나 오래 기다려야 하는지.
+
+그 기다림은
+지식으로 대신할 수 없다.
+
+이야기란
+이해하려는 사람과
+이해시키려는 사람이
+서로의 시간을 내어 놓는 일.
+
+한 사람은 지나온 날을 더듬고,
+다른 사람은 아직 오지 않은 날을 바라본다.
+그 사이에 말이 놓이고,
+침묵이 놓이고,
+마침내 마음 하나가
+천천히 건너간다.
+
+이미 보이지 않는 것을 찾아
+눈앞에 보이는 것만 좇는 일.
+
+어쩌면 그것이
+우리 삶의 아이러니.
+
+그러나 보이지 않는 것을 향해
+다시 손을 내미는 동안
+누군가의 경험은 이야기가 되고,
+누군가의 기다림은 길이 된다.
+
+그리고 그 길 위에서
+아직 오지 않은 미래가
+조금씩 모습을 드러낸다.
+=== en_poem
+To grow older
+is to gather experience
+layer by layer
+in the places time has passed through.
+
+A path unknown in youth
+reveals itself only years later.
+The one who walked it first
+turns to those following behind and says,
+
+“Go this way. It may hurt a little less.”
+
+But words
+do not become a road at once.
+Between the heart of one who has lived it
+and the heart of one who has not,
+time must be crossed.
+
+To offer what we carry
+takes more energy
+than words alone can give.
+
+What does it take
+to move toward a future
+that has not yet arrived,
+instead of remaining where we are?
+
+The courage to take one step,
+the strength to bear its weight,
+and a heart that knows
+how to wait until the moment comes.
+
+Perhaps pain is not
+a mark left behind on the road,
+but the weight
+each forward step must carry.
+
+There is so much knowledge in the world.
+Yet knowing more
+does not put everything in its place.
+
+What must be learned first,
+and what can only be understood later?
+How long must we wait
+as we follow that order?
+
+No knowledge
+can take the place of waiting.
+
+A story is the time
+two people offer each other:
+one trying to understand,
+the other trying to be understood.
+
+One searches through days already lived;
+the other gazes toward days still to come.
+Between them, words are laid down,
+then silence,
+until at last a heart
+slowly makes its way across.
+
+To search for what can no longer be seen
+while chasing only what stands before our eyes—
+
+perhaps that is
+the irony of being human.
+
+Still, as we reach again
+toward what cannot be seen,
+someone’s experience becomes a story,
+and someone’s waiting becomes a path.
+
+And along that path,
+the future, not yet arrived,
+begins to take shape.

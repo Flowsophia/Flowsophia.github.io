@@ -1,0 +1,225 @@
+=== meta
+id: life-deepens
+title_ko: 삶은 천천히 깊어진다
+title_en: Life Deepens, Slowly
+series: life
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504357249
+genre_ko: 시 · 서정 발라드
+genre_en: Poem · lyrical ballad
+origin: poem
+=== ko_lyrics
+젊음은 불꽃처럼 먼저 달려가고
+혈기는 바람을 앞질러 문을 열지
+하지만 오래 걸어온 눈에는
+불이 지나간 자리의 온기가 남아
+
+경험은 잠시 걸음을 늦춰
+문 너머의 계절을 살피고
+겸손은 발밑의 돌 하나를 보며
+넘어지지 않는 걸음을 가르쳐 주네
+
+삶은 천천히 깊어진다
+서두르지 않아도 괜찮아
+프리지아가 천천히 꽃잎을 열어
+오래 기다린 봄을 향기로 건네듯
+겸손과 존경과 사랑을 담아
+우리의 마음도 깊어진다
+삶은 젊음에서 시작되지만
+마침내 한 사람의 온기가 된다
+
+세월은 사람을 낡게 하지 않아
+모난 곳을 다듬어
+다른 이의 아픔이
+머물 자리를 만들지
+
+뜨겁게 타오르는 마음은
+한순간 세상을 밝히지만
+오래 견딘 사랑은
+어두운 밤 곁을 지키는 작은 등불
+
+삶은 천천히 깊어진다
+서두르지 않아도 괜찮아
+프리지아가 천천히 꽃잎을 열어
+오래 기다린 봄을 향기로 건네듯
+겸손과 존경과 사랑을 담아
+우리의 마음도 깊어진다
+삶은 젊음에서 시작되지만
+마침내 한 사람의 온기가 된다
+
+잃고도 다시 내미는 손
+천천히 이해하고 오래 품는 마음
+그 안에도 삶은
+조용히 깃들어 있네
+=== en_lyrics
+Youth runs ahead like a flame,
+vigor outruns the wind to open the door,
+but in eyes that have walked a long way
+the warmth stays where the fire has passed.
+
+Experience slows its step awhile
+to read the seasons past the door,
+and humility, noticing a stone underfoot,
+teaches a step that doesn't fall.
+
+Life deepens, slowly —
+it's all right not to hurry.
+As freesia slowly opens its petals
+and hands the long-awaited spring over as fragrance,
+holding humility, respect and love,
+our hearts grow deeper too.
+Life may begin in youth,
+but at last it becomes one person's warmth.
+
+The years don't wear us down;
+they smooth the rough edges
+and make a place
+where another's pain can rest.
+
+A heart that blazes hot
+lights the world for a moment,
+but a love that has endured
+is a small lamp keeping watch through the night.
+
+Life deepens, slowly —
+it's all right not to hurry.
+As freesia slowly opens its petals
+and hands the long-awaited spring over as fragrance,
+holding humility, respect and love,
+our hearts grow deeper too.
+Life may begin in youth,
+but at last it becomes one person's warmth.
+
+A hand that reaches out again after loss,
+a heart that understands slowly and holds on long —
+in these, too, life
+quietly makes its home.
+=== ko_poem
+젊음은
+불꽃처럼 먼저 달려가지만,
+오래 걸어온 사람의 눈에는
+불이 지나간 자리에도 남아 있는
+따뜻한 온기가 있습니다.
+
+혈기는 바람을 앞질러
+먼저 문을 열고,
+경험은 잠시 걸음을 늦춰
+그 문 너머의 계절을 살핍니다.
+
+젊음이 모든 길을
+단숨에 건널 수 있다고 믿을 때,
+겸손은 발밑의 돌 하나를 살피고
+먼저 걸어온 이의 발자국에 귀 기울이며
+넘어지지 않는 걸음을 가르칩니다.
+
+세월은 사람을 낡게 하는 것이 아니라
+마음의 모난 곳을 조금씩 다듬어
+다른 이의 아픔이 머물 자리를 만듭니다.
+
+그렇게 깊어진 마음은
+겸손을 담는 그릇이 되고,
+먼저 살아온 시간을 귀하게 여기는
+존경을 담는 그릇이 됩니다.
+
+사랑도 그렇습니다.
+뜨겁게 타오르는 마음은
+한순간 세상을 밝히지만,
+오래 견딘 사랑은
+어두운 밤에도 곁을 지키는
+작은 등불이 됩니다.
+
+그러니 삶은
+젊음의 빠른 걸음에만 있지 않습니다.
+계절을 지나 깊어진 눈빛,
+잃고도 다시 내미는 손,
+천천히 이해하고 오래 품는 마음에도
+삶은 조용히 깃들어 있습니다.
+
+혈기만으로는
+오래 걸어온 마음의 깊이를 헤아릴 수 없고,
+겸손의 지혜는 젊음의 앞선 걸음을 다독이며,
+존경은 지나온 세월을 귀하게 바라봅니다.
+사랑의 지혜는 굽은 삶의 길도
+끝내 함께 건너게 합니다.
+
+서두르지 않아도 괜찮습니다.
+프리지아가 천천히 꽃잎을 열어
+오래 기다린 봄을 향기로 건네듯,
+우리의 마음도 저마다의 계절을 지나
+자기만의 향기를 피워 냅니다.
+
+삶은 젊음에서 시작될 수 있지만
+나이 듦 속에서 깊이를 배우고,
+겸손과 존경과 사랑을 담아
+마침내 한 사람의 온기가 됩니다.
+=== en_poem
+Youth
+runs ahead like a flame,
+yet in the eyes of one who has walked far,
+a gentle warmth remains
+even after the fire has passed.
+
+Vigor races ahead of the wind
+and opens the door first.
+Experience slows its step,
+pausing to read the seasons
+waiting beyond.
+
+When youth believes
+every road can be crossed in a single stride,
+humility teaches us to notice
+the stone beneath our feet,
+to listen to the footsteps
+of those who walked before us,
+and to find a steadier way forward.
+
+Time does not simply wear us down.
+Little by little, it smooths
+the rough edges of the heart
+and makes room
+for another’s sorrow to rest.
+
+A heart made deep by time
+becomes a vessel for humility,
+and a vessel for respect—
+for honoring the years
+another has lived.
+
+Love is like that, too.
+A heart ablaze
+may light the world for a moment,
+but a love that has endured
+keeps watch beside us
+like a small lamp
+through the darkest night.
+
+So life does not dwell
+only in the hurried steps of youth.
+It lives in eyes deepened by passing seasons,
+in hands reaching out once more after loss,
+in hearts that take time to understand
+and choose to hold on.
+
+Vigor alone
+cannot measure the depth
+of a heart that has traveled far.
+The wisdom of humility
+gently tempers youth’s hurried pace.
+Respect honors the years behind us.
+And the wisdom of love
+helps us cross life’s winding roads
+together, to the end.
+
+There is no need to hurry.
+As freesia slowly opens its petals
+and gives the long-awaited spring
+as fragrance,
+our hearts, too, pass through their seasons
+and release a fragrance of their own.
+
+Life may begin in youth,
+but it learns its depth with age.
+Holding humility, respect, and love,
+it becomes, at last,
+the warmth we leave in another’s heart.
