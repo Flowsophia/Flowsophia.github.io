@@ -57,7 +57,7 @@ for key, en, ko in SERIES_DEF:
     if ids:
         SERIES.append((key, en, ko, ids))
 POEM_ORDER = [sid for _, _, _, ids in SERIES for sid in ids if ALL[sid].get("full")]
-LATEST = ["texture-of-love", "deep-light", "lighthouse-starlight", "heading-toward"]
+LATEST = ["sea-refuses-lines", "beyond-scars", "light-within-light", "starlight-letter"]
 
 COLLECTION = [
     ("산으로 간 등대", "The Lighthouse That Fled to the Mountain", "바다를 너무 사랑해서 바다를 떠난 등대.", "A lighthouse leaves the sea because it loves the sea too much."),
@@ -133,7 +133,7 @@ S = {
   v_sub="Pactive Korea and ePactive carry industry's how. NEIPCLOVA asks life's why.",
   visit="Visit",
   pf_eyebrow="From the new poems", pf_more="All poems",
-  songs_eyebrow="Songs", songs_title="Poems that became songs",
+  songs_eyebrow="New songs", songs_title="Poems that became songs",
   songs_sub="Lyrics by Yoo Hyeon. Music produced with Suno, artwork with ChatGPT, video edited in CapCut.",
   all_songs="All songs and lyrics", channel="YouTube channel",
   book_eyebrow="The book", book_title="The Lighthouse That Fled to the Mountain",
@@ -199,7 +199,7 @@ S = {
   v_sub="팩티브코리아와 ePactive는 산업의 How를, NEIPCLOVA는 삶의 Why를 맡습니다.",
   visit="방문하기",
   pf_eyebrow="새로 쓴 시에서", pf_more="모든 시 보기",
-  songs_eyebrow="노래", songs_title="노래가 된 시",
+  songs_eyebrow="새 노래", songs_title="노래가 된 시",
   songs_sub="작사 등대시인 유현. 음악 Suno, 그림 ChatGPT, 영상 편집 CapCut.",
   all_songs="모든 노래와 가사", channel="유튜브 채널",
   book_eyebrow="시집", book_title="산으로 간 등대",
@@ -387,7 +387,7 @@ def page_index(L, prefix):
 <div class="song-strip">"""
     for sid in LATEST:
         s = ALL[sid]
-        o += f'<a class="song-tile" href="{yt(s.get("youtube"))}"><span class="play">{PLAY}</span><b>{e(base_title(s, lg))}</b><small>{e(s["genre_" + lg])}</small></a>'
+        o += f'<a class="song-tile" href="{yt(s["youtube"]) if s.get("youtube") else "songs.html#" + sid}"><span class="play">{PLAY}</span><b>{e(base_title(s, lg))}</b><small>{e(s["genre_" + lg])}</small></a>'
     o += f"""</div>
 <div class="btns"><a class="btn" href="songs.html">{e(L['all_songs'])}</a><a class="btn ghost" href="{YT_CHANNEL}">{e(L['channel'])}</a></div>
 </div></section>
