@@ -1,0 +1,146 @@
+=== meta
+id: vietnam-letter
+title_ko: 베트남 친구에게 보내는 편지
+title_en: A Letter to a Friend in Vietnam
+series: world
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504828157
+genre_ko: 편지 시 · 어쿠스틱 발라드
+genre_en: Letter poem · acoustic ballad
+origin: poem
+=== ko_lyrics
+사진 한 장에 떠오르는
+베트남의 작은 식당
+말소리, 그릇 소리
+따뜻한 음식 냄새 속에
+마주 앉아 웃던 우리
+
+그날 나눈 건 한 끼가 아니었지
+서로 다른 곳에서 온 우리가
+한자리에 앉아
+마음을 나눈 시간이었지
+
+친구야, 잘 지내니
+멀리 있어도 궁금해
+다시 만나 밥 한 그릇 앞에 두고
+오래오래 이야기하자
+친구야, 아프지 마
+괜찮은 척하지 마
+네 곁에 좋은 사람들과
+따뜻한 날들이 함께하길
+
+네 몸에 남은 상처가
+자꾸만 마음에 걸려
+누구의 아픔이든
+소중하게 살펴야 하니까
+
+친구야, 잘 지내니
+멀리 있어도 궁금해
+다시 만나 밥 한 그릇 앞에 두고
+오래오래 이야기하자
+친구야, 아프지 마
+괜찮은 척하지 마
+네 곁에 좋은 사람들과
+따뜻한 날들이 함께하길
+
+늘 마음으로 응원할게
+너의 친구가
+=== en_lyrics
+One photo brings it back —
+a little eating house in Vietnam,
+voices, clinking bowls,
+the smell of warm food,
+the two of us laughing face to face.
+
+What we shared that day wasn't just a meal;
+we came from different places
+and sat down together,
+a time of sharing our hearts.
+
+My friend, how are you?
+Even far away, I wonder;
+let's meet again over a bowl of food
+and talk for a long, long time.
+My friend, don't be in pain,
+don't pretend that you're fine;
+may good people and warm days
+stay beside you.
+
+The wounds left on your body
+keep weighing on my heart;
+anyone's pain
+deserves to be cared for.
+
+My friend, how are you?
+Even far away, I wonder;
+let's meet again over a bowl of food
+and talk for a long, long time.
+My friend, don't be in pain,
+don't pretend that you're fine;
+may good people and warm days
+stay beside you.
+
+I'll always be cheering for you —
+your friend.
+=== ko_poem
+친구야,
+사진을 보니 베트남의 식당 풍경이 떠오른다
+사람들의 말소리와 그릇 부딪히는 소리
+따뜻한 음식 냄새가 가득한 곳에서
+함께 밥을 먹던 시간이 참 정겹다
+
+그날의 식사는 음식만 나눈 시간이 아니었다
+서로 다른 곳에서 살아온 우리가
+한자리에 앉아 웃고 이야기하며
+마음을 나눈 시간이었다
+그 기억을 오래 간직하고 싶다
+
+네 몸에 남은 상처와 아픔도 마음에 걸린다
+괜찮은 척하거나 대수롭지 않게 넘기지 않았으면 한다
+누구의 아픔이든 소중하게 살펴야 하니까
+네가 다시 편안하고 건강하기를
+진심으로 바란다
+
+멀리 있어도 네가 잘 지내는지 궁금하고
+또 만나 함께 밥을 먹으며
+이야기 나눌 날을 기다린다
+그때까지 건강 잘 챙기고
+네 곁에 좋은 사람들과 따뜻한 날들이 함께하기를
+
+늘 마음으로 응원할게
+다음에 만나면
+맛있는 음식 앞에 두고 오래 이야기하자
+
+너의 친구가
+=== en_poem
+My friend,
+looking at this photo, I remember the eating houses of Vietnam —
+people's voices, bowls clinking together,
+a place full of the smell of warm food
+where we sat and ate. How dear that time feels.
+
+That meal was not only food we shared.
+We, who had lived in different places,
+sat down together, laughed and talked,
+and shared our hearts.
+I want to keep that memory for a long time.
+
+The wounds and pain your body still carries weigh on my heart too.
+Please don't pretend you're fine or brush them aside;
+anyone's pain deserves to be cared for.
+I truly hope you will be
+comfortable and well again.
+
+Though far away, I wonder how you are,
+and I'm waiting for the day we meet again,
+eat together,
+and talk.
+Until then, take good care of your health,
+and may good people and warm days be with you.
+
+I'll always be cheering for you in my heart.
+Next time we meet,
+let's put good food in front of us and talk for a long time.
+
+Your friend

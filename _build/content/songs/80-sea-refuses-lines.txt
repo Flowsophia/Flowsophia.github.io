@@ -1,0 +1,266 @@
+=== meta
+id: sea-refuses-lines
+title_ko: 바다는 선을 거부한다
+title_en: The Sea Refuses Lines
+series: world
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224504875584
+genre_ko: 팝페라 · 클래식 크로스오버
+genre_en: Popera · classical crossover
+origin: both
+=== ko_lyrics
+누가 바다 위에 선을 긋는가
+누가 물결에게 멈추라 하는가
+그어 놓은 경계가 파도에 번지면
+바다는 다시 푸르게 열린다
+
+세상은 바다로 이어져 있다
+저마다 하나의 섬이 되어
+다른 말과 다른 노래를 품고
+서로 먼 하늘 아래 살아간다
+
+지도 위에 그어진 가느다란 선
+우리 사이를 나누려 하지만
+바람은 국경을 넘어가고
+물결은 모든 해안을 기억한다
+
+오늘 그은 선을 오늘의 파도가 지우고
+내일 그은 선도 다시 파도에 번진다
+바다는 끝없이 밀려오며 말한다
+너와 나는 끊어진 적 없다고
+
+바다는 선을 거부한다
+나뉜 마음을 다시 잇는다
+섬과 섬 사이 푸른 길 위로
+그리움은 배가 되어 건너간다
+
+바다는 선을 거부한다
+서로의 이름을 지우지 않는다
+멀리 떨어진 세상일지라도
+한 바다의 물결로 이어져 있다
+
+저마다 세운 깃발과 담장 너머
+저마다 지켜 온 삶의 이야기
+낯선 말에 잠시 길을 잃어도
+마음은 마음을 알아본다
+
+누군가는 떠나고 누군가는 기다리며
+돌아올 길을 가슴에 묻는다
+바다는 멀어지는 배의 뒤에도
+작은 물결 하나를 보내 준다
+
+바다를 가를수록 더 넓게 번지는 물
+막아설수록 더 멀리 가는 바람
+서로 다른 섬들이 밤을 맞을 때
+같은 별빛이 바다 위에 내린다
+
+바다는 선을 거부한다
+나뉜 마음을 다시 잇는다
+섬과 섬 사이 푸른 길 위로
+그리움은 배가 되어 건너간다
+
+바다는 선을 거부한다
+서로의 이름을 지우지 않는다
+멀리 떨어진 세상일지라도
+한 바다의 물결로 이어져 있다
+
+그 넓은 바다를 지키는 사람
+파도를 붙잡으려 하지 않고
+길 잃은 배가 돌아갈 수 있도록
+밤마다 작은 불빛을 밝힌다
+
+그를 등대라 부른다
+한쪽의 섬만 비추지 않고
+어둠 속 모든 항해를 향해
+돌아올 길을 밝혀 준다
+
+바다는 선을 거부한다
+모든 경계 너머로 흐른다
+섬과 섬 사이 푸른 길 위로
+사랑은 빛이 되어 건너간다
+
+바다는 선을 거부한다
+갈라진 세상을 다시 잇는다
+멀리 떨어진 우리일지라도
+한 바다의 물결로 이어져 있다
+
+오늘도 파도는 선을 지우고
+등대는 돌아올 길을 밝힌다
+세상은 섬처럼 떨어져 있어도
+바다로 이어져 있다
+
+한 바다로
+이어져 있다
+=== en_lyrics
+Who draws a line across the sea?
+Who tells the waves, “You must not move”?
+When every border blurs beneath the tide,
+the sea opens blue once more.
+
+The world is joined by the sea,
+each country an island of its own,
+holding different words and songs
+beneath skies far from one another.
+
+A slender line across the map
+tries to divide your world from mine,
+but winds cross every border,
+and waves remember every shore.
+
+The waves erase the line we draw today;
+tomorrow’s line will blur beneath the tide.
+The sea keeps rolling in and seems to say:
+“You and I were never torn apart.”
+
+The sea refuses lines;
+it joins the hearts divided.
+Along the blue between the islands,
+our longing sails across the water.
+
+The sea refuses lines;
+it never takes our names away.
+Though the world may stretch between us,
+one sea keeps us connected.
+
+Beyond the flags and walls we raise,
+each life holds a story of its own.
+Though unfamiliar words may lead us astray,
+heart still recognizes heart.
+
+Some will leave, and some will wait,
+keeping the homeward road within.
+Even as a ship fades from the shore,
+the sea sends one small wave behind.
+
+The more we divide the sea, the wider it flows;
+the more we block the wind, the farther it goes.
+When different islands welcome night,
+the same starlight falls upon the waves.
+
+The sea refuses lines;
+it joins the hearts divided.
+Along the blue between the islands,
+our longing sails across the water.
+
+The sea refuses lines;
+it never takes our names away.
+Though the world may stretch between us,
+one sea keeps us connected.
+
+Someone keeps watch beside that endless sea,
+not trying to hold the restless waves,
+but guarding a small light through the night
+so a lost ship can find its way home.
+
+We call that light a lighthouse.
+It shines for every distant shore,
+for every ship upon the dark,
+and every heart searching for home.
+
+The sea refuses lines;
+it flows beyond all borders.
+Along the blue between the islands,
+love becomes a light that travels.
+
+The sea refuses lines;
+it joins a world divided.
+Though we may stand so far apart,
+one sea keeps us connected.
+
+The waves erase the lines again;
+the lighthouse shows the way back home.
+Though we may live on separate islands,
+the sea still joins us all.
+
+One sea
+keeps us connected.
+=== ko_poem
+바다 위에 선을 그어
+여기와 저기를 나누려 하지만
+파도는 그 선이 마르기도 전에
+푸른 손으로 지워 버린다
+
+바다는 경계를 모르는 것이 아니라
+경계가 오래 머물 수 없음을 안다
+밀려오고 물러가며
+끊임없이 선을 거부한다
+
+세상은 바다로 이어져 있다
+나라마다 하나의 섬처럼
+저마다의 언어와 깃발을 세우고
+서로 다른 하늘을 바라보지만
+
+섬과 섬 사이를 가르는 물은
+끝내 단절이 되지 못한다
+배가 지나고 바람이 건너고
+사람의 그리움이 물결을 타면
+멀었던 섬도 서로의 부름을 듣는다
+
+그 넓은 바다를 지키는 사람이 있다
+파도를 붙잡으려 하지 않고
+길 잃은 배가 돌아갈 수 있도록
+밤마다 불빛 하나를 지키는 사람
+
+그 이름을 등대라 한다
+
+등대는 섬을 떠나지 않고
+섬과 섬 사이를 바라본다
+어느 쪽의 바다도 외면하지 않은 채
+멀리서 오는 마음에게
+돌아갈 방향을 밝혀 준다
+
+세상은 멀리 나뉘어 있는 듯해도
+바다로 이어져 있고
+바다는 또
+한 줄기 빛으로 이어져 있다
+
+그러니 오늘도
+섬과 섬 사이,
+넓고 푸른 물 위에
+등대는 불을 밝힌다
+=== en_poem
+We draw a line across the sea
+to divide what lies here from what lies there,
+but before the ink can dry,
+the waves erase it with their blue hands.
+
+The sea does not fail to see a border;
+it knows no border can remain for long.
+It comes and goes,
+refusing every line again and again.
+
+The world is joined by water.
+Each country stands like an island,
+raising its own flag, speaking its own tongue,
+beneath a sky of its own.
+
+Yet the water between the islands
+will never become a wall.
+Ships pass. Winds cross.
+And when longing rides the waves,
+even distant shores can hear one another call.
+
+There is someone who keeps watch
+over that endless sea—
+one who does not try to hold the waves,
+but guards a light through the night
+so a lost ship may find its way home.
+
+We call that light a lighthouse.
+
+It stays upon its island,
+looking out toward all the others.
+Turning away from no shore,
+it shows a path to every heart
+arriving from far away.
+
+The world may seem divided,
+yet the sea holds it together.
+And across that sea,
+one beam of light reaches on.
+
+So tonight, once more,
+between the islands,
+above the wide blue water,
+the lighthouse shines.
