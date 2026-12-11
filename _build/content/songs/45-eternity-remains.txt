@@ -1,0 +1,208 @@
+=== meta
+id: eternity-remains
+title_ko: 영원의 자리
+title_en: Where Eternity Remains (Eternity’s Symmetry)
+series: questions
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224474186706
+genre_ko: 감성 팝페라 · 클래식 크로스오버
+genre_en: Lyrical popera · classical crossover
+origin: lyrics
+=== ko_lyrics
+거친 바다가 모든 것을 삼켰을 때
+깊은 곳에도 사라지지 않은 빛
+부서진 파편들이 서로 만나
+아무도 모르는 길을 그리네
+
+무너진 자리의 흔적이 아니라
+우주가 존재를 다시 쓰는 시간
+흩어진 조각마다 숨겨진 질서
+고요한 어둠 속에 피어나네
+
+시간이 모든 모서리를 닳게 할 때
+존재는 약해지는 것이 아니네
+엔트로피처럼 흩어지는 순간
+고요한 질서가 다시 피어나네
+
+상처 하나하나 별이 되는 길
+아픔은 끝이 아니네
+아픔은 빛의 자취가 되어
+영원의 자리로 이어지네
+
+부서진 것은 사라지지 않고
+흩어진 것은 다시 만나네
+
+영원의 자리
+부서진 빛이 다시 피어나
+영원의 자리
+흩어진 별이 다시 빛나네
+
+시간이 지나간 자리
+상처마저 별빛이 되어
+아아, 영원의 자리
+사라지지 않는 빛이여
+
+눈물은 증발하여 구름이 되고
+구름은 언젠가 다시 비가 되네
+비는 강을 지나 바다로 흐르고
+파도는 또 하나의 길을 그리네
+
+끝없는 충돌과 흩어짐 속에도
+사라지지 않는 존재의 흔적
+시간이 새긴 모든 상처는
+영원의 별빛으로 남으리
+
+영원의 자리
+부서진 빛이 다시 피어나
+영원의 자리
+흩어진 별이 다시 빛나네
+
+시간이 지나간 자리
+상처마저 별빛이 되어
+아아, 영원의 자리
+사라지지 않는 빛이여
+
+영원의 자리…
+부서진 빛이 다시 피어나…
+영원의 자리…
+흩어진 별이 다시 빛나네…
+
+시간이 지나간 자리…
+상처마저 별빛이 되어…
+아아… 영원의 자리…
+사라지지 않는 빛이여…
+
+파도는 지나가고
+별빛은 멀어져도
+시간이 머물던 그곳
+영원은 다시 피어나
+
+아아, 영원의 자리
+빛이 머문 자리
+영원히… 영원히…
+=== en_lyrics
+When the sea swallowed me whole
+I did not sink beneath the waves
+Broken shards upon the ocean floor
+Drew a shape without a name
+
+It was not my heart collapsing
+Not the ending of a dream
+It was the universe in silence
+Gently mending what had been
+
+When time wore me down to bone
+I was not growing weak
+Like entropy, the pieces scattered
+Toward a stillness deep within
+
+Every wound became a star
+Every scar began to shine
+Pain was never the ending
+Pain is how the stars are born
+
+What is broken is not lost
+What is scattered meets again
+
+You are eternity's symmetry
+Broken, yet bound again
+You are eternity's symmetry
+Every wound becomes a pattern
+
+Oh, eternity's symmetry
+Through the darkness, through the pain
+You are eternity's symmetry
+Shining through the stars again
+
+So cry if tears must fall
+Let them rise into the sky
+Every tear becomes a cloud
+Every cloud returns as rain
+
+Rain will find the waiting ocean
+Waves will wash the scars away
+Every collision leaves a trace
+Every ending shapes a way
+
+Nothing truly disappears
+Every fragment finds its place
+In the silence of the universe
+Time reveals another grace
+
+What is broken is not lost
+What is scattered meets again
+
+You are eternity's symmetry
+Broken, yet bound again
+You are eternity's symmetry
+Every wound becomes a pattern
+
+Oh, eternity's symmetry
+Through the darkness, through the pain
+You are eternity's symmetry
+Shining through the stars again
+
+You are eternity's symmetry…
+Broken, yet bound again…
+You are eternity's symmetry…
+Every wound becomes a pattern…
+
+Oh… eternity's symmetry…
+Through the darkness… through the pain…
+You are eternity's symmetry…
+Forever…
+=== ko_poem
+거친 바다가 모든 것을 삼켰을 때에도
+깊은 곳에는 사라지지 않은 빛이 있었다
+부서진 파편들이 서로 만나
+아무도 모르는 길을 그린다
+
+그것은 무너진 자리의 흔적이 아니라
+우주가 존재를 다시 쓰는 시간
+흩어진 조각마다 숨겨진 질서가
+고요한 어둠 속에 피어난다
+
+시간이 모든 모서리를 닳게 할 때
+존재는 약해지는 것이 아니다
+엔트로피처럼 흩어지는 순간에도
+고요한 질서는 다시 피어난다
+
+눈물은 증발하여 구름이 되고
+구름은 언젠가 다시 비가 되어
+강을 지나 바다로 흐른다
+부서진 것은 사라지지 않고
+흩어진 것은 다시 만난다
+
+상처 하나하나가 별이 되는 길
+아픔은 끝이 아니라 빛의 자취
+파도는 지나가고 별빛은 멀어져도
+시간이 머물던 그곳에서
+영원은 다시 피어난다
+=== en_poem
+Even when the rough sea swallowed everything,
+deep down there was a light that did not vanish.
+Broken fragments meet one another
+and draw a road no one knows.
+
+It is not the trace of a place that collapsed
+but the time when the universe rewrites existence;
+in every scattered piece a hidden order
+blooms in the quiet dark.
+
+When time wears down every edge,
+existence does not grow weaker;
+even in the moment of scattering, like entropy,
+a quiet order blooms again.
+
+Tears evaporate into clouds,
+and clouds one day become rain again,
+flowing through rivers to the sea.
+What is broken does not disappear;
+what is scattered meets again.
+
+A road where every wound becomes a star;
+pain is not an ending but the trail of light.
+The waves pass, the starlight grows distant,
+and in the place where time once stayed
+eternity blooms again.

@@ -1,0 +1,127 @@
+=== meta
+id: little-angel
+title_ko: 등대의 삶 — 별이 된 나의 작은 천사에게 (빛이 되어줄게)
+title_en: A Lighthouse’s Life — To My Little Angel Who Became a Star (I’ll Be Your Light)
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224425114401
+genre_ko: 피아노 · 어쿠스틱 기타 발라드
+genre_en: Piano and acoustic guitar ballad
+origin: both
+=== ko_lyrics
+잔잔한 파도가 겹치고 또 흩어지듯
+삶이란 뜻하지 않은 이별을 싣고 오지
+누군가는 미움으로, 누군가는 새로운 꿈으로
+각자의 이유를 품고 먼 바다로 떠나가네
+
+그리고 어제, 내 품에서 가장 눈부시던
+나의 작은 천사마저 낯선 길을 나섰어
+서로 다른 속도로 흘러가는 시간 속에서
+우린 잠시 맞닿았던 따스한 물결이었을까
+
+구름 낀 바다 위, 시야가 흐려져도
+멀어지는 너의 작은 배가 길을 잃지 않도록
+나는 이 자리에서 묵묵히 빛나는 등대가 될게
+나를 스쳐 간 모든 인연들을, 사랑하는 나의 작은 별을
+변함없이 기억하고, 또 깊이 사랑하니까
+
+거센 파도 위로 가장 환한 빛을 던져줄게
+네가 언제든 안심하고 나아갈 수 있도록
+어둠이 짙어지고 낯선 바람이 불어와도
+내가 내어준 마음들은 결코 사라지지 않아
+
+다르다는 것, 그리고 헤어진다는 것이 끝이 아님을 알게 된 순간
+아, 그 모든 순간이 결국 사랑이었음을 깨닫네
+
+나의 빛을 따라 평안히 흘러가기를
+영원히 너의 뱃길을 비추는,
+너를 잊지 않는 등대의 마음으로...
+=== en_lyrics
+Just as gentle waves overlap and scatter,
+life comes carrying partings we never expected;
+some with resentment, some with a new dream,
+each holding their own reason, sail off to the far sea.
+
+And yesterday, the one who shone brightest in my arms,
+my little angel, set out on an unfamiliar road too;
+in a time that flows for each of us at a different speed,
+were we only warm ripples that touched for a while?
+
+Above a clouded sea, even when the view grows dim,
+so your little boat drifting away won't lose its way,
+I'll be the lighthouse here, shining without a word;
+every bond that brushed past me, my little star I love,
+I remember unchanging, and love deeply still.
+
+Over the wild waves I'll throw my brightest light
+so you can sail on at any time without fear;
+even when the dark grows thick and strange winds blow,
+the heart I gave will never disappear.
+
+The moment I learned that being different, and parting,
+are not the end —
+ah, I understand that every moment was love after all.
+
+May you flow on in peace following my light,
+with the heart of a lighthouse
+that lights your sea-road forever
+and never forgets you…
+=== ko_poem
+잔잔한 파도가 겹치고 또 흩어지듯
+삶이란 뜻하지 않은 이별을 싣고 오지
+누군가는 미움으로, 누군가는 새로운 꿈으로
+각자의 이유를 품고 먼 바다로 떠나가네
+
+그리고 어제, 내 품에서 가장 눈부시던
+나의 작은 천사마저 낯선 길을 나섰어
+서로 다른 속도로 흘러가는 시간 속에서
+우린 잠시 맞닿았던 따스한 물결이었을까
+
+구름 낀 바다 위, 시야가 흐려져도
+멀어지는 너의 작은 배가 길을 잃지 않도록
+나는 이 자리에서 묵묵히 빛나는 등대가 될게
+나를 스쳐 간 모든 인연들을, 사랑하는 나의 작은 별을
+변함없이 기억하고, 또 깊이 사랑하니까
+
+거센 파도 위로 가장 환한 빛을 던져줄게
+네가 언제든 안심하고 나아갈 수 있도록
+어둠이 짙어지고 낯선 바람이 불어와도
+내가 내어준 마음들은 결코 사라지지 않아
+
+다르다는 것, 그리고 헤어진다는 것이 끝이 아님을 알게 된 순간
+아, 그 모든 순간이 결국 사랑이었음을 깨닫네
+
+나의 빛을 따라 평안히 흘러가기를
+영원히 너의 뱃길을 비추는,
+너를 잊지 않는 등대의 마음으로...
+=== en_poem
+Just as gentle waves overlap and scatter,
+life comes carrying partings we never expected;
+some with resentment, some with a new dream,
+each holding their own reason, sail off to the far sea.
+
+And yesterday, the one who shone brightest in my arms,
+my little angel, set out on an unfamiliar road too;
+in a time that flows for each of us at a different speed,
+were we only warm ripples that touched for a while?
+
+Above a clouded sea, even when the view grows dim,
+so your little boat drifting away won't lose its way,
+I'll be the lighthouse here, shining without a word;
+every bond that brushed past me, my little star I love,
+I remember unchanging, and love deeply still.
+
+Over the wild waves I'll throw my brightest light
+so you can sail on at any time without fear;
+even when the dark grows thick and strange winds blow,
+the heart I gave will never disappear.
+
+The moment I learned that being different, and parting,
+are not the end —
+ah, I understand that every moment was love after all.
+
+May you flow on in peace following my light,
+with the heart of a lighthouse
+that lights your sea-road forever
+and never forgets you…

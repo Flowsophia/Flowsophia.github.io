@@ -1,0 +1,203 @@
+=== meta
+id: you-are-my-lighthouse
+title_ko: 당신은 나의 등대
+title_en: You Are My Lighthouse
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224421357799
+genre_ko: 어쿠스틱 발라드
+genre_en: Acoustic ballad
+origin: lyrics
+=== ko_lyrics
+어둠이 무겁게 닻을 내린 도시
+숨죽인 달빛이 먼저 말을 건네요
+누군가 내 곁에 숨 쉬고 있다는 것
+그 온기 하나로 눈시울이 붉어져요
+조금 늦게 닿으면 어떠냐고
+묵묵히 그 길을 걸으면 충분하다고
+당신의 따스한 그 미소가
+길 잃은 내게 조용히 일러 주네요
+
+생의 한가운데 덩그러니 서서
+나는 다시 길 잃은 아이가 돼요
+전부를 내어주기엔 상처가 두렵지만
+어차피 지나갈 아픔은 흘러가겠죠
+단단히 빗장 질렀던 내 마음이
+기적처럼 소리 없이 열렸어요
+
+당신은 나의 굳건한 등대
+아득한 바다를 건너온 단 하나의 빛
+속도와 거리라는 차가운 잣대로는
+결코 잴 수 없는 깊고 푸른 이 마음
+단 일 분이면 충분해요
+마주 보는 그 눈부신 찰나
+내 안의 짙은 밤이 허물어져요
+
+뼈아픈 날들의 서툰 흔적조차
+결국 사랑을 여물게 한 투박한 밑거름
+각각의 삶에 흩어진 옛 추억들을
+이제는 하나도 버릴 수 없죠
+
+아주 짧게 스친 찰나의 시간조차
+얼마나 무거운지 이제야 깨달아요
+함께 숨 쉬며 머문 모든 순간이
+내 삶을 밝히는 별자리가 되네요
+
+생의 한가운데 덩그러니 서서
+나는 다시 길 잃은 아이가 돼요
+전부를 내어주기엔 상처가 두렵지만
+어차피 지나갈 아픔은 흘러가겠죠
+단단히 빗장 질렀던 내 마음이
+기적처럼 소리 없이 열렸어요
+
+당신은 나의 굳건한 등대
+아득한 바다를 건너온 단 하나의 빛
+속도와 거리라는 차가운 잣대로는
+결코 잴 수 없는 깊고 푸른 이 마음
+단 일 분이면 충분해요
+마주 보는 그 눈부신 찰나
+내 안의 짙은 밤이 허물어져요
+
+사랑해요
+그리고 참 고마워요
+시간의 굽이도, 아득한 공간의 깊이도
+닿으려는 우리를 결코 막아서지 못해
+굽이치는 파도 같은 생의 정중앙에서
+마침내 당신이란 닻을 내렸어요
+
+아— 당신은 나의 굳건한 등대
+멀리서도 나를 이끄는 단 하나의 빛
+속도와 거리라는 차가운 잣대로는
+결코 잴 수 없는 깊고 푸른 이 마음
+단 일 분이면 충분해요
+단 일 분이면 충분해요
+당신이 내 곁에 머물러서
+모든 어둠이 영원히 허물어져요
+
+어둠이 무겁게 닻을 내린 도시
+오늘도 당신께 가만히 인사를 건네요
+=== en_lyrics
+In a city where darkness has heavily dropped anchor,
+the hushed moonlight speaks to me first;
+that someone is breathing beside me —
+that one warmth alone makes my eyes turn red.
+What does it matter if I arrive a little late,
+it's enough to walk that road quietly —
+your warm smile
+tells me gently when I'm lost.
+
+Standing alone in the middle of life
+I become a lost child again;
+I'm afraid of wounds to give everything,
+but pain that must pass will flow away;
+my heart that I had bolted tight
+opened without a sound, like a miracle.
+
+You are my steadfast lighthouse,
+the one light that crossed the distant sea;
+by the cold measures of speed and distance
+this deep blue heart can never be measured.
+Just one minute is enough —
+the dazzling instant we face each other,
+and the deep night inside me crumbles away.
+
+Even the clumsy traces of bitter days
+were rough soil that ripened love in the end;
+the old memories scattered through each life
+I can't throw away a single one now.
+
+Even the briefest instant that brushed past,
+only now I realize how heavy it was;
+every moment we stayed and breathed together
+becomes a constellation lighting my life.
+
+Standing alone in the middle of life
+I become a lost child again;
+I'm afraid of wounds to give everything,
+but pain that must pass will flow away;
+my heart that I had bolted tight
+opened without a sound, like a miracle.
+
+You are my steadfast lighthouse,
+the one light that crossed the distant sea;
+by the cold measures of speed and distance
+this deep blue heart can never be measured.
+Just one minute is enough —
+the dazzling instant we face each other,
+and the deep night inside me crumbles away.
+
+I love you,
+and thank you so much;
+neither the bends of time nor the depth of distant space
+can ever stand in the way of us trying to reach each other;
+in the very center of a life like rolling waves
+at last I dropped the anchor called you.
+
+Ah — you are my steadfast lighthouse,
+the one light that guides me even from afar;
+by the cold measures of speed and distance
+this deep blue heart can never be measured.
+Just one minute is enough,
+just one minute is enough —
+because you stay beside me,
+all the darkness crumbles away forever.
+
+In a city where darkness has heavily dropped anchor,
+again today I quietly greet you.
+=== ko_poem
+어둠이 무겁게 닻을 내린 도시
+숨죽인 달빛이 먼저 말을 건넨다
+누군가 내 곁에 숨 쉬고 있다는 것
+그 온기 하나로 눈시울이 붉어진다
+
+생의 한가운데 덩그러니 서서
+나는 다시 길 잃은 아이가 된다
+단단히 빗장을 질렀던 내 마음이
+기적처럼 소리 없이 열렸다
+
+당신은 나의 굳건한 등대
+아득한 바다를 건너온 단 하나의 빛
+속도와 거리라는 차가운 잣대로는
+결코 잴 수 없는 깊고 푸른 마음
+
+단 일 분이면 충분하다
+마주 보는 그 눈부신 찰나에
+내 안의 짙은 밤이 허물어진다
+
+뼈아픈 날들의 서툰 흔적조차
+사랑을 여물게 한 투박한 밑거름
+함께 숨 쉬며 머문 모든 순간이
+내 삶을 밝히는 별자리가 된다
+
+굽이치는 파도 같은 생의 정중앙에서
+마침내 당신이라는 닻을 내렸다
+사랑한다, 그리고 참 고맙다
+=== en_poem
+In a city where darkness has heavily dropped anchor,
+the hushed moonlight speaks to me first.
+That someone is breathing beside me —
+that one warmth alone makes my eyes turn red.
+
+Standing alone in the middle of life,
+I become a lost child again.
+My heart that I had bolted tight
+opened without a sound, like a miracle.
+
+You are my steadfast lighthouse,
+the one light that crossed the distant sea,
+a deep blue heart that the cold measures
+of speed and distance can never gauge.
+
+One minute is enough.
+In the dazzling instant we face each other
+the deep night inside me crumbles away.
+
+Even the clumsy traces of bitter days
+were rough soil that ripened love,
+and every moment we stayed and breathed together
+becomes a constellation lighting my life.
+
+In the very center of a life like rolling waves
+at last I dropped the anchor called you.
+I love you, and I thank you.

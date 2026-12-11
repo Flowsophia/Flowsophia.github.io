@@ -1,0 +1,145 @@
+=== meta
+id: each-others-lighthouse
+title_ko: 서로의 등대사랑 — 등대는 등대를 사랑하므로
+title_en: Each Other’s Lighthouse — Because a Lighthouse Loves a Lighthouse
+series: love
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224419085663
+genre_ko: 서정 발라드
+genre_en: Lyrical ballad
+origin: both
+=== ko_lyrics
+아스라이 멀어지는 뱃고동 소리
+거친 바다에 남겨진 단 하나의 그림자
+
+잿빛 해무 내려앉은 갯바위 끝에
+뼈를 깎는 비바람을 홀로 견뎠지
+길 잃은 배를 향해 내 몸을 태우며
+이 차가운 바다만 사랑인 줄 알았어
+
+아, 우리는 서로의 등대가 되어
+쉼 없이 부딪히는 시간 속을 비추네
+모진 바람에 깎이고 씻겨갈수록
+티 없이 맑게 닮아가는 두 영혼
+등대는 등대를 사랑하므로
+더욱 찬란한 빛으로 서로를 지키네
+
+어느 밤 은빛 달빛이 스며든 찰나
+수평선 너머 피어난 또 하나의 빛
+내가 어둠 속에 길을 잃고 헤맬 때도
+넌 말없이 그곳에서 날 지켜보았네
+
+아, 우리는 서로의 등대가 되어
+쉼 없이 부딪히는 시간 속을 비추네
+모진 바람에 깎이고 씻겨갈수록
+티 없이 맑게 닮아가는 두 영혼
+등대는 등대를 사랑하므로
+더욱 찬란한 빛으로 서로를 지키네
+
+이제 험한 겨울 바다 몰아쳐 와도
+더 이상 우리는 혼자가 아니야
+너를 향한 사랑이 내 불빛을 키우고
+포개어진 두 불빛은 태양이 되리니
+
+거친 갯바위가 닳아 스러지는 날까지
+온 바다의 어둠을 함께 거둬내리라
+영원의 바다 위에 눈부시게 새겨진
+단 하나의 희망, 우리의 아름다운 사랑
+=== en_lyrics
+The sound of a ship's horn fading far away,
+one single shadow left on the rough sea.
+
+At the end of the rocks where grey sea mist settles
+I endured the bone-grinding wind and rain alone;
+burning my own body for ships that lost their way,
+I thought this cold sea was all that love could be.
+
+Ah, we become each other's lighthouse,
+lighting the time that crashes on without rest;
+the more the harsh wind carves and washes us,
+the more two souls grow clear and alike.
+Because a lighthouse loves a lighthouse,
+we guard each other with an ever brighter light.
+
+One night, in the instant silver moonlight seeped in,
+another light bloomed beyond the horizon;
+even when I wandered lost in the dark,
+you watched over me from there without a word.
+
+Ah, we become each other's lighthouse,
+lighting the time that crashes on without rest;
+the more the harsh wind carves and washes us,
+the more two souls grow clear and alike.
+Because a lighthouse loves a lighthouse,
+we guard each other with an ever brighter light.
+
+Now even when the wild winter sea rushes in
+we are no longer alone;
+my love for you makes my light grow,
+and two lights laid together will become a sun.
+
+Until the day the rough rocks wear away and fall,
+together we will gather in the darkness of the whole sea —
+engraved dazzling on the sea of eternity,
+our one hope, our beautiful love.
+=== ko_poem
+아스라이 멀어지는 뱃고동 소리
+거친 바다에 남겨진 단 하나의 그림자
+
+잿빛 해무 내려앉은 갯바위 끝에
+뼈를 깎는 비바람을 홀로 견뎠지
+길 잃은 배를 향해 내 몸을 태우며
+이 차가운 바다만 사랑인 줄 알았어
+
+아, 우리는 서로의 등대가 되어
+쉼 없이 부딪히는 시간 속을 비추네
+모진 바람에 깎이고 씻겨갈수록
+티 없이 맑게 닮아가는 두 영혼
+등대는 등대를 사랑하므로
+더욱 찬란한 빛으로 서로를 지키네
+
+어느 밤 은빛 달빛이 스며든 찰나
+수평선 너머 피어난 또 하나의 빛
+내가 어둠 속에 길을 잃고 헤맬 때도
+넌 말없이 그곳에서 날 지켜보았네
+
+이제 험한 겨울 바다 몰아쳐 와도
+더 이상 우리는 혼자가 아니야
+너를 향한 사랑이 내 불빛을 키우고
+포개어진 두 불빛은 태양이 되리니
+
+거친 갯바위가 닳아 스러지는 날까지
+온 바다의 어둠을 함께 거둬내리라
+영원의 바다 위에 눈부시게 새겨진
+단 하나의 희망, 우리의 아름다운 사랑
+=== en_poem
+The sound of a ship's horn fading far away,
+one single shadow left on the rough sea.
+
+At the end of the rocks where grey sea mist settles
+I endured the bone-grinding wind and rain alone;
+burning my own body for ships that lost their way,
+I thought this cold sea was all love could be.
+
+Ah, we become each other's lighthouse,
+lighting the time that crashes on without rest.
+The more the harsh wind carves and washes us,
+the more two souls grow clear and alike.
+Because a lighthouse loves a lighthouse,
+we guard each other with a brighter light.
+
+One night, in the instant silver moonlight seeped in,
+another light bloomed beyond the horizon;
+even when I wandered lost in the dark
+you watched over me from there without a word.
+
+Now even when the wild winter sea rushes in
+we are no longer alone.
+My love for you makes my light grow,
+and two lights laid together will become a sun.
+
+Until the day the rough rocks wear away,
+together we will gather in the darkness of the whole sea —
+engraved dazzling on the sea of eternity,
+our one hope, our beautiful love.
