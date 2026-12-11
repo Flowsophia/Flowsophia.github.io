@@ -28,29 +28,35 @@ def parse_song(path):
             meta[k.strip()] = v.strip()
     meta.update({k: v for k, v in d.items() if k != "meta"})
     meta["full"] = True
+    m = re.match(r"(\d+)", os.path.basename(path))
+    meta["order"] = int(m.group(1)) if m else 999
+    meta.setdefault("origin", "lyrics")
     return meta
 
 FULL = {s["id"]: s for s in (parse_song(p) for p in sorted(glob.glob(os.path.join(ROOT, "content/songs/*.txt"))))}
 
 # songs published on YouTube whose lyrics are not yet in content/songs
-LINK_ONLY = {
-    "first-light": dict(title_ko="첫 불빛 — 등대의 선택 제1부", title_en="First Light — The Lighthouse's Choice, Part I", series="choice", youtube="71wPpk0jE9Y", blog="https://m.blog.naver.com/flowsophia/224462372098", genre_ko="시네마틱 발라드", genre_en="Cinematic ballad"),
-    "record-of-wind": dict(title_ko="바람의 기록", title_en="The Record of the Wind", series="lighthouse", youtube="MFjaSmKMXuw", blog="", genre_ko="시네마틱 크로스오버 · 아킬라 소피아 등장", genre_en="Cinematic crossover · featuring Aquila Sophia"),
-    "autumn-maples": dict(title_ko="가을의 단풍과 등대", title_en="Autumn Maples and the Lighthouse", series="seasons", youtube="JesSWX9g4BI", blog="https://m.blog.naver.com/flowsophia/224444991593", genre_ko="바리톤 시네마틱 록 발라드", genre_en="Baritone cinematic rock ballad"),
-    "follow-question": dict(title_ko="질문을 따라가라", title_en="Follow the Question", series="questions", youtube="4MvP7qJXHJk", blog="", genre_ko="심포닉 록 크로스오버 발라드", genre_en="Symphonic rock crossover ballad"),
-}
+LINK_ONLY = {}
 for k, v in LINK_ONLY.items():
     v.update(id=k, full=False)
 
-SERIES = [
-    ("choice", "The Lighthouse's Choice — a trilogy", "《등대의 선택》 3부작", ["first-light", "radiant-light", "deep-light"]),
-    ("lighthouse", "Lighthouse Series", "등대 연작", ["lighthouse-starlight", "fog-lighthouse", "texture-of-love", "record-of-wind"]),
-    ("seasons", "Autumn", "가을", ["autumn-maples", "autumn-lighthouse"]),
-    ("questions", "Questions", "질문", ["follow-question", "heading-toward"]),
-    ("hope", "Hope", "희망", ["white-moon-green", "four-leaf-clover"]),
+SERIES_DEF = [
+    ("choice", "The Lighthouse's Choice — a trilogy", "《등대의 선택》 3부작"),
+    ("lighthouse", "Lighthouse Series", "등대 연작"),
+    ("love", "Love", "사랑"),
+    ("seasons", "Seasons", "계절"),
+    ("questions", "Questions", "질문"),
+    ("hope", "Hope", "희망"),
+    ("world", "One Sea, Many Shores", "하나의 바다"),
+    ("life", "Life and Learning", "삶과 배움"),
 ]
 ALL = {**LINK_ONLY, **FULL}
-POEM_ORDER = ["radiant-light", "deep-light", "lighthouse-starlight", "fog-lighthouse", "texture-of-love", "autumn-lighthouse", "heading-toward", "white-moon-green", "four-leaf-clover"]
+SERIES = []
+for key, en, ko in SERIES_DEF:
+    ids = [s["id"] for s in sorted(ALL.values(), key=lambda s: s.get("order", 999)) if s.get("series") == key]
+    if ids:
+        SERIES.append((key, en, ko, ids))
+POEM_ORDER = [sid for _, _, _, ids in SERIES for sid in ids if ALL[sid].get("full")]
 LATEST = ["texture-of-love", "deep-light", "lighthouse-starlight", "heading-toward"]
 
 COLLECTION = [
@@ -143,7 +149,8 @@ S = {
   poems_sub="Lighthouse poems by Yoo Hyeon, in English and Korean.",
   part1="From The Lighthouse That Fled to the Mountain", part1_sub="Seven poems from the debut collection, each with its opening lines. The complete poems are in the book.",
   read_book="Read them in the book",
-  part2="Poems from the songs, 2026", part2_sub="Each song's lyrics, shaped back into a poem: repeated choruses set down, the lines kept in the poet's own words.",
+  part2="Poems and songs, 2026", part2_sub="Every work appears in two forms, as a poem and as lyrics. Where the poet wrote only one, the other was adapted from it, keeping his own lines, and is marked as such.",
+  origin_poem_note="Poem drawn from the song’s lyrics", origin_lyrics_note="Lyrics adapted from the poem",
   from_song="From the song", other_poem="Read in Korean", listen="Listen", lyrics_link="Lyrics",
   # songs page
   songs_doc="Songs and lyrics — Flowsophia",
@@ -207,7 +214,8 @@ S = {
   poems_sub="등대시인 유현의 시를 한국어와 영어로 읽습니다.",
   part1="시집 『산으로 간 등대』에서", part1_sub="첫 시집에 실린 일곱 편과 그 첫 구절입니다. 전문은 시집에서 읽으실 수 있습니다.",
   read_book="시집에서 읽기",
-  part2="노래에서 태어난 시, 2026", part2_sub="노래 가사를 다시 시의 모양으로 옮겼습니다. 반복되는 후렴은 덜어 내고, 시인의 문장은 그대로 두었습니다.",
+  part2="시와 노래, 2026", part2_sub="모든 작품을 시와 가사 두 형식으로 실었습니다. 시인이 한 가지 형식만 쓴 작품은 시인의 문장을 살려 다른 형식으로 옮겼고, 따로 표시해 두었습니다.",
+  origin_poem_note="노래 가사에서 옮긴 시", origin_lyrics_note="시에서 옮긴 가사",
   from_song="노래", other_poem="영어로 읽기", listen="듣기", lyrics_link="가사",
   songs_doc="노래와 가사 — Flowsophia",
   songs_page_sub="모든 노래의 가사를 한국어와 영어로 담았습니다. 제목을 누르면 유튜브에서 들을 수 있습니다.",
@@ -436,7 +444,7 @@ def page_poems(L, prefix):
         o += f"""<article class="poem-card" id="{sid}">
 <div class="meta"><h3>{e(sub[0])}</h3>{f'<span class="sub">{e(sub[1])}</span>' if len(sub) > 1 else ''}
 <span class="sub" lang="{ot}">{e(base_title(s, ot))}</span>
-<span class="sub">{e(L['from_song'])}: <a href="songs.html#{sid}">{e(base_title(s, lg))}</a></span>
+<span class="sub">{e(L['from_song'])}: <a href="songs.html#{sid}">{e(base_title(s, lg))}</a></span>{f'<span class="origin">{e(L["origin_poem_note"])}</span>' if s.get("origin") == "lyrics" else ''}
 <div class="links">{f'<a class="chip yt" href="{yt(s.get("youtube"))}">{e(L["listen"])}</a>'}<a class="chip" href="songs.html#{sid}">{e(L['lyrics_link'])}</a></div></div>
 <div><div class="poem">{stanzas(s[lg + '_poem'])}</div>
 <details><summary>{e(L['other_poem'])}</summary><div class="poem" lang="{ot}">{stanzas(s[ot + '_poem'])}</div></details></div>
@@ -463,7 +471,7 @@ def page_songs(L, prefix):
                 links += f'<a class="chip" href="{s["blog"]}">{e(L["blog_link"])}</a>'
             o += f"""<article class="song" id="{sid}"><div class="meta">
 <h4><a href="{yt(s.get('youtube'))}" style="color:inherit;text-decoration:none">{e(t(s, lg))}</a></h4>
-<span class="alt-title" lang="{ot}">{e(t(s, ot))}</span><span class="genre">{e(s['genre_' + lg])}</span>
+<span class="alt-title" lang="{ot}">{e(t(s, ot))}</span><span class="genre">{e(s['genre_' + lg])}</span>{f'<span class="origin">{e(L["origin_lyrics_note"])}</span>' if s.get("origin") == "poem" else ''}
 <div class="links">{links}</div></div><div>"""
             if s.get("full"):
                 st = stanza_list(s[lg + "_lyrics"])

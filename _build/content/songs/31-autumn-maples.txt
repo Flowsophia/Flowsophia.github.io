@@ -1,0 +1,287 @@
+=== meta
+id: autumn-maples
+title_ko: 가을의 단풍과 등대
+title_en: Autumn Maples and the Lighthouse
+series: seasons
+year: 2026
+youtube: JesSWX9g4BI
+blog: https://m.blog.naver.com/flowsophia/224444991593
+genre_ko: 바리톤 시네마틱 록 발라드
+genre_en: Baritone cinematic rock ballad
+origin: lyrics
+=== ko_lyrics
+지혜의 책장을 넘기듯
+단풍은 시간을 읊조리고
+고요한 사색의 숲을 지나
+내 안의 길은 선명해지네
+
+바람이 머물다 간 자리
+붉게 물든 그리움 내려앉고
+파도가 속삭이는 바다 끝에
+고독은 더욱 깊어지네
+
+어둠을 깨는 섬뜩한 섬광
+그 빛에 숨겨진 잔혹한 비밀
+스스로를 불태우며
+찬란한 어둠을 가르는 빛
+
+등대 또한 잔인하네
+타인을 위한 안내자로 위장한 채
+제 살을 깎아 어둠을 밝히는
+그토록 눈부신 고독이여
+
+아아, 붉게 타올라라
+가을의 단풍이여
+아아, 끝내 빛나라
+외로운 등대여
+
+누군가의 길이 되기 위해
+스스로를 태워야 한다면
+차라리 이 밤을 불태우리
+내 존재의 마지막 빛까지
+
+외로이 서 있는 등대 너머
+계절의 옷을 갈아입은 단풍
+거친 바람에 몸을 던지며
+붉은 물결로 춤을 추네
+
+먼 길을 돌아온 그대에게
+끝내 전하지 못한 온기를 담아
+파도의 어깨에 노래를 실어
+이 가을밤 띄워 보내리
+
+지혜의 책장을 찢어내며
+단풍은 비명과 탄성을 토해내고
+공허한 사색의 끝자락에서
+낯선 환희가 솟구치네
+
+아아, 누가 나를 잠재우려 하는가
+아아, 누가 나의 빛을 가두려 하는가
+나는 아직 타오르고 있다
+나는 아직 살아 있다
+
+타올라라, 더 붉게 타올라
+가을의 마지막 단풍이여
+빛나라, 더 멀리 빛나라
+폭풍 속에 선 등대여
+
+스스로를 지워야만
+누군가의 내일이 열린다면
+나는 기꺼이 이 어둠 속에서
+가장 찬란한 불꽃이 되리
+
+그러나 나는 묻는다
+
+빛이 되기 위해
+반드시 나를 버려야 하는가
+
+누군가를 사랑한다는 것이
+끝내 나를 잃는 일인가
+
+아니, 아니!
+
+단풍은 죽기 위해 붉은 것이 아니며
+등대는 사라지기 위해 빛나는 것이 아니다
+
+나는 나로서 타오르고
+나는 나로서 빛나리라
+
+아아, 붉게 타올라라
+세월을 넘어선 단풍이여
+아아, 끝없이 빛나라
+어둠을 껴안은 등대여
+
+상처는 나를 무너뜨리지 못하고
+고독은 나의 빛을 삼키지 못하리
+
+나는 나를 잃지 않은 채
+그대의 바다를 비추리라
+
+지혜의 마지막 책장을 덮으며
+단풍은 바람에게 속삭이네
+
+우리의 존재는
+어둠을 밝히는 등대처럼
+
+스스로를 지키며
+타인을 비추는
+
+가장 달콤한 잔혹함이여
+
+아아, 이 가을밤
+나는 아직 빛나고 있다.
+=== en_lyrics
+As if turning the pages of a book of wisdom,
+the maples murmur of time;
+past a quiet forest of thought
+the road inside me grows clear.
+
+Where the wind stayed and went,
+a red longing settles;
+at the sea's edge where the waves whisper,
+solitude grows deeper.
+
+An eerie flash that breaks the dark,
+a cruel secret hidden in its light —
+a light that burns itself
+to cleave the brilliant dark.
+
+The lighthouse, too, is cruel,
+disguised as a guide for others,
+shaving its own flesh to light the dark —
+such dazzling solitude.
+
+Ah, burn red,
+maples of autumn;
+ah, shine to the end,
+lonely lighthouse.
+
+If, to become someone's road,
+I must burn myself,
+then let me burn this night instead,
+to the last light of my being.
+
+Beyond the lighthouse standing alone,
+maples dressed in the season's new clothes
+throw themselves into the rough wind
+and dance as a red tide.
+
+To you who came back by the long way,
+carrying the warmth I never managed to give,
+I lay a song on the shoulders of the waves
+and send it out on this autumn night.
+
+Tearing out the pages of wisdom,
+the maples pour out screams and wonder,
+and at the empty edge of thought
+a strange joy surges up.
+
+Ah, who would put me to sleep?
+Ah, who would lock away my light?
+I am still burning.
+I am still alive.
+
+Burn, burn redder,
+last maple of autumn;
+shine, shine farther,
+lighthouse standing in the storm.
+
+If only by erasing myself
+can someone's tomorrow open,
+I will gladly, in this dark,
+become the most brilliant flame.
+
+But I ask:
+
+to become light,
+must I give myself up?
+
+Does loving someone
+mean losing myself in the end?
+
+No, no!
+
+The maple does not turn red in order to die,
+and the lighthouse does not shine in order to disappear.
+
+I will burn as myself,
+I will shine as myself.
+
+Ah, burn red,
+maples that have outlived the years;
+ah, shine without end,
+lighthouse that holds the dark.
+
+Wounds will not bring me down,
+solitude will not swallow my light.
+
+Without losing myself
+I will light your sea.
+
+Closing the last page of wisdom,
+the maples whisper to the wind:
+
+our being,
+like a lighthouse lighting the dark,
+
+guarding itself
+while lighting others —
+
+O sweetest cruelty.
+
+Ah, on this autumn night
+I am still shining.
+=== ko_poem
+지혜의 책장을 넘기듯
+단풍은 시간을 읊조리고
+바람이 머물다 간 자리에
+붉게 물든 그리움이 내려앉는다
+
+어둠을 깨는 섬뜩한 섬광
+스스로를 불태우며 어둠을 가르는 빛
+등대 또한 잔인하다
+제 살을 깎아 어둠을 밝히는
+그토록 눈부신 고독
+
+누군가의 길이 되기 위해
+스스로를 태워야 한다면
+차라리 이 밤을 불태우리라 했다
+
+그러나 나는 묻는다
+빛이 되기 위해
+반드시 나를 버려야 하는가
+누군가를 사랑한다는 것이
+끝내 나를 잃는 일인가
+
+아니다
+단풍은 죽기 위해 붉은 것이 아니며
+등대는 사라지기 위해 빛나는 것이 아니다
+나는 나로서 타오르고
+나는 나로서 빛나리라
+
+상처는 나를 무너뜨리지 못하고
+고독은 나의 빛을 삼키지 못한다
+나는 나를 잃지 않은 채
+그대의 바다를 비추리라
+
+스스로를 지키며 타인을 비추는
+가장 달콤한 잔혹함이여
+이 가을밤
+나는 아직 빛나고 있다
+=== en_poem
+As if turning the pages of a book of wisdom,
+the maples murmur of time,
+and where the wind lingered and left
+a red longing settles.
+
+An eerie flash breaks the dark —
+a light that burns itself to cleave the night.
+The lighthouse, too, is cruel,
+shaving its own flesh to light the dark,
+such dazzling solitude.
+
+If I must burn myself
+to become someone's road,
+then let me burn this night, I said.
+
+But I ask:
+to become light,
+must I give myself up?
+Does loving someone
+mean losing myself in the end?
+
+No.
+The maple does not redden in order to die;
+the lighthouse does not shine in order to vanish.
+I will burn as myself.
+I will shine as myself.
+
+Wounds will not bring me down,
+solitude will not swallow my light.
+Without losing myself
+I will light your sea.
+
+Guarding itself while lighting others —
+O sweetest cruelty.
+On this autumn night
+I am still shining.
