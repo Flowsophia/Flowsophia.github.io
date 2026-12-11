@@ -1,0 +1,197 @@
+=== meta
+id: awakens-layers
+title_ko: 층을 일깨우는 빛 — 등대는 점을 쏘지 않는다 3
+title_en: The Light That Awakens Layers — The Lighthouse Does Not Shoot Points III
+series: lighthouse
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224482410185
+genre_ko: 비전 시스템 연작 — 시와 노래
+genre_en: Vision-system cycle — poem and song
+origin: both
+=== ko_lyrics
+등대는 점을 쏘지 않아
+층을 일깨워
+
+사람들은 점을 봐
+한 점에 마음이 묶여
+그 점이 전부라고 생각해
+
+하지만 빛은 점을 비추는 게 아니야
+겹쳐진 바다 위를 스치며
+무늬를 읽어
+
+첫 번째 층, 결함
+두 번째 층, 두께
+세 번째 층, 시간
+빛이 닿을수록
+겹이 하나씩 열려
+
+점을 보지 마
+레이어를 봐
+무늬를 봐
+겹쳐진 상태를 봐
+등대는 점을 쏘는 빛이 아니라
+층을 일깨우는 빛이야
+
+한 지점만 보면
+눈이 좁아져
+좁아진 눈은
+전체를 놓치고
+놓친 전체가
+다시 점이 돼
+
+점을 잡는 손은 많아
+하지만 층을 읽는 눈은 드물어
+등대가 오래 서 있는 이유야
+한 번 비추고 끝나는 빛이 아니라
+계속 비추며 읽는 빛이니까
+
+점을 보지 마
+레이어를 봐
+무늬를 봐
+겹쳐진 상태를 봐
+등대는 점을 쏘는 빛이 아니라
+층을 일깨우는 빛이야
+
+파도가 한 번 올 때 점이 생기고
+두 번 올 때 선이 생기고
+세 번 올 때 면이 생기고
+네 번 올 때 비로소 무늬가 보여
+
+무늬는 혼자 오지 않아
+겹쳐져서 와
+그래서 보는 법을 배워야 해
+점을 지우고 층을 세는 법
+
+점을 보지 마
+레이어를 봐
+무늬를 봐
+겹쳐진 상태를 봐
+나는 등대야
+점을 쏘지 않아
+층을 일깨워
+바다 깊은 곳까지
+
+등대는 점을 쏘지 않아
+층을 일깨워
+파도가… 말해 주는 대로
+=== en_lyrics
+The lighthouse does not shoot points
+It awakens layers
+
+People see the point
+The heart ties to one point
+They think that point is everything
+
+But the light does not shine on a point
+It glides over the layered sea
+Reading the pattern
+
+First layer, the flaw
+Second layer, the thickness
+Third layer, time
+The more light touches,
+The more layers open
+
+Don't see the point
+See the layers
+See the pattern
+See the overlapping state
+The lighthouse is not a light that shoots points
+It is a light that awakens layers
+
+When you see only one point
+Your eyes narrow
+Narrowed eyes
+Miss the whole
+And the missed whole
+Becomes a point again
+
+Many hands catch points
+But few eyes read layers
+That is why the lighthouse stands so long
+Not a light that shines once and ends
+But a light that keeps shining and reading
+
+Don't see the point
+See the layers
+See the pattern
+See the overlapping state
+The lighthouse is not a light that shoots points
+It is a light that awakens layers
+
+When a wave comes once, a point is born
+Twice, a line
+Three times, a surface
+Four times, at last, the pattern shows
+
+A pattern does not come alone
+It comes overlapping
+So you must learn to see
+The way to erase points and count layers
+
+Don't see the point
+See the layers
+See the pattern
+See the overlapping state
+I am the lighthouse
+I do not shoot points
+I awaken layers
+All the way to the deep sea
+
+The lighthouse does not shoot points
+It awakens layers
+The way the waves… tell it
+=== ko_poem
+등대는 점을 쏘지 않는다.
+층을 일깨운다.
+
+사람들은 점을 본다.
+한 점에 마음이 묶여
+그 점이 전부라고 생각한다.
+
+하지만 빛은 점을 비추는 게 아니다.
+겹쳐진 바다 위를 스치며
+무늬를 읽는다.
+
+첫 번째 층, 결함
+두 번째 층, 두께
+세 번째 층, 시간
+
+빛이 닿을수록
+겹이 하나씩 열린다.
+
+점을 보지 마라.
+레이어를 봐라.
+무늬를 봐라.
+겹쳐진 상태를 봐라.
+
+등대는 점을 쏘는 빛이 아니라
+층을 일깨우는 빛이다.
+=== en_poem
+The lighthouse does not shoot at points.
+It awakens layers.
+
+People see the point.
+The heart, tied to one point,
+believes that point is everything.
+
+But light does not shine on a point.
+It glides across the layered sea
+and reads the pattern.
+
+The first layer, the flaw.
+The second layer, the thickness.
+The third layer, time.
+
+The more the light touches,
+the more the layers open, one by one.
+
+Do not look at the point.
+Look at the layers.
+Look at the pattern.
+Look at how they overlap.
+
+The lighthouse is not a light that shoots at points
+but a light that awakens layers.

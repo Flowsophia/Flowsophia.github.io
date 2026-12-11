@@ -1,0 +1,199 @@
+=== meta
+id: lighthouse-roll
+title_ko: 등대와 롤 — 등대는 점을 쏘지 않는다 1
+title_en: The Lighthouse and the Roll — The Lighthouse Does Not Shoot Points I
+series: lighthouse
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224482410185
+genre_ko: 비전 시스템 연작 — 시와 노래
+genre_en: Vision-system cycle — poem and song
+origin: both
+=== ko_lyrics
+바다는 진실을 말한다
+파도가 부서질 때마다
+한 번, 그리고 또 한 번
+
+바다는 거짓말을 하지 않아
+파도가 부서질 때마다
+숨겨 둔 게 드러날 뿐
+그날 밤 처음으로 본
+노란 빛이 아직 노랗다는 걸
+
+등대는 밤마다 같은 빛을 비춰
+배들이 다 지나간 뒤에도
+그때 알게 돼
+구원한 건 빛이 아니라
+방향을 고른 배였다는 걸
+
+파도가 한 번 올 때마다
+지도 위 점이 하나 생겨
+파도가 또 한 번 올 때마다
+그 점이 이름을 찾아가
+
+나는 등대야
+깊을수록 더 밝아져
+어디가 아픈지
+지도 위에 하나둘 남아
+바다는 진실을 말한다
+파도가 말해 주는 대로
+
+상처는 바다의 파도야
+어디서 왔는지 아무도 모르지만
+
+빛이 닿는 순간
+그 자리가 지도가 돼
+파도가 세 번째로 올 때
+비로소 알 수 있어
+그 파도가 어디서 태어났는지
+
+제거하는 손이 아니라
+기록하는 눈이 먼저 필요해
+스크랩은 죽는 나무가 아니야
+감춰졌던 노란 빛이
+아직 노랗다고 말하는 것뿐
+
+나는 등대야
+멈추지 않아 기록은 이어져
+한 겹 지나가도
+그 이름의 결함은 남아
+바다는 진실을 말한다
+파도가 말해 주는 대로
+
+파는 건 스크랩이 아니야
+다시 태어날 기회야
+한 지점만 보는 사람들은
+전체를 놓쳐
+두께와 결함이 손을 잡는 곳
+거기서 다음 빛이 켜져
+파도가 네 번째로 올 때
+바다는 이미 알고 있었어
+무엇이 왔고, 무엇이 갔는지
+
+나는 등대야
+쌓일수록 커져
+오늘 잡은 파도는
+내일 가르는 등대가 돼
+바다는 진실을 말한다
+파도가 말해 준 대로
+나는 등대야
+깊을수록 더 밝아져
+
+바다는 진실을 말한다
+파도가… 부서질 때마다
+=== en_lyrics
+The sea tells the truth
+Every time a wave breaks
+Once, and then once more
+
+The sea never lies
+Every time a wave breaks
+Something hidden comes to light
+That night I saw it first
+The yellow still saying it's yellow
+
+The lighthouse shines the same light every night
+Even after all the ships have passed
+That's when you learn
+It wasn't the light that saved them
+It was the ship that chose its course
+
+Every time a wave comes
+A dot appears on the map
+Every time another wave comes
+That dot finds its name
+
+I am the lighthouse
+The deeper it gets, the brighter I shine
+Where it hurts
+Stays on the map, one by one
+The sea tells the truth
+The way the waves tell it
+
+A wound is the sea's wave
+Nobody knows where it came from
+But the moment light touches it
+That place becomes a map
+When the wave comes a third time
+You finally understand
+Where that wave was born
+
+Not the hand that removes
+But the eye that records comes first
+Scrap is not a dying tree
+It's the hidden yellow light
+Still saying it's yellow
+
+I am the lighthouse
+I don't stop, the record goes on
+Even after one layer passes
+That named flaw remains
+The sea tells the truth
+The way the waves tell it
+
+What we sell is not scrap
+It's a chance to be born again
+Those who see only one point
+Miss the whole
+Where thickness and flaw hold hands
+That's where the next light turns on
+When the wave comes a fourth time
+The sea already knew
+What came, and what went
+
+I am the lighthouse
+The more it gathers, the greater I grow
+The wave I caught today
+Becomes the lighthouse that parts tomorrow's sea
+The sea tells the truth
+The way the waves told it
+I am the lighthouse
+The deeper it gets, the brighter I shine
+
+The sea tells the truth
+Every time a wave… breaks
+=== ko_poem
+바다는 거짓말을 하지 않는다.
+다만 파도가 한 번 부서질 때마다
+무엇이 숨어 있었는지 드러낼 뿐.
+
+등대는 밤마다 같은 빛을 비춘다.
+배들이 다 지나간 뒤에도.
+
+그때 비로소 알게 된다.
+빛이 배를 구원한 게 아니라,
+배 스스로 방향을 고른 것임을.
+
+결함도 바다의 파도다.
+어디서 태어났는지 아무도 모르지만,
+등대가 비추는 순간
+그 자리가 지도 위에 찍힌다.
+제거하는 손이 아니라,
+기록하는 눈이 먼저 필요하다.
+
+스크랩은 죽는 나무가 아니다.
+감춰져 있던 노란 빛이
+아직 노랗다고 말하는 것뿐
+=== en_poem
+The sea does not lie.
+It only shows, each time a wave breaks,
+what had been hiding.
+
+The lighthouse shines the same light every night,
+even after all the ships have passed.
+
+Only then do you learn
+it was not the light that saved the ship;
+the ship chose its own direction.
+
+A flaw, too, is a wave of the sea.
+No one knows where it was born,
+but the moment the lighthouse shines on it
+its place is marked on the map.
+What we need first
+is not the hand that removes
+but the eye that records.
+
+Scrap is not a tree that dies.
+It is only the hidden yellow light
+saying it is still yellow.
