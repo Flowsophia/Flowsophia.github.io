@@ -133,7 +133,7 @@ S = {
   v_sub="Pactive Korea and ePactive carry industry's how. NEIPCLOVA asks life's why.",
   visit="Visit",
   pf_eyebrow="From the new poems", pf_more="All poems",
-  songs_eyebrow="New songs", songs_title="Poems that became songs",
+  songs_eyebrow="Songs", new_songs="New songs", songs_title="Poems that became songs",
   songs_sub="Lyrics by Yoo Hyeon. Music produced with Suno, artwork with ChatGPT, video edited in CapCut.",
   all_songs="All songs and lyrics", channel="YouTube channel",
   book_eyebrow="The book", book_title="The Lighthouse That Fled to the Mountain",
@@ -199,7 +199,7 @@ S = {
   v_sub="팩티브코리아와 ePactive는 산업의 How를, NEIPCLOVA는 삶의 Why를 맡습니다.",
   visit="방문하기",
   pf_eyebrow="새로 쓴 시에서", pf_more="모든 시 보기",
-  songs_eyebrow="새 노래", songs_title="노래가 된 시",
+  songs_eyebrow="노래", new_songs="새 노래", songs_title="노래가 된 시",
   songs_sub="작사 등대시인 유현. 음악 Suno, 그림 ChatGPT, 영상 편집 CapCut.",
   all_songs="모든 노래와 가사", channel="유튜브 채널",
   book_eyebrow="시집", book_title="산으로 간 등대",
@@ -383,7 +383,7 @@ def page_index(L, prefix):
 </div></section>
 
 <section class="alt" id="songs"><div class="wrap">
-<div class="sec-head"><p class="eyebrow">{e(L['songs_eyebrow'])}</p><h2>{e(L['songs_title'])}</h2><p>{e(L['songs_sub'])}</p></div>
+<div class="sec-head"><p class="eyebrow">{e(L['new_songs'])}</p><h2>{e(L['songs_title'])}</h2><p>{e(L['songs_sub'])}</p></div>
 <div class="song-strip">"""
     for sid in LATEST:
         s = ALL[sid]
