@@ -1,0 +1,286 @@
+=== meta
+id: lighthouse-morning
+title_ko: 등대의 아침 — 어둠을 건너온 바다의 사랑
+title_en: Morning of the Lighthouse — The Morning I Crossed the Night
+series: lighthouse
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224402549389
+genre_ko: 오케스트라 발라드 · 자서전 자작곡
+genre_en: Orchestral ballad · autobiographical song
+origin: lyrics
+=== ko_lyrics
+푸른 어둠이 수평선을 지우고
+파도는 벼랑을 두드리네
+홀로 선 등대, 하얀 이마 위에서
+나는 빛 한 줄기 바다로 보냈네
+어디로 가야 할지 보이지 않던 밤
+누군가의 길을 비추며 나도 길을 찾았네
+수없이 흔들렸지만 나는 배웠네
+쓰러지지 않는 법보다 다시 서는 법을
+
+낯선 도시, 낯선 나라, 수많은 길 위에서
+사람을 만나고 세상을 배웠네
+믿었던 길이 막혀 돌아선 날도
+지금 보니 나를 데려온 길이었네
+혼자 견뎌야 했던 밤도 있었지만
+내가 지나온 상처의 자리마다
+작은 불빛 하나씩 남아 있었네
+
+어느 날 나는 알게 되었네
+인생은 어둠이 사라지는 일이 아니라
+어둠 속에서도 방향을 잃지 않는 것
+그것이 내가 찾던 빛이었네
+검은 바다 저편, 아주 작은 붉은 선 하나
+밤새 기다리던 수평선 위로
+마침내 아침이 오고 있네
+
+아, 해가 뜬다 ~
+내가 건너온 모든 밤 위로
+넘어지고 다시 일어섰던 시간 위로
+붉은 태양이 말없이 나를 비추네
+지나온 슬픔도, 이루지 못한 꿈도
+사랑했던 사람도, 떠나보낸 시간도
+모두 내 삶이었다고
+모두 헛되지 않았다고
+바다가 황금빛으로 열리는 이 아침
+나는 다시 길을 떠난다
+
+기술을 말하던 날에도 철학을 생각했고
+숫자를 바라보면서도 사람을 잊지 않았네
+세상을 바꾸겠다는 거창한 말보다
+한 사람의 어두운 길을 비출 수 있다면
+내가 살아온 시간도 충분하다고
+이제는 조용히 말할 수 있네
+
+나는 완벽하게 살아오지 않았다
+잘못된 길을 택했고, 너무 늦게 깨달았다
+그러나 후회도 내 삶이었고
+실패도 내 삶이었으며
+다시 시작했던 그 많은 아침도
+모두 나의 삶이었다
+지나온 나를 미워하지 않으리
+오지 않은 내일도 두려워하지 않으리
+밤이 깊었다는 것은
+아침이 멀다는 뜻이 아니기에
+나는 오늘도, 내 작은 빛 하나를 다시 켠다
+
+아, 해가 뜬다 ~
+긴 세월의 바다 위로
+소년이었던 나와, 청년이었던 나와
+길을 찾아 헤매던 내가
+저 붉은 수평선에서 다시 만난다
+세상이 내 이름을 기억하지 않아도
+내 빛으로 누군가 길을 찾는다면
+그것으로 좋다, 그것으로 나는 충분하다
+밤은 영원하지 않다
+사람은 다시 시작할 수 있다
+오늘도 태양은 바다 위로 떠오르고
+나도 다시 일어난다
+
+아, 나의 아침아
+이제야 너를 만나는구나
+그토록 멀리 찾아 헤매던 빛은
+처음부터 내 안에서 꺼지지 않고 있었구나
+내가 지나온 길 어딘가에
+작은 불빛 하나 남겨두리
+길을 잃은 누군가 그 빛을 발견한다면
+조금만 더 가보라고
+아직 끝이 아니라고
+저 너머에 아침이 있다고
+
+등대는 아침 햇살 속에 빛을 거두고
+바다는 다시 푸르게 숨을 쉰다
+기쁨도, 실패도, 사랑도, 후회도
+모두 데리고 다음 바다로 간다
+그리고 다시 밤이 오면
+나는 또 빛을 켜리라
+이것이 나의 등대,
+나의 바다,
+나의 아침.
+=== en_lyrics
+The blue dark swallows the horizon whole,
+the waves come hammering the cliff below.
+Alone I stand — white brow above the sea ~
+and send one thread of light across the water.
+I could not see which way to go that night.
+I lit the road for someone, found my own.
+The water shook me more times than I know;
+I learned not how to stand — but how to rise.
+
+Strange cities, stranger countries, endless roads.
+I met the people, and the world taught slow.
+The roads I trusted closed and turned me back ~
+but looking now, they carried me here too.
+There were nights I had to hold alone.
+Yet everywhere I broke, or lost my way,
+a small light stayed behind me, burning.
+
+And then one day I finally understood:
+a life is not the dark going away ~
+it's holding to your bearing in the dark.
+That was the light I had been looking for.
+Far out beyond the black water,
+one thin red line appears.
+Over the edge I waited for all night,
+morning is coming at last.
+
+Oh, the sun is rising —
+over every night I crossed,
+over all the times I fell
+and stood back up again.
+The red sun says nothing,
+and shines on me.
+All the sorrow behind me,
+the dreams I never finished,
+the ones I loved,
+the time I let go ~
+all of it was my life.
+None of it was wasted.
+The sea breaks open gold this morning,
+and I set out again.
+
+Even on the days of steel and numbers
+I was thinking of the questions underneath.
+I never wanted to forget the people
+standing behind the figures on the page.
+Not the grand words about changing the world ~
+if I can light one darkened road for someone,
+then all the years I've lived are enough.
+I can say that quietly now.
+
+I did not live my life without a fault.
+I took the wrong roads. I learned too late.
+But the regret was mine ~ it was my life.
+The failures, mine. And all the mornings
+I began again ~all of them were mine.
+So I will not hate the man I was,
+and I will not fear the day not yet come.
+Because a deep night does not mean
+that morning is far away.
+Tonight again I take my one small light,
+and I light it.
+
+Oh, the sun is rising —
+over the sea of all these years.
+The boy I was, the young man I was,
+and the one who lost his way so many times ~
+we meet again on that red horizon.
+Not what I never had ~
+I look at what I kept.
+And if the world never learns my name,
+but someone finds their way by my light,
+that is good.
+That is enough for me.
+Let the waves come. Let the wind rise.
+I know now ~
+the night is not forever,
+and a person can begin again.
+The sun comes over the water, as it always has.
+And I get up again.
+
+Oh, my morning ~
+so it was you I was walking toward.
+The light I searched so far to find
+was inside me from the start,
+and it never once went out.
+And when the years slow down my walking,
+somewhere on the road I've travelled
+I will leave one small light behind.
+And if someone lost should find it,
+it will say, without a word:
+go a little further,
+this is not the end,
+there is a morning past this dark.
+
+Now the lighthouse gathers in its light,
+and the sea breathes blue again, as if nothing happened.
+I know this now ~
+the calm of this morning did not come
+because there was no night,
+but because I crossed it.
+It is the view you only see from the other side.
+So I will not erase the life behind me.
+The joy, the failure, the love, the regret ~
+I take them all with me
+to the next sea.
+And when the night comes again,
+I will light it again.
+For someone else,
+and for the one still on the road ~
+myself.
+This is my lighthouse,
+my sea,
+my morning.
+=== ko_poem
+푸른 어둠이 수평선을 지우고
+파도가 벼랑을 두드리던 밤
+나는 빛 한 줄기를 바다로 보냈다
+누군가의 길을 비추다가
+나도 내 길을 찾았다
+쓰러지지 않는 법보다
+다시 서는 법을 배웠다
+
+인생은 어둠이 사라지는 일이 아니라
+어둠 속에서도 방향을 잃지 않는 것
+그것이 내가 찾던 빛이었다
+
+나는 완벽하게 살아오지 않았다
+잘못된 길을 택했고, 너무 늦게 깨달았다
+그러나 후회도, 실패도,
+다시 시작했던 그 많은 아침도
+모두 나의 삶이었다
+
+밤이 깊었다는 것은
+아침이 멀다는 뜻이 아니다
+소년이었던 나와 청년이었던 나와
+길을 찾아 헤매던 내가
+저 붉은 수평선에서 다시 만난다
+
+세상이 내 이름을 기억하지 않아도
+내 빛으로 누군가 길을 찾는다면
+그것으로 충분하다
+그토록 멀리 찾아 헤매던 빛은
+처음부터 내 안에서 꺼지지 않고 있었다
+
+등대는 아침 햇살 속에 빛을 거두고
+바다는 다시 푸르게 숨을 쉰다
+그리고 다시 밤이 오면
+나는 또 빛을 켜리라
+이것이 나의 등대, 나의 바다, 나의 아침
+=== en_poem
+The blue dark erased the horizon,
+waves hammered the cliff all night,
+and I sent one thread of light across the water.
+Lighting the way for someone,
+I found my own.
+I learned not how to keep from falling
+but how to stand again.
+
+A life is not the darkness going away;
+it is keeping your bearing in the dark.
+That was the light I had been looking for.
+
+I did not live without fault.
+I took wrong roads; I understood too late.
+But the regret, the failures,
+and all the mornings I began again
+were my life.
+
+A deep night does not mean
+that morning is far.
+The boy I was, the young man I was,
+and the one who lost his way so often
+meet again on that red horizon.
+
+If the world never learns my name
+but someone finds their way by my light,
+that is enough.
+The light I searched so far to find
+had been burning inside me from the start.
+
+The lighthouse gathers in its light at sunrise,
+and the sea breathes blue again.
+And when the night returns,
+I will light it again.
+This is my lighthouse, my sea, my morning.

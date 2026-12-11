@@ -1,0 +1,207 @@
+=== meta
+id: heart-of-lighthouse
+title_ko: 등대의 마음
+title_en: The Heart of a Lighthouse
+series: lighthouse
+year: 2026
+youtube: 
+blog: https://m.blog.naver.com/flowsophia/224404300644
+genre_ko: 국악 크로스오버 발라드 (가야금 · 대금)
+genre_en: Gugak crossover ballad (gayageum, daegeum)
+origin: lyrics
+=== ko_lyrics
+아침 바다 위로
+빛 한 줄 번지면
+가장 먼저 떠오르는
+당신의 이름
+
+사람들은 저 빛을 태양이라 부르지만
+나는 그 빛을 믿음이라 부릅니다
+당신이 아직 건너지 못한 내일을
+대신 먼저 바라보는 마음
+말로 다 전하지 못한 사랑은
+조용히 등불이 되어 앉습니다
+당신이 당신의 길을 찾을 때까지
+바다 끝에 서 있는 작은 등대처럼
+
+나는 압니다
+당신 안에 이미
+눈부신 길 하나 놓여 있다는 것을
+그래서 오늘도
+아침 물결 위에
+나의 작은 빛을 띄워 보냅니다
+
+내가 당신에게 빛을 비추니
+그 마음에 사랑이 피어나기를
+내가 당신을 믿고 바라보니
+그 걸음마다 행복이 함께하기를
+수평선 저 끝까지
+우리의 꿈이 닿기를
+아아, 빛이여
+사랑이 되어라
+아아, 사랑이여
+우리의 길이 되어라
+
+바람이 조금 사나운 날에도 괜찮아요
+파도가 조금 높은 날에도 괜찮아요
+우리는 서로의 길을 정하지 않고
+서로의 하늘만 믿어주면 되니까요
+당신이 웃으면 바다가 반짝이고
+당신이 걸으면 없던 길이 열립니다
+세상에서 가장 아름다운 등대는
+누군가를 끝까지 믿어주는 마음입니다
+
+빛은 명령하지 않습니다
+사랑은 재촉하지 않습니다
+다만 당신의 꿈을 믿으며
+말없이 곁을 밝힐 뿐
+오늘보다 환한 내일이
+저 물결 너머 오고 있으니
+손을 잡고 웃으며
+그 빛을 향해 가요
+
+내가 당신에게 빛을 비추니
+그 가슴에 희망이 번지기를
+내가 당신을 사랑하니
+당신이 더욱 당신답게 빛나기를
+믿음은 우리의 별이 되고
+사랑은 우리의 바다가 되어
+아침 햇살이 그러하듯
+우리의 모든 길 위에 내려앉기를
+아아, 빛이여
+온 세상을 밝혀라
+아아, 사랑이여
+우리의 노래가 되어라
+
+나는 당신을 믿습니다
+그래서
+당신에게 빛을 비춥니다
+오늘도
+내일도
+당신이 행복하기를
+=== en_lyrics
+When morning opens
+one thread of light,
+the first name rising
+in me is yours.
+
+They look up and they call that fire the sun,
+but I have always called that light my faith.
+It is the heart that goes ahead of you
+into a morning you have not yet crossed.
+The love I never finished saying out loud
+has quietly gone and turned into a lamp,
+and it will burn until you find your way ~
+a small white lighthouse at the edge of the sea.
+
+And I know,
+somewhere inside you
+a shining road already lies.
+So here again,
+out on the water,
+I send my small light on to you.
+
+I shine this light on you tonight ~
+oh, may love come into bloom in you.
+I look at you, I believe in you ~
+oh, may joy walk every step with you.
+Out to where the sky meets sea,
+may our dreams run on and hold.
+Oh, light of mine,
+turn into love.
+Oh, love of mine,
+become the road.
+
+It's alright, even when the wind blows rough.
+It's alright, even when the waves ride high.
+We never choose the road the other walks,
+we only trust the sky the other keeps.
+And when you smile, the ocean starts to shine,
+and when you walk, a road is born from nothing.
+The finest lighthouse this world ever built
+is one heart holding faith in someone else.
+
+Light will never give an order.
+Love will never rush a soul.
+It just believes the dream you carry
+and burns beside you, saying nothing.
+A day far brighter than today
+is coming toward us on the water,
+so hold my hand and laughing, come ~
+let's go on walking toward that light.
+
+I shine this light on you tonight ~
+oh, may hope spread wide across your heart.
+I love you just the way you are ~
+oh, may you shine more fully like yourself.
+Let our faith become a star,
+let our love become a sea,
+and like the first sun on the waves,
+may gladness fall on every road we take.
+Oh, light of mine,
+fill all the world.
+Oh, love of mine,
+become our song.
+
+I believe in you.
+And so
+I keep a light for you ~
+today,
+tomorrow.
+May you be happy.
+=== ko_poem
+아침 바다 위로 빛 한 줄 번지면
+가장 먼저 떠오르는 당신의 이름
+사람들은 저 빛을 태양이라 부르지만
+나는 그 빛을 믿음이라 부른다
+당신이 아직 건너지 못한 내일을
+먼저 바라보는 마음
+
+말로 다 전하지 못한 사랑은
+조용히 등불이 되어 앉는다
+당신이 당신의 길을 찾을 때까지
+바다 끝에 선 작은 등대처럼
+
+등대는 배를 끌고 가지 않는다
+어느 항구로 가라 명령하지 않는다
+빛은 명령하지 않고
+사랑은 재촉하지 않는다
+우리는 서로의 길을 정하지 않고
+서로의 하늘만 믿어 주면 된다
+
+당신이 웃으면 바다가 반짝이고
+당신이 걸으면 없던 길이 열린다
+세상에서 가장 아름다운 등대는
+누군가를 끝까지 믿어 주는 마음
+
+나는 당신을 믿는다
+그래서 오늘도, 내일도
+당신에게 빛을 비춘다
+=== en_poem
+When one thread of light spreads over the morning sea,
+the first name that rises in me is yours.
+People call that light the sun;
+I call it faith —
+a heart that looks ahead
+into the tomorrow you have not yet crossed.
+
+The love I never finished saying
+sits down quietly and becomes a lamp,
+until you find your own way,
+like a small lighthouse at the edge of the sea.
+
+A lighthouse does not tow the ship;
+it orders no one to any harbor.
+Light gives no commands,
+love does not hurry.
+We need not choose each other's road;
+we need only trust each other's sky.
+
+When you smile, the sea begins to shine;
+when you walk, a road is born from nothing.
+The most beautiful lighthouse in the world
+is a heart that believes in someone to the end.
+
+I believe in you,
+and so, today and tomorrow,
+I shine my light on you.

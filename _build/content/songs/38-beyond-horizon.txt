@@ -1,0 +1,222 @@
+=== meta
+id: beyond-horizon
+title_ko: 수평선 너머로
+title_en: Beyond the Horizon
+series: lighthouse
+year: 2026
+youtube: https://youtu.be/o5LlReq-1mA
+blog: https://m.blog.naver.com/flowsophia/224409063083
+genre_ko: 크로스오버 발라드
+genre_en: Crossover ballad
+origin: lyrics
+=== ko_lyrics
+검은 바다 위로 푸른 하늘 열리고
+가까이 갈수록 멀어지는 그곳
+손을 내밀어도 바람만 지나가고
+닿을 수 없어도 나는 바라보네
+
+닿을 수 없는 저 빛을 따라
+돛을 올리고 바다로 가네
+서로의 빛을 바라본 순간
+어둠 사이로 길이 열리네
+
+가자, 저 수평선 너머로
+닿지 않아도 괜찮아
+끝없는 파도를 지나
+우리의 빛을 밝히네
+
+멀어질수록 더 선명한
+너를 향한 나의 노래
+깊은 안개를 지나서
+새벽을 향해 가네
+
+아— 수평선 너머로
+아— 새로운 빛으로
+닿을 수 없는 그곳이
+나를 걷게 하네
+
+어느 배도 닿을 수 없는 곳이라 해도
+오늘도 우리는 바다로 길을 나서네
+내가 너의 곁에 닿지 못한다 해도
+마주 보는 빛 하나면 충분하니까
+
+보이지 않아도 길은 있고
+닿지 않아도 마음은 가네
+서로의 빛을 바라보는 순간
+먼 바다에도 길이 생기네
+
+폭풍이 몰아와 길을 가려도
+바람이 지나면 별은 떠오르고
+세상 어디에도 없는 그 선이
+오늘도 우리를 앞으로 부르네
+
+수평선은 끝이 아니야
+하늘과 바다가 만나는 꿈
+닿을 수 없기에 사라지지 않고
+멀리 있기에 길이 되네
+
+가자, 저 수평선 너머로
+닿지 않아도 괜찮아
+끝없는 파도를 지나
+우리의 빛을 밝히네
+
+멀어질수록 더 선명한
+너를 향한 나의 노래
+깊은 안개를 지나서
+새벽을 향해 가네
+
+아— 수평선 너머로
+아— 더 밝은 빛으로
+닿을 수 없는 그곳이
+오늘도 나를 부르네
+
+닿지 않아도 괜찮아
+끝이 없어도 괜찮아
+수평선은 벽이 아니라
+우리가 바라보는 방향
+
+나는 오늘도
+그 빛을 따라가네
+=== en_lyrics
+Blue sky rising over a dark sea
+Farther away, the closer I go
+I reach my hand, but only feel the wind
+Still, I can never turn my eyes away
+
+There is a line I never can touch
+There is a dream I never can hold
+Maybe some things are meant to be far
+So we remember which way to go
+
+I see a light across the sea
+You see the light inside of me
+We raise our sails into the night
+And slowly, darkness turns to light
+
+Go beyond the horizon
+We don't have to touch the line
+Through the waves, through the open sea
+Keep your light alive with me
+
+Far away, but shining brighter
+Like a star that calls me home
+Through the mist, into the morning
+We keep moving, we keep going
+
+Oh~~ beyond the horizon
+Oh~~ into the rising light
+Maybe what we cannot reach
+Is what keeps our dreams alive
+
+No ship has ever touched that distant line
+Still every sailor follows where it leads
+I may never stand right where you are
+But one small light is all I need
+
+You don't have to walk beside me
+You don't have to know my way
+Just keep your light across the water
+And I will find another day
+
+A road can live beyond our eyes
+A heart can cross the longest night
+When two small lights can see each other
+Even the sea can show a way
+
+Let the storm come over the water
+Let the wind hide every star
+When the night is finally over
+We will know just where we are
+
+The horizon is not the ending
+It's where the sea can meet the sky
+We may never reach that line
+But it gives us one more reason to try
+
+It is not a wall before us
+It is not a place to arrive
+It is something far before us
+That keeps the light in us alive
+
+Go beyond the horizon
+We don't have to touch the line
+Through the waves, through the open sea
+Keep your light alive with me
+
+Far away, but shining brighter
+Like a star that calls me home
+Through the mist, into the morning
+We keep moving, we keep going
+
+Oh~~ beyond the horizon
+Oh~~ into the rising light
+Maybe what we cannot reach
+Is what keeps our dreams alive
+
+We don't have to reach it
+We don't have to know
+The horizon is not a wall
+It's the way we choose to go
+
+So I will keep on sailing
+Where the morning meets the sea
+Following a distant light
+That keeps the dream alive in me
+=== ko_poem
+바다를 오래 바라보면
+하늘과 바다가 맞닿은 선 하나가 보인다
+우리는 그것을 수평선이라 부르지만
+가까이 갈수록 그 선은 다시 멀어진다
+손을 내밀어도 바람만 지나간다
+
+닿을 수 없는 저 빛을 따라
+나는 돛을 올린다
+내가 너의 곁에 닿지 못한다 해도
+마주 보는 빛 하나면 충분하다
+서로의 빛을 바라보는 순간
+먼 바다에도 길이 생긴다
+
+폭풍이 몰아와 길을 가려도
+바람이 지나면 별은 다시 떠오른다
+세상 어디에도 없는 그 선이
+오늘도 우리를 앞으로 부른다
+
+수평선은 끝이 아니다
+닿을 수 없기에 사라지지 않고
+멀리 있기에 길이 된다
+벽이 아니라
+우리가 바라보는 방향이다
+
+닿지 않아도 괜찮다
+끝이 없어도 괜찮다
+수평선은 멀어지지만
+우리의 항해는 그만큼 깊어진다
+=== en_poem
+Look at the sea long enough
+and you see one line where sky and water meet.
+We call it the horizon,
+yet the closer we sail, the farther it moves;
+reach out, and only the wind goes by.
+
+Following that light I cannot reach,
+I raise my sail.
+Even if I never arrive at your side,
+one light facing mine is enough.
+The moment we see each other's light,
+a road appears even on the far sea.
+
+Let the storm come and hide the way;
+when the wind has passed, the stars rise again.
+That line which exists nowhere in the world
+calls us forward again today.
+
+The horizon is not an ending.
+Because it cannot be reached, it never vanishes;
+because it is far, it becomes a road.
+It is not a wall
+but the direction we choose to look.
+
+It's alright if we never touch it.
+It's alright if it never ends.
+The horizon moves away,
+and our voyage grows that much deeper.
