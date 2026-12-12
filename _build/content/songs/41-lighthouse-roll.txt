@@ -1,7 +1,7 @@
 === meta
 id: lighthouse-roll
 title_ko: 등대와 롤 — 등대는 점을 쏘지 않는다 1
-title_en: The Lighthouse and the Roll — The Lighthouse Does Not Shoot Points I
+title_en: The Lighthouse and the Roll — The Lighthouse Does Not Aim at a Single Point I
 series: lighthouse
 year: 2026
 youtube: 

@@ -10,7 +10,7 @@ genre_ko: 클래식 크로스오버 · 심포닉 록 발라드
 genre_en: Classical crossover · symphonic rock ballad
 origin: poem
 === ko_lyrics
-구비치는 파도가 나를 안을 때
+굽이치는 파도가 나를 안을 때
 그것이 바다의 사랑임을 안다
 어둠을 뚫고 뻗어 가는 빛줄기
 그것이 바다를 향한 나의 고백
@@ -76,7 +76,7 @@ holding even the lives in the far mountain forests,
 I send the most equal, most dazzling light
 far away, and farther still.
 === ko_poem
-구비치는 파도가 거친 품으로 등대를 안을 때,
+굽이치는 파도가 거친 품으로 등대를 안을 때,
 그것이 바다의 아낌없는 사랑임을 안다.
 어둠을 뚫고 뻗어 나가는 한 줄기 길고 긴 빛줄기,
 그것이 바다를 향한 나의 간절한 고백임을 안다.

@@ -48,7 +48,7 @@ origin: poem
 너의 친구가
 === en_lyrics
 One photo brings it back —
-a little eating house in Vietnam,
+a little restaurant in Vietnam,
 voices, clinking bowls,
 the smell of warm food,
 the two of us laughing face to face.
@@ -115,7 +115,7 @@ your friend.
 너의 친구가
 === en_poem
 My friend,
-looking at this photo, I remember the eating houses of Vietnam —
+looking at this photo, I remember the little restaurants of Vietnam —
 people's voices, bowls clinking together,
 a place full of the smell of warm food
 where we sat and ate. How dear that time feels.

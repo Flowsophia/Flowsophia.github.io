@@ -1,7 +1,7 @@
 === meta
 id: awakens-layers
 title_ko: 층을 일깨우는 빛 — 등대는 점을 쏘지 않는다 3
-title_en: The Light That Awakens Layers — The Lighthouse Does Not Shoot Points III
+title_en: The Light That Awakens Layers — The Lighthouse Does Not Aim at a Single Point III
 series: lighthouse
 year: 2026
 youtube: 
@@ -170,7 +170,7 @@ The way the waves… tell it
 등대는 점을 쏘는 빛이 아니라
 층을 일깨우는 빛이다.
 === en_poem
-The lighthouse does not shoot at points.
+The lighthouse does not aim at a single point.
 It awakens layers.
 
 People see the point.
@@ -193,5 +193,5 @@ Look at the layers.
 Look at the pattern.
 Look at how they overlap.
 
-The lighthouse is not a light that shoots at points
+The lighthouse is not a light aimed at a single point
 but a light that awakens layers.

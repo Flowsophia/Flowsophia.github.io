@@ -1,7 +1,7 @@
 === meta
 id: light-melody-confession
 title_ko: 등대, 빛과 선율의 고백
-title_en: Lighthouse — A Confession of Light and Melody
+title_en: Lighthouse: A Confession of Light and Melody
 series: love
 year: 2026
 youtube: 

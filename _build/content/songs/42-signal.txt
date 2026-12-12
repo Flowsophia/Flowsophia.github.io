@@ -1,7 +1,7 @@
 === meta
 id: signal
 title_ko: 신호 — 등대는 점을 쏘지 않는다 2
-title_en: Signal — The Lighthouse Does Not Shoot Points II
+title_en: Signal — The Lighthouse Does Not Aim at a Single Point II
 series: lighthouse
 year: 2026
 youtube: 
