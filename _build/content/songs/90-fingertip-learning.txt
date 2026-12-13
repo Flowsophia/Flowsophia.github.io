@@ -297,7 +297,7 @@ waits when it should wait,
 and does not pass by a small change.
 
 Only then do I understand
-that knowledge learned long
+that knowledge long learned
 does not stay in the head alone;
 that a principle once strange
 becomes the warmth of the fingertips,

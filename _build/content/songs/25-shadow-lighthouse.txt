@@ -396,7 +396,7 @@ waiting for the next return.
 모든 길이 보이는 것은 아니다
 눈부신 빛 아래에서도
 길을 잃는 사람이 있다
-빛은 밝기 위해서가 아니라
+빛은 밝히기 위해서가 아니라
 누군가 돌아오기 위해 존재한다
 
 작은 배에 필요한 것은
@@ -432,14 +432,14 @@ brighter, farther, stronger.
 But the lighthouse's lamp
 kept to one steady path,
 flowing quietly over the dark sea.
-However the shadow's longing grew,
+However much the shadow's longing grew,
 the light did not hurry.
 
 A strong light
 does not show every road.
 Even under a dazzling light
 people lose their way.
-Light exists not to be bright
+Light exists not to illuminate
 but so that someone can come home.
 
 What a small boat needs

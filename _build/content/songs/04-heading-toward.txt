@@ -1,7 +1,7 @@
 === meta
 id: heading-toward
 title_ko: 무엇을 향해 가는가
-title_en: What Am I Heading Toward
+title_en: What Am I Heading Toward?
 series: questions
 year: 2026
 youtube: RdxS1Xdf5MU
@@ -147,7 +147,7 @@ the lighthouse greets homecomings that have no names.
 The whistle says: I was here.
 The light believes: you are still alive.
 
-To have travelled far
+To have traveled far
 is not to have lived deep,
 and to have stayed a long time
 is not to have kept nothing.
