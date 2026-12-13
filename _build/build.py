@@ -9,6 +9,7 @@ SITE = "https://www.flowsophia.com"
 YT_CHANNEL = "https://www.youtube.com/@flowsophia"
 BLOG = "https://blog.naver.com/flowsophia"
 AMAZON = "https://a.co/d/0fh54EFk"
+AMAZON2 = "https://www.amazon.com/dp/B0HVXSY7TW"   # Whose Life the Light Reaches (paperback, 2026)
 EMAIL = "asiafield@msn.com"
 WHATSAPP = "+82 10-2703-0217"
 WA_LINK = "https://wa.me/821027030217"
@@ -80,8 +81,8 @@ FACES = [
      "Flowsophia means wisdom that flows. It offers a direction, never a finished answer: to leave is to go, to shine is to keep, and a life is two roads lived at once.",
      "Flowsophia는 흐르는 지혜입니다. 완성된 정답 대신 방향을 건넵니다. 떠나는 것은 가는 것이고 비추는 것은 지키는 것이며, 인생은 두 길을 함께 사는 일입니다."),
     ("face-poet.jpg", "Poet", "시인",
-     "The Lighthouse Poet. His debut bilingual collection, The Lighthouse That Fled to the Mountain, begins with a lighthouse that leaves the sea because it loves the sea too much.",
-     "등대시인. 한·영 대역 첫 시집 『산으로 간 등대』는 바다를 너무 사랑해 바다를 떠난 등대에서 시작합니다."),
+     "The Lighthouse Poet. His debut bilingual collection, The Lighthouse That Fled to the Mountain, begins with a lighthouse that leaves the sea because it loves the sea too much. His second, Whose Life the Light Reaches (2026), gathers sixty-nine songs that became poems.",
+     "등대시인. 한·영 대역 첫 시집 『산으로 간 등대』는 바다를 너무 사랑해 바다를 떠난 등대에서 시작합니다. 2026년 두 번째 시집 『빛은 누구의 삶에 닿는가』에는 시가 된 노래 69편을 담았습니다."),
     ("songwriter.jpg", "Songwriter", "노래 작가",
      "Since 2026 his poems have become songs on YouTube: cinematic ballads, crossover and popera. He writes every word; the music is produced with AI tools, and each credit says so.",
      "2026년부터 그의 시는 유튜브의 노래가 되었습니다. 시네마틱 발라드, 크로스오버, 팝페라. 노랫말은 모두 그가 쓰고, 음악은 AI 도구로 만들며, 크레딧에 이를 밝힙니다."),
@@ -136,8 +137,12 @@ S = {
   songs_eyebrow="Songs", new_songs="New songs", songs_title="Poems that became songs",
   songs_sub="Lyrics by Yoo Hyeon. Music produced with Suno, artwork with ChatGPT, video edited in CapCut.",
   all_songs="All songs and lyrics", channel="YouTube channel",
-  book_eyebrow="The book", book_title="The Lighthouse That Fled to the Mountain",
-  book_text="His debut collection, in Korean and English: lighthouse poems on love, waiting and the courage to keep shining. A new collection gathering the poems from the songs is in preparation.",
+  nb_eyebrow="New book · December 2026", nb_title="Whose Life the Light Reaches", nb_alt="빛은 누구의 삶에 닿는가",
+  nb_quote="“Not how far the light travels, but whose life it reaches.”",
+  nb_text="Sixty-nine songs that became poems, set in Korean and English on facing pages, in eight parts from The Lighthouse’s Choice to One Sea. Paperback, 304 pages.",
+  nb_btn="Buy on Amazon", nb_in_book="All 69 are collected in the new book",
+  book_eyebrow="First collection", book_title="The Lighthouse That Fled to the Mountain",
+  book_text="His debut collection, in Korean and English: lighthouse poems on love, waiting and the courage to keep shining.",
   book_btn="View on Amazon",
   book_quote="“A solitary light in the deepest darkness, a silent testament to love.”",
   gal_eyebrow="Gallery", gal_title="From the lighthouse world",
@@ -202,8 +207,12 @@ S = {
   songs_eyebrow="노래", new_songs="새 노래", songs_title="노래가 된 시",
   songs_sub="작사 등대시인 유현. 음악 Suno, 그림 ChatGPT, 영상 편집 CapCut.",
   all_songs="모든 노래와 가사", channel="유튜브 채널",
-  book_eyebrow="시집", book_title="산으로 간 등대",
-  book_text="한·영 대역 첫 시집. 사랑과 기다림, 그리고 계속 빛나는 용기를 노래한 등대의 시들입니다. 노래에서 태어난 시들을 모은 새 시집을 준비하고 있습니다.",
+  nb_eyebrow="새 시집 · 2026년 12월", nb_title="빛은 누구의 삶에 닿는가", nb_alt="Whose Life the Light Reaches",
+  nb_quote="“빛이 얼마나 멀리 가느냐가 아니라, 누구의 삶에 닿느냐”",
+  nb_text="노래가 된 시, 다시 시가 된 노래 69편을 한국어와 영어로 마주 보게 엮었습니다. 「등대의 선택」에서 「하나의 바다」까지 여덟 부로 나뉜 304쪽 종이책입니다.",
+  nb_btn="아마존에서 구매하기", nb_in_book="69편 모두 새 시집에 실려 있습니다",
+  book_eyebrow="첫 시집", book_title="산으로 간 등대",
+  book_text="한·영 대역 첫 시집. 사랑과 기다림, 그리고 계속 빛나는 용기를 노래한 등대의 시들입니다.",
   book_btn="아마존에서 보기",
   book_quote="“가장 깊은 어둠 속에서 빛나는 고독, 사랑에 대한 묵묵한 증명.”",
   gal_eyebrow="갤러리", gal_title="등대의 세계에서",
@@ -313,6 +322,7 @@ def foot(L, prefix):
 <div><h4>{L['f_listen']}</h4><ul>
 <li><a href="{YT_CHANNEL}">YouTube @flowsophia</a></li>
 <li><a href="{BLOG}">{L['blog_lbl']}</a></li>
+<li><a href="{AMAZON2}">Amazon — {e(L['nb_title'])}</a></li>
 <li><a href="{AMAZON}">Amazon — {e(L['book_title'])}</a></li></ul></div>
 <div><h4>{L['f_ventures']}</h4><ul>
 <li><a href="https://www.pactivekorea.com">Pactive Korea</a></li>
@@ -392,7 +402,16 @@ def page_index(L, prefix):
 <div class="btns"><a class="btn" href="songs.html">{e(L['all_songs'])}</a><a class="btn ghost" href="{YT_CHANNEL}">{e(L['channel'])}</a></div>
 </div></section>
 
-<section id="book"><div class="wrap book">
+<section id="new-book"><div class="wrap book">
+<figure><a href="{AMAZON2}">{img(prefix, 'book2.jpg', 'Book cover: Whose Life the Light Reaches' if lg=='en' else '시집 『빛은 누구의 삶에 닿는가』 표지')}</a></figure>
+<div><p class="eyebrow">{e(L['nb_eyebrow'])}</p><h2 style="font-size:var(--s3);margin-bottom:6px">{e(L['nb_title'])}</h2>
+<p class="alt-title" lang="{L['other']}" style="margin-bottom:18px">{e(L['nb_alt'])}</p>
+<p class="quote" style="font-size:var(--s2);margin-bottom:18px">{e(L['nb_quote'])}</p>
+<p class="lede">{e(L['nb_text'])}</p>
+<div class="btns"><a class="btn" href="{AMAZON2}">{e(L['nb_btn'])}</a><a class="btn ghost" href="poems.html#poems2026">{e(L['cta_poems'])}</a></div></div>
+</div></section>
+
+<section class="alt" id="book"><div class="wrap book">
 <figure><a href="{AMAZON}">{img(prefix, 'book.jpg', 'Book cover: The Lighthouse That Fled to the Mountain' if lg=='en' else '시집 『산으로 간 등대』 표지')}</a></figure>
 <div><p class="eyebrow">{e(L['book_eyebrow'])}</p><h2 style="font-size:var(--s3);margin-bottom:18px">{e(L['book_title'])}</h2>
 <p class="quote" style="font-size:var(--s2);margin-bottom:18px">{e(L['book_quote'])}</p>
@@ -436,7 +455,8 @@ def page_poems(L, prefix):
     o += f"""</div>
 <div class="btns"><a class="btn" href="{AMAZON}">{e(L['read_book'])}</a></div>
 
-<div class="sec-head" style="margin-top:clamp(56px,8vw,96px)"><p class="eyebrow">II</p><h2>{e(L['part2'])}</h2><p>{e(L['part2_sub'])}</p></div>
+<div id="poems2026" class="sec-head" style="margin-top:clamp(56px,8vw,96px)"><p class="eyebrow">II</p><h2>{e(L['part2'])}</h2><p>{e(L['part2_sub'])}</p>
+<div class="btns"><a class="btn" href="{AMAZON2}">{e(L['nb_in_book'])} →</a></div></div>
 """
     for sid in POEM_ORDER:
         s = FULL[sid]

@@ -186,6 +186,7 @@ details .poem{font-size:var(--s0)}
 
 /* book */
 .book{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.book .alt-title{display:block;color:var(--gold-soft);font-size:var(--s-1)}
 .book figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);max-width:380px}
 @media (max-width:820px){.book{grid-template-columns:1fr}}
 
