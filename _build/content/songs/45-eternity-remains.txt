@@ -1,7 +1,7 @@
 === meta
 id: eternity-remains
 title_ko: 영원의 자리
-title_en: Where Eternity Remains (Eternity’s Symmetry)
+title_en: Where Eternity Remains
 series: questions
 year: 2026
 youtube: 

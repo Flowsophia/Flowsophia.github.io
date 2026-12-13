@@ -1,7 +1,7 @@
 === meta
 id: two-currents
 title_ko: 두 물길, 하나의 빛 — 달랐기에 더 멀리
-title_en: Two Currents, One Light
+title_en: Two Currents, One Light — Farther Because We Were Different
 series: world
 year: 2026
 youtube: 
