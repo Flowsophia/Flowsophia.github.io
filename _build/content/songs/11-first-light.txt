@@ -1,7 +1,7 @@
 === meta
 id: first-light
-title_ko: 첫 불빛 — 등대의 선택 제1부
-title_en: First Light — The Lighthouse's Choice, Part I
+title_ko: 첫 불빛 — 등대의 선택 1
+title_en: First Light — The Lighthouse's Choice I
 series: choice
 year: 2026
 youtube: 71wPpk0jE9Y

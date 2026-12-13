@@ -1,7 +1,7 @@
 === meta
 id: radiant-light
-title_ko: 찬란한 불빛 — 등대의 선택 제2부
-title_en: Radiant Light — The Lighthouse's Choice, Part II
+title_ko: 찬란한 불빛 — 등대의 선택 2
+title_en: Radiant Light — The Lighthouse's Choice II
 series: choice
 year: 2026
 youtube: h2PBmZVbf8g

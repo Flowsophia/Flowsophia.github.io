@@ -1,7 +1,7 @@
 === meta
 id: deep-light
-title_ko: 그윽한 불빛 — 등대의 선택 제3부
-title_en: Deep Light — The Lighthouse's Choice, Part III
+title_ko: 그윽한 불빛 — 등대의 선택 3
+title_en: Deep Light — The Lighthouse's Choice III
 series: choice
 year: 2026
 youtube:
