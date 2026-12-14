@@ -427,7 +427,7 @@ def page_index(L, prefix):
 <figure class="g1">{img(prefix, 'g-ride.jpg', 'Riding a coastal road toward a lighthouse' if lg=='en' else '등대를 향해 해안 도로를 달리는 모습')}</figure>
 <figure class="g2">{img(prefix, 'g-face.jpg', 'Portrait in golden light with a lighthouse behind' if lg=='en' else '등대를 뒤로한 황금빛 초상')}</figure>
 <figure class="g3">{img(prefix, 'futurist.jpg', 'The poet walking with a robot companion' if lg=='en' else '로봇 친구와 함께 걷는 시인')}</figure>
-<figure class="g4">{img(prefix, 'g-garden.jpg', 'A procession through a garden of light with musicians' if lg=='en' else '악사들이 함께하는 빛의 정원')}</figure>
+<figure class="g4">{img(prefix, 'g-garden.jpg', 'Walking with a book through a garden of light, among angels and musicians' if lg=='en' else '천사와 악사들 사이, 책을 들고 빛의 정원을 걷는 시인')}</figure>
 <figure class="g5">{img(prefix, 'g-gallery.jpg', 'Playing with dogs in a gallery' if lg=='en' else '갤러리에서 강아지들과 뛰노는 모습')}</figure>
 </div></div></section>
 
