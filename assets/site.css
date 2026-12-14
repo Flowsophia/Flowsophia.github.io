@@ -267,3 +267,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none;bo
 .steps li::before{content:counter(st,decimal-leading-zero);display:block;font-family:"Cormorant Garamond",Georgia,serif;color:var(--gold);font-size:1.5rem;letter-spacing:.08em;margin-bottom:8px}
 .good{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--mist);font-size:var(--s-1)}
 input[type=date]{color-scheme:dark}
+
+.ventures.talks{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
