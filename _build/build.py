@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Builds the bilingual Flowsophia site (English at /, Korean at /ko/).
 Songs and poems live in content/songs/*.txt. Add a file there and run: python3 build.py"""
-import html, json, os, re, glob
+import html, json, os, re, glob, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import speaking
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(ROOT)  # repository root = website root
@@ -111,7 +113,7 @@ VENTURES = [
 S = {
  "en": dict(
   lang="en", other="ko", other_label="한국어", other_aria="Read this page in Korean",
-  nav=[("index.html#about", "About"), ("poems.html", "Poems"), ("songs.html", "Songs"), ("index.html#ventures", "Ventures"), ("contact.html", "Contact")],
+  nav=[("index.html#about", "About"), ("poems.html", "Poems"), ("songs.html", "Songs"), ("speaking.html", "Talks"), ("index.html#ventures", "Ventures"), ("contact.html", "Contact")],
   menu="Menu", skip="Skip to content",
   name="Yoo Hyeon", pen="Flowsophia · Lighthouse Poet", brand_sub="LIGHTHOUSE POET",
   site_title="Flowsophia — Yoo Hyeon, Lighthouse Poet",
@@ -181,7 +183,7 @@ S = {
  ),
  "ko": dict(
   lang="ko", other="en", other_label="English", other_aria="영어 페이지로 보기",
-  nav=[("index.html#about", "소개"), ("poems.html", "시"), ("songs.html", "노래"), ("index.html#ventures", "사업"), ("contact.html", "문의")],
+  nav=[("index.html#about", "소개"), ("poems.html", "시"), ("songs.html", "노래"), ("speaking.html", "강연"), ("index.html#ventures", "사업"), ("contact.html", "문의")],
   menu="메뉴", skip="본문으로 건너뛰기",
   name="유현", pen="Flowsophia · 등대시인", brand_sub="등대시인 유현",
   site_title="Flowsophia — 등대시인 유현",
@@ -431,7 +433,7 @@ def page_index(L, prefix):
 
 <section class="band" id="contact-cta">{img(prefix, 'fountain.jpg', '')}
 <div class="wrap"><div class="sec-head" style="margin-bottom:0"><h2>{e(L['cta_title'])}</h2><p>{e(L['cta_text'])}</p>
-<div class="btns"><a class="btn" href="contact.html">{e(L['cta_btn'])}</a></div></div></div></section>
+<div class="btns"><a class="btn" href="contact.html">{e(L['cta_btn'])}</a><a class="btn ghost" href="speaking.html#request">{e(speaking.SP[lg]['home_cta'])}</a></div></div></div></section>
 """
     return o + foot(L, prefix)
 
@@ -533,6 +535,7 @@ def page_contact(L, prefix):
 <div id="form-status" class="status" role="status" aria-live="polite"></div>
 </form>
 <aside>
+<div class="card"><h3>{e(speaking.SP[lg]['contact_card_h'])}</h3><p class="muted" style="font-size:var(--s-1)">{e(speaking.SP[lg]['contact_card_p'])}</p><a href="speaking.html#request">{e(speaking.SP[lg]['contact_card_a'])}</a></div>
 <div class="card"><h3>{e(L['direct'])}</h3>
 <div class="channel"><div><span>{e(L['email_lbl'])}</span><br><strong>{EMAIL}</strong></div><button class="copy" type="button" data-copy="{EMAIL}">{e(L['copy'])}</button></div>
 <div class="channel"><div><span>{e(L['wa_lbl'])}</span><br><strong><a href="{WA_LINK}">{WHATSAPP}</a></strong></div><button class="copy" type="button" data-copy="{WHATSAPP}">{e(L['copy'])}</button></div>
@@ -556,8 +559,10 @@ def main():
         os.makedirs(d, exist_ok=True)
         for name, fn in (("index.html", page_index), ("poems.html", page_poems), ("songs.html", page_songs), ("contact.html", page_contact)):
             open(os.path.join(d, name), "w", encoding="utf-8").write(fn(L, prefix))
+        open(os.path.join(d, "speaking.html"), "w", encoding="utf-8").write(
+            speaking.page_speaking(L, prefix, head, foot, img, e, EMAIL, WHATSAPP, WA_LINK))
     urls = []
-    for p in ("", "poems.html", "songs.html", "contact.html"):
+    for p in ("", "poems.html", "songs.html", "speaking.html", "contact.html"):
         urls += [f"{SITE}/{p}", f"{SITE}/ko/{p}"]
     open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")

@@ -247,3 +247,23 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none;bo
 .fine{margin-top:34px;font-size:.8rem;color:var(--mist);display:grid;gap:4px}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+
+/* speaking (talks) */
+.talk .tmeta{margin:4px 0 0;display:grid;gap:6px;font-size:var(--s-1)}
+.talk .tmeta div{display:grid;grid-template-columns:4.2em 1fr;gap:10px}
+.talk .tmeta dt{color:var(--gold-soft)}
+.talk .tmeta dd{margin:0;color:var(--mist)}
+.talk .tnote{font-size:.82rem;color:var(--gold)}
+.fmts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:22px}
+.fmt{border-top:2px solid var(--gold);padding-top:16px;display:grid;gap:6px;align-content:start}
+.fmt h3{font-size:var(--s1)}
+.fmt p{color:var(--mist);font-size:var(--s-1)}
+.bios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
+.bios .card+.card{margin-top:0}
+.bio .bio-h{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bio p{line-height:1.8}
+.steps{list-style:none;counter-reset:st;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.steps li{counter-increment:st;border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--deep);line-height:1.65}
+.steps li::before{content:counter(st,decimal-leading-zero);display:block;font-family:"Cormorant Garamond",Georgia,serif;color:var(--gold);font-size:1.5rem;letter-spacing:.08em;margin-bottom:8px}
+.good{margin:0;padding-left:18px;display:grid;gap:8px;color:var(--mist);font-size:var(--s-1)}
+input[type=date]{color-scheme:dark}

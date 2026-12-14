@@ -55,6 +55,54 @@ const INBOX = "asiafield@msn.com";
   }
   document.querySelectorAll("[data-copy]").forEach(b => b.addEventListener("click", () => copyText(b.dataset.copy, b)));
 
+  // talk request form (speaking page)
+  const tform = document.getElementById("talk-request");
+  if (tform) {
+    const R = ko ? {
+      need: "필수 항목(강연 주제, 기관명, 담당자 이름, 이메일, 희망 일자, 행사 소개)과 개인정보 동의를 확인해 주세요.",
+      sent: "강연 요청이 접수되었습니다. 영업일 기준 2~3일 안에 가능한 일정과 제안을 보내 드리겠습니다.",
+      prefix: "[Flowsophia 강연 요청]",
+      L: ["강연 주제", "형식", "언어", "기관·단체", "담당자", "직함·부서", "이메일", "전화", "웹사이트", "희망 일자", "대체 일자", "진행 방식", "도시·장소", "예상 인원", "청중 구성", "강연 시간", "예산·강연료", "행사 소개"]
+    } : {
+      need: "Please fill in the topic, organization, contact person, e-mail, preferred date and event details, and tick the privacy consent.",
+      sent: "Thank you. Your request has been received; expect available dates and a proposal within two to three business days.",
+      prefix: "[Flowsophia talk request]",
+      L: ["Topic", "Format", "Language", "Organization", "Contact person", "Title / department", "E-mail", "Phone", "Website", "Preferred date", "Alternative date", "Venue", "City / venue", "Audience size", "Audience", "Length", "Budget / honorarium", "About the event"]
+    };
+    const tstatus = document.getElementById("talk-status");
+    const tshow = (html, err) => { tstatus.innerHTML = html; tstatus.className = "status show" + (err ? " err" : ""); tstatus.scrollIntoView({ behavior: "smooth", block: "nearest" }); };
+    const tesc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    document.querySelectorAll("[data-topic]").forEach(a => a.addEventListener("click", () => {
+      const r = Array.from(tform.querySelectorAll('input[name="topic"]')).find(i => i.value === a.dataset.topic);
+      if (r) r.checked = true;
+    }));
+    tform.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const d = Object.fromEntries(new FormData(tform).entries());
+      if (d.website) return;
+      if (!d.topic || !d.org || !d.name || !d.email || !d.date || !d.message || !d.consent) { tshow(tesc(R.need), true); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { tshow(tesc(T.badEmail), true); return; }
+      const phone = d.phone ? (d.cc + " " + d.phone) : "-";
+      const vals = [d.topic, d.format, d.language, d.org, d.name, d.title || "-", d.email, phone, d.web || "-", d.date, d.date2 || "-", d.mode, d.city || "-", d.size, d.audience || "-", d.length, d.budget || "-", ""];
+      const subject = R.prefix + " " + d.org + " — " + d.date + " — " + d.topic;
+      const body = R.L.slice(0, -1).map((k, i) => k + ": " + vals[i]).join("\n") + "\n\n" + R.L[R.L.length - 1] + ":\n" + d.message;
+      if (FORM_ENDPOINT) {
+        tshow(tesc(T.sending));
+        try {
+          const payload = { access_key: FORM_KEY, subject: subject, from_name: "flowsophia.com (talks)", name: d.name, email: d.email, message: body };
+          const res = await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Accept": "application/json", "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data.success !== false) { tshow(tesc(R.sent)); tform.reset(); return; }
+          throw new Error(res.status);
+        } catch (e) { /* fall through */ }
+        tshow(tesc(T.failed) + "<pre>" + tesc(subject + "\n\n" + body) + "</pre>", true);
+        return;
+      }
+      const mailto = "mailto:" + INBOX + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      tshow("<p>" + tesc(T.ready) + "</p><div class=\"btns\" style=\"margin-top:14px\"><a class=\"btn\" href=\"" + mailto + "\">" + tesc(T.open) + "</a></div><pre>" + tesc("To: " + INBOX + "\n" + subject + "\n\n" + body) + "</pre>");
+    });
+  }
+
   // inquiry form
   const form = document.getElementById("inquiry");
   if (!form) return;
