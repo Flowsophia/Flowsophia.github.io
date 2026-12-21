@@ -318,8 +318,10 @@ def jsonld(lang, page):
             "@context": "https://schema.org", "@type": "Book", "@id": SITE + "/#book-lighthouse-fled-to-the-mountain",
             "name": "산으로 간 등대" if ko else "The Lighthouse That Fled to the Mountain: A Collection of Poetry",
             "alternateName": "The Lighthouse That Fled to the Mountain" if ko else "산으로 간 등대",
-            "author": {"@id": PERSON_ID}, "bookFormat": "https://schema.org/Paperback",
-            "image": SITE + "/assets/img/book.jpg", "url": AMAZON,
+            "author": {"@id": PERSON_ID}, "isbn": "9798193875598", "bookFormat": "https://schema.org/Paperback",
+            "numberOfPages": 46, "datePublished": "2026-08-25",
+            "publisher": {"@type": "Organization", "name": "Independently published"},
+            "image": SITE + "/assets/img/book.jpg", "url": "https://www.amazon.com/dp/B0HGRY9318",
         })
     return "\n".join('<script type="application/ld+json">' + json.dumps(n, ensure_ascii=False, indent=1) + "</script>" for n in nodes)
 
