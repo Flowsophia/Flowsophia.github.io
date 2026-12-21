@@ -11,6 +11,7 @@ SITE = "https://www.flowsophia.com"
 YT_CHANNEL = "https://www.youtube.com/@flowsophia"
 BLOG = "https://blog.naver.com/flowsophia"
 AMAZON = "https://a.co/d/0fh54EFk"
+AMAZON_AUTHOR = "https://www.amazon.com/stores/author/B0HH9SD52Q"
 AMAZON2 = "https://www.amazon.com/dp/B0HVXSY7TW"   # Whose Life the Light Reaches (paperback, 2026)
 EMAIL = "asiafield@msn.com"
 WHATSAPP = "+82 10-2703-0217"
@@ -290,7 +291,7 @@ def jsonld(lang, page):
         "description": ("깨어 있는 등대를 상징으로 희망과 사유를 노래하는 시인. 필명 Flowsophia(흐름+지혜)." if ko else
                         "The Lighthouse Poet, writing of hope and reflection with the wakeful lighthouse as his emblem. Pen name Flowsophia (Flow + Sophia)."),
         "worksFor": {"@type": "Organization", "name": "Pactive Korea", "url": "https://www.pactivekorea.com"},
-        "sameAs": [YT_CHANNEL, BLOG, "https://medium.com/@flowsophia", "https://blog.naver.com/cloeren",
+        "sameAs": [AMAZON_AUTHOR, YT_CHANNEL, BLOG, "https://medium.com/@flowsophia", "https://blog.naver.com/cloeren",
                    "https://www.epactive.com", "https://www.neipclova.com"],
     }
     nodes = [person]
