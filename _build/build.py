@@ -4,6 +4,7 @@ Songs and poems live in content/songs/*.txt. Add a file there and run: python3 b
 import html, json, os, re, glob, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import speaking
+import books
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(ROOT)  # repository root = website root
@@ -305,27 +306,13 @@ def jsonld(lang, page):
             "publisher": {"@id": PERSON_ID}, "author": {"@id": PERSON_ID},
         })
     if page in ("index.html", "poems.html"):
-        nodes.append({
-            "@context": "https://schema.org", "@type": "Book", "@id": SITE + "/#book-whose-life-the-light-reaches",
-            "name": "빛은 누구의 삶에 닿는가" if ko else "Whose Life the Light Reaches: 69 Songs That Became Poems",
-            "alternateName": "Whose Life the Light Reaches: 69 Songs That Became Poems" if ko else "빛은 누구의 삶에 닿는가",
-            "author": {"@id": PERSON_ID}, "isbn": "9798151838832", "bookFormat": "https://schema.org/Paperback",
-            "numberOfPages": 304, "inLanguage": ["ko", "en"], "datePublished": "2026-12-13",
-            "publisher": {"@type": "Organization", "name": "Independently published"},
-            "image": SITE + "/assets/img/book2.jpg", "url": AMAZON2,
-        })
-        nodes.append({
-            "@context": "https://schema.org", "@type": "Book", "@id": SITE + "/#book-lighthouse-fled-to-the-mountain",
-            "name": "산으로 간 등대" if ko else "The Lighthouse That Fled to the Mountain: A Collection of Poetry",
-            "alternateName": "The Lighthouse That Fled to the Mountain" if ko else "산으로 간 등대",
-            "author": {"@id": PERSON_ID}, "isbn": "9798193875598", "bookFormat": "https://schema.org/Paperback",
-            "numberOfPages": 46, "datePublished": "2026-08-25",
-            "publisher": {"@type": "Organization", "name": "Independently published"},
-            "image": SITE + "/assets/img/book.jpg", "url": "https://www.amazon.com/dp/B0HGRY9318",
-        })
+        nodes += [books.book_node("light", lang), books.book_node("mountain", lang)]
+    for key, fname in books.PAGE.items():
+        if page == fname:
+            nodes += [books.book_node(key, lang, full=True), books.breadcrumb(key, lang)]
     return "\n".join('<script type="application/ld+json">' + json.dumps(n, ensure_ascii=False, indent=1) + "</script>" for n in nodes)
 
-def head(L, page_title, desc, page, prefix):
+def head(L, page_title, desc, page, prefix, og_img="hero.jpg"):
     other_href = (("ko/" if L["lang"] == "en" else "../") + page)
     canon = SITE + ("/" if L["lang"] == "en" else "/ko/") + ("" if page == "index.html" else page)
     alt_en = SITE + "/" + ("" if page == "index.html" else page)
@@ -345,7 +332,7 @@ def head(L, page_title, desc, page, prefix):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(page_title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}/assets/img/hero.jpg">
+<meta property="og:image" content="{SITE}/assets/img/{og_img}">
 <meta property="og:url" content="{canon}">
 <meta name="theme-color" content="#0B1722">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -458,20 +445,20 @@ def page_index(L, prefix):
 </div></section>
 
 <section id="new-book"><div class="wrap book">
-<figure><a href="{AMAZON2}">{img(prefix, 'book2.jpg', 'Book cover: Whose Life the Light Reaches' if lg=='en' else '시집 『빛은 누구의 삶에 닿는가』 표지')}</a></figure>
+<figure><a href="{books.PAGE['light']}">{img(prefix, 'book2.jpg', 'Book cover: Whose Life the Light Reaches' if lg=='en' else '시집 『빛은 누구의 삶에 닿는가』 표지')}</a></figure>
 <div><p class="eyebrow">{e(L['nb_eyebrow'])}</p><h2 style="font-size:var(--s3);margin-bottom:6px">{e(L['nb_title'])}</h2>
 <p class="alt-title" lang="{L['other']}" style="margin-bottom:18px">{e(L['nb_alt'])}</p>
 <p class="quote" style="font-size:var(--s2);margin-bottom:18px">{e(L['nb_quote'])}</p>
 <p class="lede">{e(L['nb_text'])}</p>
-<div class="btns"><a class="btn" href="{AMAZON2}">{e(L['nb_btn'])}</a><a class="btn ghost" href="poems.html#poems2026">{e(L['cta_poems'])}</a></div></div>
+<div class="btns"><a class="btn" href="{AMAZON2}">{e(L['nb_btn'])}</a><a class="btn ghost" href="{books.PAGE['light']}">{'About the book' if lg=='en' else '책 소개 보기'}</a></div></div>
 </div></section>
 
 <section class="alt" id="book"><div class="wrap book">
-<figure><a href="{AMAZON}">{img(prefix, 'book.jpg', 'Book cover: The Lighthouse That Fled to the Mountain' if lg=='en' else '시집 『산으로 간 등대』 표지')}</a></figure>
+<figure><a href="{books.PAGE['mountain']}">{img(prefix, 'book.jpg', 'Book cover: The Lighthouse That Fled to the Mountain' if lg=='en' else '시집 『산으로 간 등대』 표지')}</a></figure>
 <div><p class="eyebrow">{e(L['book_eyebrow'])}</p><h2 style="font-size:var(--s3);margin-bottom:18px">{e(L['book_title'])}</h2>
 <p class="quote" style="font-size:var(--s2);margin-bottom:18px">{e(L['book_quote'])}</p>
 <p class="lede">{e(L['book_text'])}</p>
-<div class="btns"><a class="btn" href="{AMAZON}">{e(L['book_btn'])}</a><a class="btn ghost" href="poems.html">{e(L['cta_poems'])}</a></div></div>
+<div class="btns"><a class="btn" href="{AMAZON}">{e(L['book_btn'])}</a><a class="btn ghost" href="{books.PAGE['mountain']}">{'About the book' if lg=='en' else '책 소개 보기'}</a></div></div>
 </div></section>
 
 <section class="alt" id="gallery"><div class="wrap">
@@ -508,10 +495,10 @@ def page_poems(L, prefix):
               f'<p>{e(dd["intro_" + lg])}</p><div class="poem excerpt">{stanzas(open_main)}</div>'
               f'<details><summary>{e(L["other_poem"])}</summary><div class="poem" lang="{ot}">{stanzas(open_other)}</div></details></article>')
     o += f"""</div>
-<div class="btns"><a class="btn" href="{AMAZON}">{e(L['read_book'])}</a></div>
+<div class="btns"><a class="btn" href="{AMAZON}">{e(L['read_book'])}</a><a class="btn ghost" href="{books.PAGE['mountain']}">{'About the book' if lg=='en' else '책 소개 보기'}</a></div>
 
 <div id="poems2026" class="sec-head" style="margin-top:clamp(56px,8vw,96px)"><p class="eyebrow">II</p><h2>{e(L['part2'])}</h2><p>{e(L['part2_sub'])}</p>
-<div class="btns"><a class="btn" href="{AMAZON2}">{e(L['nb_in_book'])} →</a></div></div>
+<div class="btns"><a class="btn" href="{AMAZON2}">{e(L['nb_in_book'])} →</a><a class="btn ghost" href="{books.PAGE['light']}">{'About the book' if lg=='en' else '책 소개 보기'}</a></div></div>
 """
     for sid in POEM_ORDER:
         s = FULL[sid]
@@ -614,8 +601,12 @@ def main():
             open(os.path.join(d, name), "w", encoding="utf-8").write(fn(L, prefix))
         open(os.path.join(d, "speaking.html"), "w", encoding="utf-8").write(
             speaking.page_speaking(L, prefix, head, foot, img, e, EMAIL, WHATSAPP, WA_LINK))
+        helpers = dict(head=head, foot=foot, img=img, e=e, stanzas=stanzas, FULL=FULL,
+                       COLLECTION=COLLECTION, COLL_DETAIL=COLL_DETAIL, base_title=base_title)
+        for key, fname in books.PAGE.items():
+            open(os.path.join(d, fname), "w", encoding="utf-8").write(books.page_book(key, L, prefix, helpers))
     urls = []
-    for p in ("", "poems.html", "songs.html", "speaking.html", "contact.html"):
+    for p in ("", "poems.html", "songs.html", "speaking.html", "contact.html", *books.PAGE.values()):
         urls += [f"{SITE}/{p}", f"{SITE}/ko/{p}"]
     open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
