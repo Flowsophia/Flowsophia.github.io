@@ -375,7 +375,8 @@ def foot(L, prefix):
 <li><a href="{YT_CHANNEL}">YouTube @flowsophia</a></li>
 <li><a href="{BLOG}">{L['blog_lbl']}</a></li>
 <li><a href="{AMAZON2}">Amazon — {e(L['nb_title'])}</a></li>
-<li><a href="{AMAZON}">Amazon — {e(L['book_title'])}</a></li></ul></div>
+<li><a href="{AMAZON}">Amazon — {e(L['book_title'])}</a></li>
+<li><a href="{AMAZON_AUTHOR}">Amazon — {'저자 페이지' if L['lang']=='ko' else 'Author page'}</a></li></ul></div>
 <div><h4>{L['f_ventures']}</h4><ul>
 <li><a href="https://www.pactivekorea.com">Pactive Korea</a></li>
 <li><a href="https://www.epactive.com">ePactive</a></li>
