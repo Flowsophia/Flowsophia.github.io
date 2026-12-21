@@ -271,14 +271,63 @@ def t(song, lang):
 def base_title(song, lang):
     return re.split(r" — ", t(song, lang))[0]
 
+PERSON_ID = SITE + "/#person"
+
+def jsonld(lang, page):
+    """Schema.org JSON-LD: Person on every page, WebSite on the home page,
+    Book entries on the home and poems pages. Each node is its own <script>
+    block, linked by @id."""
+    ko = lang == "ko"
+    person = {
+        "@context": "https://schema.org", "@type": "Person", "@id": PERSON_ID,
+        "name": "등대시인 유현" if ko else "Yoo Hyeon",
+        "alternateName": [n for n in ["등대시인 유현", "Yoo Hyeon", "유현", "Flowsophia", "등대시인유현",
+                          "Flowsophia Yoo Hyeon", "Lighthouse Poet Yoo Hyeon", "Yoo Hyun", "유정권", "CheongKwon Yu"]
+                          if n != ("등대시인 유현" if ko else "Yoo Hyeon")],
+        "url": SITE + "/",
+        "image": SITE + "/assets/img/face-poet.jpg",
+        "jobTitle": ["시인", "팩티브코리아 대표"] if ko else ["Poet", "CEO, Pactive Korea"],
+        "description": ("깨어 있는 등대를 상징으로 희망과 사유를 노래하는 시인. 필명 Flowsophia(흐름+지혜)." if ko else
+                        "The Lighthouse Poet, writing of hope and reflection with the wakeful lighthouse as his emblem. Pen name Flowsophia (Flow + Sophia)."),
+        "worksFor": {"@type": "Organization", "name": "Pactive Korea", "url": "https://www.pactivekorea.com"},
+        "sameAs": [YT_CHANNEL, BLOG, "https://medium.com/@flowsophia", "https://blog.naver.com/cloeren",
+                   "https://www.epactive.com", "https://www.neipclova.com"],
+    }
+    nodes = [person]
+    if page == "index.html":
+        nodes.append({
+            "@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website",
+            "url": SITE + "/", "name": "Flowsophia", "alternateName": ["등대시인 유현", "Flowsophia — Yoo Hyeon, Lighthouse Poet"],
+            "inLanguage": ["en", "ko"],
+            "description": ("깨어 있는 등대를 상징으로 희망과 사유를 노래하는 등대시인 유현(Flowsophia)의 공식 웹사이트입니다." if ko else
+                            "Official website of Yoo Hyeon (Flowsophia), the Lighthouse Poet, who writes of hope and reflection with the wakeful lighthouse as his emblem."),
+            "publisher": {"@id": PERSON_ID}, "author": {"@id": PERSON_ID},
+        })
+    if page in ("index.html", "poems.html"):
+        nodes.append({
+            "@context": "https://schema.org", "@type": "Book", "@id": SITE + "/#book-whose-life-the-light-reaches",
+            "name": "빛은 누구의 삶에 닿는가" if ko else "Whose Life the Light Reaches: 69 Songs That Became Poems",
+            "alternateName": "Whose Life the Light Reaches: 69 Songs That Became Poems" if ko else "빛은 누구의 삶에 닿는가",
+            "author": {"@id": PERSON_ID}, "isbn": "9798151838832", "bookFormat": "https://schema.org/Paperback",
+            "numberOfPages": 304, "inLanguage": ["ko", "en"], "datePublished": "2026-12-13",
+            "publisher": {"@type": "Organization", "name": "Independently published"},
+            "image": SITE + "/assets/img/book2.jpg", "url": AMAZON2,
+        })
+        nodes.append({
+            "@context": "https://schema.org", "@type": "Book", "@id": SITE + "/#book-lighthouse-fled-to-the-mountain",
+            "name": "산으로 간 등대" if ko else "The Lighthouse That Fled to the Mountain: A Collection of Poetry",
+            "alternateName": "The Lighthouse That Fled to the Mountain" if ko else "산으로 간 등대",
+            "author": {"@id": PERSON_ID}, "bookFormat": "https://schema.org/Paperback",
+            "image": SITE + "/assets/img/book.jpg", "url": AMAZON,
+        })
+    return "\n".join('<script type="application/ld+json">' + json.dumps(n, ensure_ascii=False, indent=1) + "</script>" for n in nodes)
+
 def head(L, page_title, desc, page, prefix):
     other_href = (("ko/" if L["lang"] == "en" else "../") + page)
     canon = SITE + ("/" if L["lang"] == "en" else "/ko/") + ("" if page == "index.html" else page)
     alt_en = SITE + "/" + ("" if page == "index.html" else page)
     alt_ko = SITE + "/ko/" + ("" if page == "index.html" else page)
-    ld = {"@context": "https://schema.org", "@type": "Person", "name": "Yoo Hyeon", "alternateName": ["유현", "Flowsophia", "등대시인 유현", "CheongKwon Yu", "유정권"],
-          "url": SITE, "jobTitle": "Poet; CEO of Pactive Korea", "worksFor": {"@type": "Organization", "name": "Pactive Korea", "url": "https://www.pactivekorea.com"},
-          "sameAs": [YT_CHANNEL, BLOG, "https://www.epactive.com", "https://www.neipclova.com"]}
+    ld_html = jsonld(L["lang"], page)
     return f"""<!DOCTYPE html>
 <html lang="{L['lang']}">
 <head>
@@ -300,7 +349,7 @@ def head(L, page_title, desc, page, prefix):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/site.css">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+{ld_html}
 </head>
 <body>
 <a class="skip" href="#main">{L['skip']}</a>
